@@ -1,0 +1,12 @@
+<!-- Lucian UX/UI Prompt #424 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#424 -->
+<view class="c-faq">
+  <view class="fq-ls">
+    <view wx:for="{{items}}" wx:key="q" class="fq-it {{open === index ? 'open' : ''}}">
+      <view class="fq-q" data-i="{{index}}" bindtap="onTap" aria-role="button" aria-label="{{item.q}}{{open === index ? '，已展开' : '，已收起'}}">
+        <text class="fq-t">{{item.q}}</text>
+        <view class="fq-pm"><view class="fq-bar"></view><view class="fq-bar fq-v"></view></view>
+      </view>
+      <view class="fq-a"><view class="fq-p">{{item.a}}</view></view>
+    </view>
+  </view>
+</view>

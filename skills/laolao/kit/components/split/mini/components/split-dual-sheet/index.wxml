@@ -1,0 +1,5 @@
+<view class="c-sp2" style="height: {{h}}px">
+  <view class="s2-scr" style="{{scr}}" catchtouchstart="onStart" catchtouchmove="onMove" catchtouchend="onEnd" catchtouchcancel="onEnd">
+    <canvas type="2d" id="s2-cv" class="s2-cv"></canvas>
+  </view>
+</view>

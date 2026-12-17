@@ -1,0 +1,9 @@
+<!-- Lucian UX/UI Prompt #320 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#320 -->
+<view class="c-sc">
+  <view class="sc-tk">
+    <view class="sc-tt">幸运刮刮卡</view>
+    <view class="sc-pz {{done ? 'is-pop' : ''}}" aria-live="polite"><text class="sc-b">{{prize[0]}}</text><text class="sc-s">{{prize[1]}}</text></view>
+    <canvas type="2d" id="scFoil" class="sc-cv {{done ? 'is-gone' : ''}}" disable-scroll bindtouchstart="onStart" bindtouchmove="onMove" bindtouchend="onEnd" aria-label="刮奖区"></canvas>
+  </view>
+  <view class="sc-ft"><text>已刮 {{pct}}%</text><view class="sc-new" bindtap="onNew" aria-role="button">换一张</view></view>
+</view>

@@ -1,0 +1,5 @@
+<view class="c-flp" style="height: {{h}}px">
+  <view class="fl-scr" style="{{scr}}" catchtouchstart="onStart" catchtouchmove="onMove" catchtouchend="onEnd" catchtouchcancel="onEnd">
+    <canvas type="2d" id="fl-cv" class="fl-cv"></canvas>
+  </view>
+</view>

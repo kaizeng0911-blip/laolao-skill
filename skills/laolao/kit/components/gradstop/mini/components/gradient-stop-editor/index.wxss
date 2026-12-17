@@ -1,0 +1,12 @@
+.gs { width: 300px; margin: 0 auto; }
+.gs-card { height: 150px; border-radius: 18px; display: flex; flex-direction: column; justify-content: flex-end; padding: 16px 18px; box-sizing: border-box; color: #fff; }
+.gs-w { font-size: 28px; font-weight: 800; }
+.gs-m { font-size: 12px; font-weight: 700; opacity: .9; }
+.gs-track { position: relative; height: 30px; margin: 16px 10px 0; border-radius: 999px; }
+.gs-end { position: absolute; top: 8px; width: 14px; height: 14px; border-radius: 4px; border: 2px solid #fff; box-sizing: border-box; }
+.e1 { left: 8px; background: #7FB2FF; }
+.e2 { right: 8px; background: #5FD3BA; }
+.gs-stop { position: absolute; top: 2px; width: 26px; height: 26px; margin-left: -13px; border-radius: 50%; background: #A897FF; box-shadow: 0 0 0 3px #fff, 0 4px 12px rgba(80,60,170,.35); transition: transform .2s cubic-bezier(.34,1.56,.64,1); }
+.gs-stop.on { transform: scale(1.15); }
+.gs-out { position: absolute; top: 32px; left: 50%; transform: translateX(-50%); font-size: 12px; font-weight: 800; color: #6A57D6; white-space: nowrap; }
+.gs-hint { margin-top: 34px; text-align: center; font-size: 11px; color: #8A849C; }

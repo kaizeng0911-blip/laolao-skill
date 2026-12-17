@@ -1,0 +1,3 @@
+.c-clu { position: relative; width: 100%; overflow: hidden; }
+.cu-scr { position: absolute; left: 0; top: 0; overflow: hidden; border-radius: 40px; transform-origin: 0 0; background: #fff0dc; box-shadow: 0 22px 50px -16px rgba(30,20,60,.28); }
+.cu-cv { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }

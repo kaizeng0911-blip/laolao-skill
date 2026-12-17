@@ -1,0 +1,2 @@
+<canvas type="2d" id="fan" class="c-fan" disable-scroll="{{true}}"
+        bindtouchstart="onStart" catchtouchmove="onMove" bindtouchend="onEnd" bindtouchcancel="onCancel"></canvas>

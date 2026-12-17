@@ -1,0 +1,181 @@
+{
+ "Version": 1.0,
+ "Metadata": {
+  "Project": "SwiftfulHaptics (MIT)",
+  "Created": "earthquakeRumble"
+ },
+ "Pattern": [
+  {
+   "Event": {
+    "EventDuration": 0.3,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.4
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.1
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 0
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0.8,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 1
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.2
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 0.3
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.9
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.4
+     }
+    ],
+    "EventType": "HapticTransient",
+    "Time": 0.4
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.9
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.4
+     }
+    ],
+    "EventType": "HapticTransient",
+    "Time": 0.55
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.9
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.4
+     }
+    ],
+    "EventType": "HapticTransient",
+    "Time": 0.7
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.9
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.4
+     }
+    ],
+    "EventType": "HapticTransient",
+    "Time": 0.85
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.9
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.4
+     }
+    ],
+    "EventType": "HapticTransient",
+    "Time": 1
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 1.3,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.5
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.1
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 1.2
+   }
+  },
+  {
+   "ParameterCurve": {
+    "ParameterCurveControlPoints": [
+     {
+      "ParameterValue": 0.8,
+      "Time": 0
+     },
+     {
+      "ParameterValue": 1,
+      "Time": 0.15
+     },
+     {
+      "ParameterValue": 0.9,
+      "Time": 0.3
+     },
+     {
+      "ParameterValue": 1,
+      "Time": 0.45
+     },
+     {
+      "ParameterValue": 0.85,
+      "Time": 0.6
+     },
+     {
+      "ParameterValue": 0.9,
+      "Time": 0.8
+     },
+     {
+      "ParameterValue": 0.7,
+      "Time": 1
+     }
+    ],
+    "ParameterID": "HapticIntensityControl",
+    "Time": 0.3
+   }
+  }
+ ]
+}

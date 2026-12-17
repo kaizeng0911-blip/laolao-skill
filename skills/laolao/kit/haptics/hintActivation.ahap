@@ -1,0 +1,60 @@
+{
+ "Version": 1.0,
+ "Metadata": {
+  "Project": "SwiftfulHaptics (MIT)",
+  "Created": "hintActivation"
+ },
+ "Pattern": [
+  {
+   "Event": {
+    "EventDuration": 0.18,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.2
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.4
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 0
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.6
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.8
+     }
+    ],
+    "EventType": "HapticTransient",
+    "Time": 0.15
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0.1,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.15
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.3
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 0.2
+   }
+  }
+ ]
+}

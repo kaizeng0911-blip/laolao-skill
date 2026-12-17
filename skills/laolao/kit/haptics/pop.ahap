@@ -1,0 +1,42 @@
+{
+ "Version": 1.0,
+ "Metadata": {
+  "Project": "SwiftfulHaptics (MIT)",
+  "Created": "pop"
+ },
+ "Pattern": [
+  {
+   "Event": {
+    "EventDuration": 0,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 1
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 1
+     }
+    ],
+    "EventType": "HapticTransient",
+    "Time": 0
+   }
+  },
+  {
+   "ParameterCurve": {
+    "ParameterCurveControlPoints": [
+     {
+      "ParameterValue": 1,
+      "Time": 0
+     },
+     {
+      "ParameterValue": 1,
+      "Time": 0.2
+     }
+    ],
+    "ParameterID": "HapticIntensityControl",
+    "Time": 0
+   }
+  }
+ ]
+}

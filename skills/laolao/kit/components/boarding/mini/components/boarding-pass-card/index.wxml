@@ -1,0 +1,25 @@
+<!-- Lucian UX/UI Prompt #461 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#461 -->
+<view class="c-board {{torn ? 'is-torn' : ''}}">
+  <view class="bp-card" style="transform: translateX({{torn ? -9 : 0}}px) perspective(760px) rotateX({{-ty * 9}}deg) rotateY({{tx * 12}}deg);" bindtouchstart="onTilt" bindtouchmove="onTilt" bindtouchend="onTiltEnd">
+    <view class="bp-main">
+      <view class="bp-top" style="transform: translate({{tx * 1.5}}px, {{ty * 1}}px);">
+        <view class="bp-mk">✈</view><text class="bp-k">登机牌</text><text class="bp-fl">{{flight}}</text>
+      </view>
+      <view class="bp-rt" style="transform: translate({{tx * 3.5}}px, {{ty * 2.4}}px);">
+        <view class="bp-ap"><text class="bp-code">PVG</text><text class="bp-city">上海浦东</text></view>
+        <view class="bp-pa"><view class="bp-arc"></view><text class="bp-pl" style="transform: translateX({{tx * 7}}px) rotate({{tx * 9}}deg);">✈</text></view>
+        <view class="bp-ap bp-r"><text class="bp-code">SYX</text><text class="bp-city">三亚凤凰</text></view>
+      </view>
+      <view class="bp-fd" style="transform: translate({{tx * 2}}px, {{ty * 1.4}}px);">
+        <view><text class="bp-fk">日期</text><text class="bp-fv">12.28</text></view>
+        <view><text class="bp-fk">登机</text><text class="bp-fv">09:40</text></view>
+        <view><text class="bp-fk">登机口</text><text class="bp-fv">12</text></view>
+      </view>
+    </view>
+    <view class="bp-stub {{dragging ? 'is-hold' : ''}}" style="transform: translate({{sx}}px, {{sy}}px) rotate({{sr}}deg);" catchtouchstart="onStub" catchtouchmove="onStubMove" catchtouchend="onStubEnd" catchtap="onStubTap" aria-role="button" aria-label="撕下座位存根">
+      <view class="bp-perf"></view>
+      <text class="bp-fk">座位</text><text class="bp-seat">14A</text><text class="bp-sfl">{{flight}}</text>
+      <view class="bp-bc"><view wx:for="{{bars}}" wx:key="index" class="bp-bar" style="left: {{item[0]}}px; width: {{item[1]}}px;"></view></view>
+    </view>
+  </view>
+</view>

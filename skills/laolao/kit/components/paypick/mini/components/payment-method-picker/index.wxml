@@ -1,0 +1,12 @@
+<!-- Lucian UX/UI Prompt #443 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#443 -->
+<view class="c-paypick">
+  <view class="pp-ls" aria-role="radiogroup" aria-label="支付方式">
+    <view class="pp-ring" style="transform: translateY({{selIndex * 62}}px);"></view>
+    <view wx:for="{{methods}}" wx:key="id" class="pp-c {{item.id === selected ? 'is-sel' : ''}}" data-id="{{item.id}}" bindtap="onPick"
+          aria-role="radio" aria-checked="{{item.id === selected}}" aria-label="{{item.name}}">
+      <view class="pp-mk {{item.cls}}">{{item.badge}}</view>
+      <text class="pp-nm">{{item.name}}</text>
+      <view class="pp-rd"></view>
+    </view>
+  </view>
+</view>

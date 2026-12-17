@@ -1,0 +1,3 @@
+.c-pel { position: relative; width: 100%; overflow: hidden; }
+.pl-scr { position: absolute; left: 0; top: 0; overflow: hidden; border-radius: 40px; transform-origin: 0 0; background: #fff; box-shadow: 0 22px 50px -16px rgba(30,20,60,.28); }
+.pl-cv { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }

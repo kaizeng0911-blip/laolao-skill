@@ -1,0 +1,18 @@
+.c-bglow { padding: 40px 0; display: flex; justify-content: center; }
+.bg-card { --cone: conic-gradient(from var(--cursor-angle) at 50% 50%, #000 0deg, transparent 25deg, transparent 335deg, #000 360deg); position: relative; width: 300px; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px rgba(31,27,46,.07), 0 24px 48px -28px rgba(60,40,140,.35); }
+.bg-card::before { content: ""; position: absolute; left: 0; top: 0; right: 0; bottom: 0; border-radius: 28px; padding: 2px; z-index: 2; opacity: var(--on); pointer-events: none; background: conic-gradient(#A897FF, #7FB2FF, #5FD3BA, #7FB2FF, #A897FF); -webkit-mask: var(--cone), linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: source-in, xor; }
+.bg-edge { position: absolute; left: -40px; top: -40px; right: -40px; bottom: -40px; z-index: -1; opacity: var(--on); pointer-events: none; -webkit-mask: var(--cone); }
+.bg-edge::before { content: ""; position: absolute; left: 40px; top: 40px; right: 40px; bottom: 40px; border-radius: 28px; box-shadow: 0 0 2px #A897FF, 0 0 6px rgba(168,151,255,.6), 0 0 14px rgba(168,151,255,.5), 0 0 24px rgba(127,178,255,.4), 0 0 36px rgba(95,211,186,.3); }
+.bg-in { position: relative; z-index: 1; padding: 22px 24px 20px; }
+.bg-top { display: flex; justify-content: space-between; align-items: center; }
+.bg-tag { padding: 3px 9px; border-radius: 999px; background: #EFEBFF; color: #6A57D8; font-size: 11px; font-weight: 800; }
+.bg-n { font-size: 11px; font-weight: 700; color: #9A95A8; }
+.bg-w { margin-top: 16px; font-size: 34px; line-height: 1.1; font-weight: 800; color: #1F1B2E; }
+.bg-ph { margin-top: 6px; font-size: 14px; color: #6E6880; }
+.bg-pos { margin-left: 4px; font-style: italic; font-weight: 700; color: #7C63E6; }
+.bg-more { animation: bg-in .45s cubic-bezier(.22,1,.36,1); }
+@keyframes bg-in { from { opacity: 0; transform: translateY(-6px); } }
+.bg-zh { margin-top: 16px; padding-top: 14px; border-top: 1px dashed rgba(31,27,46,.12); font-size: 16px; font-weight: 800; }
+.bg-ex { margin-top: 10px; font-size: 14px; line-height: 1.5; color: #3D3850; }
+.bg-exz { margin-top: 2px; font-size: 12.5px; color: #8A8498; }
+.bg-hint { margin-top: 16px; font-size: 12px; font-weight: 700; color: #A6A0B5; }

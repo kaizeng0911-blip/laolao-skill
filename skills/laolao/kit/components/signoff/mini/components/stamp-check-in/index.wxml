@@ -1,0 +1,12 @@
+<!-- Lucian UX/UI Prompt #180 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#180 -->
+<view class="so">
+  <text class="so-eb">12 月 14 日</text>
+  <view class="so-h">今日学习打卡</view>
+  <view class="so-signs">
+    <view wx:for="{{steps}}" wx:key="name" class="so-p">
+      <text class="so-n">{{item.name}}</text>
+      <view class="so-seal {{index < done ? 'done' : ''}} {{index === done - 1 && fresh ? 'land' : ''}}">{{item.seal}}<text wx:if="{{index < done}}">✓</text></view>
+    </view>
+  </view>
+  <view class="so-btn {{done === 3 ? 'is-done' : ''}}" bindtap="next" aria-role="button">{{labels[done - 1]}}</view>
+</view>

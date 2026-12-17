@@ -1,0 +1,17 @@
+<view class="c-exp" bindtap="onTap">
+  <view class="glow" style="{{st.glow}}"></view>
+  <view class="panel" style="{{st.panel}}">
+    <view class="it hdr" style="{{st.hdr}}"><text class="tag">灵感库</text><text class="meta">3 分钟看完</text></view>
+    <view class="it cover" style="{{st.cover}}">
+      <view class="sun"></view><view class="hill1"></view><view class="hill2"></view><view class="tree"></view>
+    </view>
+    <view class="it ttl" style="{{st.ttl}}">Forest 的专注魔法</view>
+    <view class="it sum" style="{{st.sum}}">一棵会枯掉的树，比任何提醒都管用。拆开看它的页面、节奏和反馈。</view>
+    <view class="it foot" style="{{st.foot}}">
+      <view class="av" style="{{st.av}}"></view>
+      <view class="who"><text class="name" style="{{st.name}}">姥姥</text><text class="time" style="{{st.time}}">刚刚更新</text></view>
+      <view class="pill" style="{{st.pill}}">看拆解</view>
+    </view>
+    <view class="it x" style="{{st.x}}" catchtap="onTap">×</view>
+  </view>
+</view>

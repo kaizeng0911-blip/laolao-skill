@@ -1,0 +1,16 @@
+<view class="c-swipe">
+  <view class="sw-h">今日新词 <text class="sw-n">{{words.length}}</text></view>
+  <view wx:for="{{words}}" wx:key="id" class="sw-row {{item.gone ? 'gone' : ''}} {{item.armed ? 'armed' : ''}}">
+    <view class="sw-acts">
+      <view class="sw-a sw-star" data-i="{{index}}" bindtap="onStar">{{item.fav ? '取消收藏' : '收藏'}}</view>
+      <view class="sw-a sw-cut" style="width: {{item.cutW}}px" data-i="{{index}}" bindtap="onCut">斩</view>
+    </view>
+    <view class="sw-face {{item.anim}}" style="transform: translateX({{item.x}}px)" data-i="{{index}}"
+          bindtouchstart="onStart" catchtouchmove="{{lockY ? '' : 'onMove'}}" bindtouchend="onEnd" bindtouchcancel="onEnd">
+      <view class="sw-l"><text class="sw-w">{{item.word}}</text><text class="sw-p">{{item.phonetic}}</text></view>
+      <text class="sw-m">{{item.meaning}}</text>
+      <text wx:if="{{item.fav}}" class="sw-fav">★</text>
+    </view>
+  </view>
+  <view wx:if="{{!words.length}}" class="sw-done">都斩完了</view>
+</view>

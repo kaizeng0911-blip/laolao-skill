@@ -1,0 +1,13 @@
+.c-tilt { width: 100%; height: 360px; display: flex; align-items: center; justify-content: center; background: #f3f3f6; }
+.t-tilt { width: 200px; height: 272px; }
+.t-tilt-card { position: relative; width: 100%; height: 100%; border-radius: 12px; overflow: hidden; transform-style: preserve-3d;
+  background: linear-gradient(135deg, #1F3FD1, #6A4FE8 55%, #E77FC0); box-shadow: 0 18px 40px -18px rgba(36, 23, 126, 0.55); }
+.tl-sun { position: absolute; width: 62px; height: 62px; border-radius: 50%; left: 107px; top: 45px; background: #FFD7A8; }
+/* 山：用大椭圆的上边缘当山脊 */
+.tl-hill { position: absolute; left: -40px; right: -40px; border-radius: 50% 50% 0 0 / 30px 30px 0 0; }
+.tl-hill-1 { top: 162px; bottom: -20px; background: rgba(82, 54, 201, 0.75); transform: rotate(-3deg); }
+.tl-hill-2 { top: 196px; bottom: -20px; background: #24177E; transform: rotate(2deg); }
+.tl-txt { position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; color: #fff; }
+.tl-sub { font-size: 12px; opacity: 0.72; line-height: 1.6; }
+.tl-title { font-size: 21px; font-weight: 700; line-height: 1.35; }
+.t-tilt-glare { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; mix-blend-mode: screen; transition: opacity 300ms cubic-bezier(0.22, 1, 0.36, 1); }

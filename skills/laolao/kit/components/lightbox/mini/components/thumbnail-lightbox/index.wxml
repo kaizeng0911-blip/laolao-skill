@@ -1,0 +1,18 @@
+<!-- Lucian UX/UI Prompt #061 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#061 -->
+<view class="c-lb {{cur >= 0 ? 'is-open' : ''}} {{ready ? 'is-ready' : ''}}">
+  <view class="lb-head"><text class="lb-t">济州岛 4 日游</text><text class="lb-n">{{photos.length}} 张照片</text></view>
+  <view class="lb-grid">
+    <view wx:for="{{photos}}" wx:key="title" class="lb-th lb-th{{index}} {{cur === index ? 'away' : ''}}" data-i="{{index}}" bindtap="onOpen" aria-role="button" aria-label="打开{{item.title}}">
+      <image src="{{item.src}}" mode="aspectFill" />
+    </view>
+  </view>
+  <view class="lb-scrim" style="opacity: {{cur >= 0 ? scrim : 0}};" bindtap="onClose"></view>
+  <view wx:if="{{cur >= 0}}" class="lb-view" animation="{{anim}}" style="{{viewStyle}}"
+        bindtouchstart="onStart" bindtouchmove="onMove" bindtouchend="onEnd" aria-role="dialog" aria-label="照片查看器">
+    <image class="lb-img" src="{{photos[cur].src}}" mode="aspectFill" style="transform: scale({{zoom}});" />
+    <view class="lb-ui">
+      <view class="lb-x" catchtap="onClose" aria-role="button" aria-label="关闭">✕</view>
+      <view class="lb-cap"><view><text class="lb-sub">{{photos[cur].subtitle}}</text><text class="lb-title">{{photos[cur].title}}</text></view><text class="lb-idx">{{cur + 1}} / {{photos.length}}</text></view>
+    </view>
+  </view>
+</view>

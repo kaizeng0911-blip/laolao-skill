@@ -1,0 +1,34 @@
+.c-cookie { height: 300px; display: flex; align-items: center; justify-content: center; background: #F4F2EE; }
+.ck-wrap { position: relative; margin-top: 46px; transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.4s; }
+.ck-wrap.is-in { animation: ck-in 0.7s cubic-bezier(0.34, 1.45, 0.64, 1) both; }
+@keyframes ck-in { from { opacity: 0; transform: translateY(16px) scale(0.94); } }
+.ck-card { position: relative; width: 300px; height: 158px; padding: 54px 16px 16px; box-sizing: border-box; border-radius: 22px; text-align: center; background: #fff;
+  box-shadow: 0 0 0 1px rgba(22,21,27,0.09), 0 22px 46px -24px rgba(40,30,80,0.3); overflow: hidden;
+  transition: width 0.6s cubic-bezier(0.34, 1.45, 0.64, 1), height 0.6s cubic-bezier(0.34, 1.45, 0.64, 1), padding 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), border-radius 0.5s; }
+.ck-main { transition: opacity 0.18s; }
+.ck-t { font-size: 15px; font-weight: 600; color: #16151B; }
+.ck-s { margin-top: 4px; font-size: 12.5px; color: #8E8A97; }
+.ck-act { display: flex; margin-top: 16px; }
+.ck-btn { flex: 1; height: 38px; line-height: 38px; border-radius: 11px; font-size: 13px; font-weight: 600; }
+.ck-ess { margin-right: 8px; background: #F5F3EF; color: #16151B; }
+.ck-ok { background: linear-gradient(120deg, #A897FF, #7FB2FF 55%, #5FD3BA); color: #fff; box-shadow: 0 10px 22px -12px rgba(120,130,240,0.5); }
+.ck-pill { position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; align-items: center; padding-left: 42px; font-size: 13px; font-weight: 600;
+  color: #16151B; opacity: 0; transform: translateX(-6px); transition: opacity 0.25s, transform 0.5s cubic-bezier(0.34, 1.45, 0.64, 1); }
+.ck-cookie { position: absolute; left: 50%; top: 0; width: 88px; height: 88px; margin: -44px 0 0 -44px; transition: transform 0.65s cubic-bezier(0.34, 1.45, 0.64, 1);
+  animation: ck-wob 3.6s ease-in-out infinite 1.2s; }
+@keyframes ck-wob { 0%, 62%, 100% { transform: rotate(0); } 68% { transform: rotate(-5deg) scale(1.02); } 76% { transform: rotate(4deg); } 84% { transform: rotate(-2deg); } 92% { transform: rotate(1deg); } }
+.ck-crumbs { position: absolute; left: 50%; top: 0; width: 88px; height: 88px; margin: -44px 0 0 -44px; }
+.ck-crumb { position: absolute; border-radius: 2px; background: #DFA45B; opacity: 0; }
+.ck-crumbs .ck-crumb.fall { animation: ck-fall var(--d) cubic-bezier(0.45, 0, 0.85, 0.55) var(--dl) both; }
+@keyframes ck-fall { 0% { opacity: 1; transform: translate(0, 0) rotate(0); } 18% { opacity: 1; transform: translate(calc(var(--x) * 0.25), -7px) rotate(calc(var(--r) * 0.2)); } 86% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--x), var(--y)) rotate(var(--r)); } }
+/* 允许：缩成药丸，饼干挪到左边当图标 */
+.pill .ck-card, .fly .ck-card { width: 118px; height: 40px; padding: 0; border-radius: 20px; }
+.pill .ck-main, .fly .ck-main, .dot .ck-main, .tuck .ck-main { opacity: 0; }
+.pill .ck-pill, .fly .ck-pill { opacity: 1; transform: none; transition-delay: 0.22s; }
+.pill .ck-cookie, .fly .ck-cookie { animation: none; transform: translate(-35px, 20px) scale(0.24) rotate(-10deg); }
+.fly { transform: translateY(-30px) scale(0.96); opacity: 0; transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s 0.12s; }
+/* 仅必要：饼干缩成碎屑，卡片缩成小圆点收起 */
+.tiny .ck-cookie { animation: none; transform: scale(0.2) rotate(-30deg); }
+.dot .ck-card, .tuck .ck-card { width: 40px; height: 40px; padding: 0; border-radius: 20px; }
+.dot .ck-cookie, .tuck .ck-cookie { animation: none; transform: translate(0, 20px) scale(0.2) rotate(-30deg); }
+.tuck { transform: translateY(18px) scale(0.75); opacity: 0; transition: transform 0.55s cubic-bezier(0.5, 0, 0.75, 0), opacity 0.4s 0.1s; }

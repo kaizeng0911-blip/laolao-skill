@@ -1,0 +1,36 @@
+.c-cl { position: relative; width: 100%; overflow: hidden; background: #F5F6F8; font-family: "PingFang SC", sans-serif; }
+.cl-card { position: absolute; left: 0; top: 0; width: 352px; height: 352px; border-radius: 36px; background: #fff; overflow: hidden; transform-origin: 0 0; color: #141518;
+  box-shadow: 0 0 0 0.5px rgba(20,21,24,.07), 0 1px 3px rgba(20,21,24,.04), 0 18px 60px rgba(20,21,24,.07); }
+.cl-head { position: absolute; left: 22px; top: 19px; width: 308px; display: flex; align-items: flex-start; justify-content: space-between; }
+.cl-ttl { display: flex; flex-direction: column; }
+.cl-title { font-size: 28px; line-height: 34px; font-weight: 600; letter-spacing: -0.6px; }
+.cl-cap { margin-top: 3px; font-size: 13.5px; line-height: 17px; color: rgba(20,21,24,.46); white-space: nowrap; }
+.cl-seg { position: relative; margin-top: 5px; width: 124px; height: 30px; border-radius: 15px; background: #F1F2F4; display: flex; }
+.cl-thumb { position: absolute; left: 0; top: 2.5px; width: 59px; height: 25px; border-radius: 12.5px; background: #fff; box-shadow: 0 0 0 0.5px rgba(20,21,24,.06), 0 1px 3px rgba(20,21,24,.10); }
+.cl-sl { position: relative; width: 62px; height: 30px; line-height: 30px; text-align: center; font-size: 12.5px; font-weight: 500; }
+.cl-wd { position: absolute; left: 22px; top: 86px; display: flex; }
+.cl-wd text { width: 44px; height: 16px; line-height: 16px; text-align: center; font-size: 11px; font-weight: 600; }
+.cl-gclip { position: absolute; left: 17px; top: 103px; width: 318px; overflow: hidden; }
+.cl-grid { position: absolute; left: 5px; top: 5px; width: 308px; height: 160px; }
+.cl-nums { position: absolute; left: 0; top: 0; width: 308px; height: 160px; }
+.cl-row { position: absolute; left: 0; top: 0; display: flex; }
+.cl-cell { position: relative; width: 44px; height: 32px; line-height: 32px; text-align: center; font-size: 15px; font-weight: 500; }
+.cl-cell.today { font-weight: 600; }
+.cl-w { color: #fff; }
+.cl-dot { position: absolute; left: 20.5px; top: 26.5px; width: 3px; height: 3px; border-radius: 1.5px; }
+.cl-disk { position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 15px; background: #141518; }
+.cl-ring { position: absolute; left: 0; top: 0; width: 36px; height: 36px; box-sizing: border-box; border-radius: 18px; border: 1px solid rgba(20,21,24,.16); }
+.cl-mask { position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 15px; overflow: hidden; }
+.cl-well { position: absolute; left: 22px; top: 0; width: 308px; border-radius: 18px; background: #F4F5F7; overflow: hidden; }
+.cl-list { position: absolute; left: 0; top: 0; width: 308px; height: 100%; }
+.cl-ent { position: absolute; left: 0; top: 0; width: 308px; height: 54px; box-sizing: border-box; padding: 0 14px; display: flex; align-items: center; }
+.cl-ent.sep::before { content: ""; position: absolute; left: 31px; right: 14px; top: 0; height: 0.5px; background: rgba(20,21,24,.07); }
+.cl-bar { flex: none; width: 3px; height: 28px; border-radius: 1.5px; margin-right: 14px; }
+.cl-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; white-space: nowrap; }
+.cl-t1 { font-size: 15px; line-height: 18px; font-weight: 500; letter-spacing: -0.25px; overflow: hidden; text-overflow: ellipsis; }
+.cl-t2 { margin-top: 2px; font-size: 12.5px; line-height: 15px; color: rgba(20,21,24,.46); overflow: hidden; text-overflow: ellipsis; }
+.cl-more { flex: none; margin: 0 9px 0 8px; height: 20px; line-height: 20px; padding: 0 7px; border-radius: 10px; background: rgba(20,21,24,.06); font-size: 11.5px; font-weight: 600; color: rgba(20,21,24,.46); }
+.cl-time { flex: none; margin-left: 8px; font-size: 13px; font-weight: 500; color: rgba(20,21,24,.46); }
+.cl-empty { position: absolute; left: 0; top: 0; width: 308px; height: 54px; line-height: 54px; text-align: center; font-size: 14px; font-weight: 500; color: rgba(20,21,24,.28); }
+.cl-touch { position: absolute; left: 0; top: 0; width: 24px; height: 24px; box-sizing: border-box; border-radius: 12px; background: rgba(255,255,255,.22); border: 2px solid rgba(255,255,255,.95);
+  box-shadow: 0 0 0 0.75px rgba(20,21,24,.42), 0 2px 8px rgba(20,21,24,.14); opacity: 0; }

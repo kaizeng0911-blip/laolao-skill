@@ -1,0 +1,12 @@
+<!-- Lucian UX/UI Prompt #223 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#223 -->
+<scroll-view class="c-stack" scroll-y enhanced show-scrollbar="{{false}}" bindscroll="onScroll">
+  <view class="st-k">怎么学</view>
+  <view wx:for="{{cards}}" wx:key="num" class="st-c" style="top: {{14 + index * 12}}px; background: {{item.bg}}; transform: scale({{scales[index]}});">
+    <view class="st-art"></view>
+    <text class="st-n">{{item.num}}</text>
+    <text class="st-t">{{item.title}}</text>
+    <text class="st-p">{{item.text}}</text>
+    <view class="st-sh" style="opacity: {{shades[index]}};"></view>
+  </view>
+  <view class="st-end"><view class="st-go" bindtap="onGo">开始学习</view></view>
+</scroll-view>

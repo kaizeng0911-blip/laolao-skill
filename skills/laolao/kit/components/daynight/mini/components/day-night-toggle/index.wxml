@@ -1,0 +1,20 @@
+<!-- Lucian UX/UI Prompt #447 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#447 -->
+<view class="c-daynight {{night ? 'is-night' : ''}}">
+  <view class="dn-b" bindtap="onTap" aria-role="switch" aria-checked="{{night}}" aria-label="深色模式">
+    <view class="dn-sky"></view>
+    <view class="dn-ngt"></view>
+    <view class="dn-sr"><view wx:for="{{stars}}" wx:key="index" class="dn-star" style="left: {{item[0]}}px; top: {{item[1]}}px; width: {{item[2]}}px; height: {{item[2]}}px; animation-delay: {{index % 3 * -0.8}}s;"></view></view>
+    <view class="dn-halo"><view class="dn-h1"></view><view class="dn-h2"></view><view class="dn-h3"></view></view>
+    <view class="dn-cl">
+      <view wx:for="{{back}}" wx:key="index" class="dn-c dn-c1" style="left: {{item[0] - item[2]}}px; top: {{item[1] - item[2]}}px; width: {{item[2] * 2}}px; height: {{item[2] * 2}}px;"></view>
+      <view wx:for="{{front}}" wx:key="index" class="dn-c dn-c2" style="left: {{item[0] - item[2]}}px; top: {{item[1] - item[2]}}px; width: {{item[2] * 2}}px; height: {{item[2] * 2}}px;"></view>
+    </view>
+    <view class="dn-th">
+      <view class="dn-moon"></view>
+      <view class="dn-cr" style="left: 15.5px; top: 17.5px; width: 13px; height: 13px;"></view>
+      <view class="dn-cr" style="left: 32px; top: 30px; width: 16px; height: 16px; transition-delay: 0.06s;"></view>
+      <view class="dn-cr" style="left: 35.4px; top: 14.4px; width: 7.2px; height: 7.2px; transition-delay: 0.12s;"></view>
+    </view>
+  </view>
+  <text class="dn-lb">{{night ? '夜晚' : '白天'}}</text>
+</view>

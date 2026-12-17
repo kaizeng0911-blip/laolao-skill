@@ -1,0 +1,14 @@
+.rc { width: 250px; margin: 0 auto; padding: 25px 25px 32px; box-sizing: border-box; background: #F4EDDA; color: #3D3C31; clip-path: polygon(0 0,100% 0,100% 97%,95% 100%,90% 97%,85% 100%,80% 97%,75% 100%,70% 97%,65% 100%,60% 97%,55% 100%,50% 97%,45% 100%,40% 97%,35% 100%,30% 97%,25% 100%,20% 97%,15% 100%,10% 97%,5% 100%,0 97%); }
+.rc-h { margin-bottom: 18px; text-align: center; font-family: Georgia, serif; font-style: italic; font-size: 29px; }
+.rc-total { display: flex; flex-direction: column; align-items: center; margin-bottom: 20px; }
+.rc-k { font-family: Menlo, monospace; font-size: 11px; letter-spacing: .1em; color: #5D5B4F; }
+.rc-n { font-family: Georgia, serif; font-size: 34px; }
+.rc-u { font-size: 12px; }
+.rc-btn { padding: 8px 0; text-align: center; border-top: 1px dashed #999580; border-bottom: 1px dashed #999580; font-family: Menlo, monospace; font-size: 11px; color: #514D3F; }
+/* 小程序里 grid 行高过渡不可靠，改用 max-height 过渡 */
+.rc-fold { max-height: 0; overflow: hidden; transition: max-height .45s cubic-bezier(.22,1,.36,1); }
+.expanded .rc-fold { max-height: 200px; }
+.rc-in { padding-top: 16px; }
+.rc-line { display: flex; justify-content: space-between; margin: 8px 0; font-family: Menlo, monospace; font-size: 10px; line-height: 1.6; }
+.rc-line.sub { border-top: 1px dashed #A09B88; padding-top: 8px; font-weight: 700; }
+.rc-foot { margin-top: 12px; text-align: center; font-family: Menlo, monospace; font-size: 9px; letter-spacing: 2px; color: #7A7766; }

@@ -1,0 +1,9 @@
+<!-- Lucian UX/UI Prompt #331 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#331 -->
+<view class="c-wheel">
+  <canvas type="2d" id="wheelCv" class="wh-cv" disable-scroll bindtouchstart="onStart" bindtouchmove="onMove" bindtouchend="onEnd" aria-label="抽奖转盘"></canvas>
+  <view class="wh-pt" style="transform: rotate({{flap}}deg);"><view class="wh-pt-c"><view class="wh-pt-d"></view></view><view class="wh-pt-t"></view></view>
+  <view class="wh-ft">
+    <view class="wh-go" bindtap="onSpin" aria-role="button">转一下</view>
+    <text class="wh-rs {{result ? 'is-on' : ''}}">{{result ? '结果：' + result : ''}}</text>
+  </view>
+</view>

@@ -1,0 +1,17 @@
+<!-- Lucian UX/UI Prompt #219 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#219 -->
+<view class="c-reveal {{on ? 'is-on' : ''}}" style="--cx: {{cx}}px; --cy: {{cy}}px;">
+  <view wx:for="{{['lt', 'dk']}}" wx:key="*this" class="rv-pg rv-{{item}}">
+    <view class="rv-nv">
+      <view class="rv-brand"><view class="rv-dot"></view>姥姥都能学</view>
+      <text>首页</text><text>报告</text>
+      <view class="rv-tg" bindtap="onToggle" aria-role="button" aria-label="{{on ? '切换到浅色模式' : '切换到深色模式'}}">{{item === 'lt' ? '☀' : '☾'}}</view>
+    </view>
+    <view class="rv-h">12 月学习小结</view>
+    <view class="rv-kp">
+      <view><text class="rv-k">学习天数</text><text class="rv-v">18 天</text></view>
+      <view><text class="rv-k">背过单词</text><text class="rv-v">1,206</text></view>
+      <view><text class="rv-k">正确率</text><text class="rv-v">92%</text></view>
+    </view>
+    <view class="rv-ch"><text class="rv-k">每周学习分钟</text><view class="rv-bars"><view wx:for="{{bars}}" wx:for-item="b" wx:key="*this" class="rv-bar" style="height: {{b}}%;"></view></view></view>
+  </view>
+</view>

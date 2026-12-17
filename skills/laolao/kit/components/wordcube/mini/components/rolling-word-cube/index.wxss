@@ -1,0 +1,23 @@
+.c-cube { width: 340px; height: 282px; margin: 0 auto; display: flex; flex-direction: column; padding: 22px 20px 18px; box-sizing: border-box; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px rgba(22,21,27,.09); }
+.wc-k { font-size: 12px; font-weight: 700; color: #8E8A97; }
+.wc-main { display: flex; align-items: center; margin-top: 22px; }
+.wc-sc { flex: 1; height: 72px; perspective: 520px; }
+.wc-cube { position: relative; width: 100%; height: 72px; transform-style: preserve-3d; transition: transform .9s cubic-bezier(.5,-.25,.3,1.3); }
+.wc-f { position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; align-items: center; padding: 0 18px; border-radius: 16px; color: #fff; font-size: 42px; font-weight: 900; -webkit-backface-visibility: hidden; backface-visibility: hidden; transition: box-shadow .9s, color .9s; background: linear-gradient(120deg, #A897FF, #7FB2FF 55%, #5FD3BA); }
+.wc-f0 { transform: rotateX(0deg) translateZ(36px); }
+.wc-f1 { transform: rotateX(-90deg) translateZ(36px); background: linear-gradient(120deg, #FFB37B, #FF8FA3); }
+.wc-f2 { transform: rotateX(-180deg) translateZ(36px); }
+.wc-f3 { transform: rotateX(-270deg) translateZ(36px); background: linear-gradient(120deg, #FFB37B, #FF8FA3); }
+.wc-f:not(.on) { box-shadow: inset 0 0 0 200px rgba(0,0,0,.45); color: rgba(255,255,255,.55); }
+.wc-ar { margin-left: 12px; display: flex; flex-direction: column; }
+.wc-btn { width: 36px; height: 33px; line-height: 33px; text-align: center; border-radius: 11px; background: #F5F3EF; font-size: 14px; font-weight: 700; }
+.wc-btn + .wc-btn { margin-top: 6px; }
+.wc-d { position: relative; height: 48px; margin-top: 18px; overflow: hidden; font-size: 16px; line-height: 1.5; font-weight: 600; color: #57535F; }
+.wc-dt { display: block; }
+.wc-ft { margin-top: auto; display: flex; align-items: center; }
+.wc-dots { display: flex; }
+.wc-dot { width: 26px; height: 26px; position: relative; }
+.wc-dot::before { content: ""; position: absolute; left: 9px; top: 9px; width: 8px; height: 8px; border-radius: 50%; background: rgba(22,21,27,.17); transition: background-color .3s, transform .4s cubic-bezier(.34,1.45,.64,1); }
+.wc-dot.on::before { background: #16151B; transform: scale(1.3); }
+.wc-bar { flex: 1; margin-left: 10px; height: 3px; border-radius: 3px; background: rgba(22,21,27,.09); overflow: hidden; }
+.wc-bar-i { height: 100%; background: #8B7BF5; }

@@ -1,0 +1,40 @@
+<view class="c-sp" style="height: {{h}}px">
+  <view class="sp-card" style="transform: translate({{ox}}px, {{oy}}px) scale({{k}})">
+    <view class="sp-top">
+      <view class="sp-date"><text class="sp-wd">周六</text><text class="sp-day">14</text></view>
+      <text class="sp-pill">电子票</text>
+    </view>
+    <view class="sp-fill"></view>
+    <text class="sp-title">晚场演出</text>
+    <text class="sp-sub">6月14日 · 19:30 · B 厅</text>
+    <view class="sp-line"></view>
+    <view class="sp-row"><text class="b">普通票</text><text class="s">¥68 / 张</text></view>
+    <view class="sp-bottom">
+      <view class="sp-step" style="{{st.step}}">
+        <view class="sp-btn" style="{{st.btns[0]}}" data-s="-1" catchtouchstart="onDown" catchtouchend="onUp" catchtouchcancel="onUp">
+          <view class="sp-ico" style="{{st.icos[0]}}"><view class="sp-bar"></view></view>
+        </view>
+        <view class="sp-slot">
+          <text class="sp-g" style="{{st.qs[0]}}">{{st.q[0]}}</text>
+          <text class="sp-g" style="{{st.qs[1]}}">{{st.q[1]}}</text>
+        </view>
+        <view class="sp-btn" style="{{st.btns[1]}}" data-s="1" catchtouchstart="onDown" catchtouchend="onUp" catchtouchcancel="onUp">
+          <view class="sp-ico" style="{{st.icos[1]}}"><view class="sp-bar"></view><view class="sp-bar v"></view></view>
+        </view>
+      </view>
+      <view class="sp-sum">
+        <text class="sp-label">小计</text>
+        <view class="sp-amt">
+          <text class="sp-cur">¥</text>
+          <view class="sp-cols" style="{{st.colsW}}">
+            <view wx:for="{{[0, 1, 2]}}" wx:key="*this" class="sp-col" style="{{st.vis[item]}}">
+              <text class="sp-g2" style="{{st.cs[item][0]}}">{{st.cols[item][0]}}</text>
+              <text class="sp-g2" style="{{st.cs[item][1]}}">{{st.cols[item][1]}}</text>
+            </view>
+          </view>
+          <text class="sp-dec">.00</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

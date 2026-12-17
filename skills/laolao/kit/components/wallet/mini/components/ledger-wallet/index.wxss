@@ -1,0 +1,30 @@
+.c-wal { position: relative; width: 100%; overflow: hidden; font-family: "PingFang SC", sans-serif; }
+.cw-scr { position: absolute; left: 0; top: 0; width: 100%; overflow: hidden; background: linear-gradient(#ececf0, #e2e3e8); }
+.cw-glow { position: absolute; left: 0; top: 0; right: 0; bottom: 0; pointer-events: none; }
+.cw-sheet { position: absolute; left: 0; top: 0; width: 100%; box-sizing: border-box; padding: 0 20px; background: #fff; border-radius: 28px 28px 0 0; box-shadow: 0 -4px 28px rgba(0,0,0,.10); }
+.cw-handle { width: 38px; height: 5px; margin: 8px auto 0; border-radius: 3px; background: rgba(0,0,0,.14); }
+.cw-st { display: block; padding: 14px 0 8px; font-size: 20px; line-height: 26px; font-weight: 700; color: #17171f; }
+.cw-bill { position: relative; height: 58px; display: flex; align-items: center; border-bottom: 1px solid rgba(0,0,0,.06); }
+.cw-cat { flex: none; width: 40px; height: 40px; border-radius: 11px; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 700; margin-right: 12px; }
+.cw-bt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.cw-bn { font-size: 16px; line-height: 20px; font-weight: 600; color: #1f1f26; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cw-bd { font-size: 12px; line-height: 15px; margin-top: 3px; color: rgba(0,0,0,.4); }
+.cw-amt { font-size: 16px; font-weight: 600; color: #1f1f26; font-family: Menlo, monospace; }
+.cw-amt.in { color: #1a9e73; }
+.cw-card { position: absolute; left: 0; top: 0; overflow: hidden; border-radius: 20px; color: #fff; box-shadow: 0 -3px 18px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.55); transform-origin: 50% 50%; }
+.cw-orb { position: absolute; border-radius: 50%; }
+.cw-sheen { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.cw-top { position: absolute; left: 18px; right: 18px; top: 14px; height: 30px; display: flex; align-items: center; justify-content: space-between; }
+.cw-kind { font-size: 13px; font-weight: 800; letter-spacing: 1.5px; }
+.cw-glyph { width: 30px; height: 30px; }
+.cw-bot { position: absolute; left: 18px; right: 18px; bottom: 18px; display: flex; flex-direction: column; }
+.cw-name { font-size: 15px; line-height: 19px; font-weight: 600; }
+.cw-money { margin-top: 4px; font-size: 15px; line-height: 19px; font-weight: 500; opacity: .85; font-family: Menlo, monospace; }
+.cw-head { position: absolute; left: 16px; top: 0; height: 40px; }
+.cw-h0, .cw-h1 { position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; align-items: center; }
+.cw-h1 { justify-content: space-between; }
+.cw-title { flex: 1; font-size: 30px; line-height: 36px; font-weight: 700; color: #17171f; }
+.cw-pill { width: 36px; height: 36px; margin-left: 10px; border-radius: 18px; background: #fff; box-shadow: 0 1px 8px rgba(0,0,0,.08); display: flex; align-items: center; justify-content: center; }
+.cw-h1 .cw-pill { margin-left: 0; }
+.cw-pill image { width: 16px; height: 16px; }
+.cw-dot { position: absolute; left: 0; top: 0; width: 38px; height: 38px; box-sizing: border-box; border-radius: 19px; background: rgba(255,255,255,.55); border: 1.5px solid rgba(0,0,0,.28); pointer-events: none; }

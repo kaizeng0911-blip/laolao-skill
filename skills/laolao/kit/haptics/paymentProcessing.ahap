@@ -1,0 +1,54 @@
+{
+ "Version": 1.0,
+ "Metadata": {
+  "Project": "SwiftfulHaptics (MIT)",
+  "Created": "paymentProcessing"
+ },
+ "Pattern": [
+  {
+   "Event": {
+    "EventDuration": 2,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.2
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": -0.3
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 0
+   }
+  },
+  {
+   "ParameterCurve": {
+    "ParameterCurveControlPoints": [
+     {
+      "ParameterValue": 0.1,
+      "Time": 0
+     },
+     {
+      "ParameterValue": 0.3,
+      "Time": 0.5
+     },
+     {
+      "ParameterValue": 0.1,
+      "Time": 1
+     },
+     {
+      "ParameterValue": 0.3,
+      "Time": 1.5
+     },
+     {
+      "ParameterValue": 0.1,
+      "Time": 2
+     }
+    ],
+    "ParameterID": "HapticIntensityControl",
+    "Time": 0
+   }
+  }
+ ]
+}

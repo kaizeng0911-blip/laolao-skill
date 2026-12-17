@@ -1,0 +1,12 @@
+.sp { display: flex; width: 360px; height: 240px; margin: 0 auto; border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 0 0 0 1px rgba(31,27,46,.08); }
+.sp-doc { flex: none; padding: 22px 14px; box-sizing: border-box; background: #F6F4FB; overflow: hidden; }
+.sp-k { font-size: 10px; font-weight: 800; letter-spacing: .1em; color: #7C63E6; }
+.sp-h { margin: 6px 0 12px; font-family: Georgia, serif; font-size: 22px; font-weight: 600; }
+.sp-p { font-size: 12.5px; line-height: 1.65; margin-bottom: 8px; color: #3D3850; white-space: pre-line; }
+.sp-sep { flex: none; width: 24px; display: flex; align-items: center; justify-content: center; background: #EEEBF5; }
+.sp-grip { width: 4px; height: 34px; border-radius: 2px; background: #B8B0D6; transition: height .25s cubic-bezier(.34,1.56,.64,1), background-color .2s; }
+.sp-sep.on .sp-grip { height: 50px; background: #7C63E6; }
+.sp-pre { flex: 1; min-width: 0; padding: 22px 14px; box-sizing: border-box; }
+.sp-poster { position: relative; height: 176px; border-radius: 90px 90px 6px 6px; overflow: hidden; background: linear-gradient(150deg, #FFC98A, #F08A6B 55%, #9A82F5); }
+.sp-sun { position: absolute; left: 50%; top: 92px; width: 96px; height: 96px; margin-left: -48px; border-radius: 50%; background: #FFE7A8; }
+.sp-hill { position: absolute; left: -10%; right: -10%; bottom: -30px; height: 70px; border-radius: 50% 50% 0 0; background: #5B4B9A; }

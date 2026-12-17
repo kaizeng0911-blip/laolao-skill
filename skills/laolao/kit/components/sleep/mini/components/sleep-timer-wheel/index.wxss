@@ -1,0 +1,3 @@
+.c-slp { position: relative; width: 100%; overflow: hidden; }
+.sl-scr { position: absolute; left: 0; top: 0; overflow: hidden; border-radius: 40px; transform-origin: 0 0; background: #03040f; box-shadow: 0 22px 50px -16px rgba(10,8,40,.55); }
+.sl-cv { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }

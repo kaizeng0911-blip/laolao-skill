@@ -1,0 +1,2 @@
+<canvas type="2d" id="wt" class="c-wt" style="height: {{h}}px"
+        bindtouchstart="onStart" catchtouchmove="onMove" bindtouchend="onEnd" bindtouchcancel="onEnd"></canvas>

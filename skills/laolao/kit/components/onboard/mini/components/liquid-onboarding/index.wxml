@@ -1,0 +1,17 @@
+<!-- Lucian UX/UI Prompt #383 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#383 -->
+<view class="c-ob {{out ? 'is-out' : ''}} {{inn ? 'is-in' : ''}}" style="background: {{pages[cur].color}};">
+  <canvas type="2d" id="obWave" class="ob-wv"></canvas>
+  <view class="ob-sk" bindtap="onSkip" aria-role="button">跳过</view>
+  <view class="ob-ct" aria-live="polite">
+    <view class="ob-ill">
+      <view wx:for="{{pages[cur].shapes}}" wx:key="index" class="ob-s"
+            style="left:{{item[0]}}px;top:{{item[1]}}px;width:{{item[2]}}px;height:{{item[3]}}px;border-radius:{{pages[cur].square ? '10px' : '50%'}};opacity:{{1 - index * 0.2}};"></view>
+    </view>
+    <view class="ob-h">{{pages[cur].title}}</view>
+    <view class="ob-p">{{pages[cur].body}}</view>
+  </view>
+  <view class="ob-ft">
+    <view class="ob-dots"><view wx:for="{{pages}}" wx:key="title" class="ob-dot {{index === cur ? 'on' : ''}}"></view></view>
+    <view class="ob-nx" style="color: {{pages[cur].color}};" bindtap="onNext" aria-role="button">{{cur === pages.length - 1 ? '开始学习' : '下一步'}}</view>
+  </view>
+</view>

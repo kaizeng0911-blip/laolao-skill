@@ -1,0 +1,18 @@
+.c-toast { position: relative; height: 300px; background: #F4F2EE; overflow: hidden; }
+.ts-tr { position: absolute; left: 50%; top: 46px; height: 40px; line-height: 40px; padding: 0 22px; border-radius: 20px; background: #fff;
+  box-shadow: 0 0 0 1px rgba(22,21,27,0.17); font-size: 14px; font-weight: 600; color: #16151B; transform: translateX(-50%); }
+.ts-tr:active { transform: translateX(-50%) scale(0.92); }
+.ts-rg { position: absolute; left: 50%; width: 296px; margin-left: -148px; bottom: 20px; transition: height 0.62s cubic-bezier(0.3, 1.42, 0.52, 1); }
+.ts-t { position: absolute; left: 0; right: 0; bottom: 0; height: 56px; display: flex; align-items: center; padding: 0 8px 0 14px; border-radius: 16px; background: #fff;
+  box-shadow: 0 0 0 1px rgba(22,21,27,0.17), 0 14px 30px -14px rgba(40,30,80,0.3); transform-origin: 50% 100%;
+  transition: transform 0.62s cubic-bezier(0.3, 1.42, 0.52, 1), opacity 0.3s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.ts-t.is-drag { transition: opacity 0.3s; }
+.ts-t.is-back > view { opacity: 0; }
+.ts-ic { width: 22px; height: 22px; line-height: 22px; border-radius: 11px; background: #119C72; color: #fff; font-size: 12px; text-align: center; font-weight: 700; margin-right: 11px; }
+.is-undo .ts-ic { background: #EAE7E1; color: #57535F; }
+.ts-tx { flex: 1; font-size: 13.5px; font-weight: 600; color: #16151B; }
+.ts-un { height: 28px; line-height: 28px; padding: 0 10px; border-radius: 8px; background: #F5F3EF; font-size: 12.5px; font-weight: 600; color: #16151B; margin-right: 4px; }
+.ts-x { width: 26px; height: 26px; line-height: 26px; text-align: center; color: #8E8A97; font-size: 18px; }
+.ts-pb { position: absolute; left: 16px; right: 16px; bottom: 0; height: 2px; border-radius: 2px; overflow: hidden; }
+.ts-pb-i { height: 100%; background: #119C72; opacity: 0.75; }
+.is-undo .ts-pb-i { background: #8E8A97; }

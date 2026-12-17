@@ -1,0 +1,18 @@
+<!-- 照 React Bits「BorderGlow」移植（MIT 协议）· https://reactbits.dev -->
+<view class="c-bglow">
+  <view class="bg-card {{open ? 'is-open' : ''}}" style="--on: {{on}}; --cursor-angle: {{angle}}deg;"
+    bindtouchstart="onTouch" bindtouchmove="onTouch" bindtouchend="onEnd" bindtap="onTap" aria-role="button" aria-label="单词卡 {{word}}，点一下看释义">
+    <view class="bg-edge"></view>
+    <view class="bg-in">
+      <view class="bg-top"><text class="bg-tag">六级</text><text class="bg-n">今日第 7 个</text></view>
+      <view class="bg-w">{{word}}</view>
+      <view class="bg-ph">{{phonetic}} <text class="bg-pos">{{pos}}</text></view>
+      <view class="bg-more" wx:if="{{open}}">
+        <view class="bg-zh">{{meaning}}</view>
+        <view class="bg-ex">{{example}}</view>
+        <view class="bg-exz">{{exampleZh}}</view>
+      </view>
+      <view class="bg-hint" wx:if="{{!open}}">点一下看释义</view>
+    </view>
+  </view>
+</view>

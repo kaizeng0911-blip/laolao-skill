@@ -1,0 +1,15 @@
+<!-- Lucian UX/UI Prompt #321 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#321 -->
+<view class="ct {{phase}}">
+  <view class="ct-nv"><text class="ct-brand">姥姥都能学</text>
+    <view class="ct-ls">
+      <view class="ct-mk" style="left: {{mkL}}px; width: {{mkW}}px;"></view>
+      <view wx:for="{{pages}}" wx:key="name" class="ct-ln {{index === marker ? 'on' : ''}}" data-i="{{index}}" bindtap="onTap" aria-role="button">{{item.name}}</view>
+    </view>
+  </view>
+  <view class="ct-pg">
+    <view class="ct-s ct-k" style="transition-delay: .05s;">{{pages[cur].kicker}}</view>
+    <view class="ct-s ct-h" style="transition-delay: .12s;">{{pages[cur].title}}</view>
+    <view class="ct-s ct-im ct-im{{cur}}" style="transition-delay: .22s;"></view>
+  </view>
+  <view class="ct-cu"><text>{{label}}</text></view>
+</view>

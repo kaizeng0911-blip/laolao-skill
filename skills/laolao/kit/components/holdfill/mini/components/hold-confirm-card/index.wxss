@@ -1,0 +1,23 @@
+.c-hf { position: relative; width: 100%; height: 400px; display: flex; align-items: center; justify-content: center; font-family: "PingFang SC", sans-serif; }
+.hf-card { position: relative; height: 352px; box-sizing: border-box; padding: 22px 20px 20px; display: flex; flex-direction: column; border-radius: 30px; background: #fff; box-shadow: 0 0 0 0.75px rgba(23,23,28,.07), 0 18px 40px -18px rgba(40,20,90,.28); }
+.hf-head { display: flex; align-items: center; }
+.hf-ico { width: 44px; height: 44px; border-radius: 13px; background: #f5f3ff; display: flex; align-items: center; justify-content: center; margin-right: 12px; flex: none; }
+.hf-glyph { font-size: 18px; color: #8b5cf6; transition: color .3s; }
+.ok .hf-glyph { color: #10b981; }
+.hf-tt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.hf-title { font-size: 18px; line-height: 22px; font-weight: 600; color: #17171c; }
+.hf-sub { font-size: 13px; line-height: 17px; margin-top: 3px; color: #8a8a96; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hf-chip { flex: none; display: flex; align-items: center; height: 26px; padding: 0 10px; margin-left: 8px; border-radius: 13px; font-size: 11.5px; font-weight: 600; color: #8a8a96; background: rgba(138,138,150,.10); transition: color .28s, background-color .28s; }
+.hf-dot { width: 6px; height: 6px; border-radius: 3px; margin-right: 6px; background: currentColor; }
+.hold .hf-chip { color: #d946ef; background: rgba(217,70,239,.10); }
+.ok .hf-chip { color: #10b981; background: rgba(16,185,129,.10); }
+.hf-well { margin: auto 0; padding: 0 14px; border-radius: 16px; background: #f7f7f9; }
+.hf-line { height: 0.75px; background: rgba(23,23,28,.07); }
+.hf-row { height: 38px; display: flex; align-items: center; justify-content: space-between; font-size: 13.5px; }
+.hf-row .k { color: #8a8a96; }
+.hf-row .v { font-weight: 500; color: #17171c; transition: color .3s; }
+.ok .hf-state { color: #10b981; }
+.hf-btn { position: relative; flex: none; height: 64px; }
+.hf-cv { position: absolute; left: -24px; top: -40px; pointer-events: none; }
+.hf-hint { height: 16px; margin-top: 13px; text-align: center; font-size: 12.5px; line-height: 16px; font-weight: 500; color: #a1a1ab; transition: color .25s; }
+.ok .hf-hint { color: #10b981; }

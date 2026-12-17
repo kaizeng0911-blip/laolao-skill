@@ -1,0 +1,16 @@
+<!-- Lucian UX/UI Prompt #435 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#435 -->
+<view class="c-toast">
+  <view class="ts-tr" bindtap="onSave">保存</view>
+  <view class="ts-rg" style="height: {{open && toasts.length > 1 ? toasts.length * 56 + (toasts.length - 1) * 8 : 76}}px"
+        bindlongpress="onOpen" bindtouchend="onClose" bindtouchcancel="onClose">
+    <view wx:for="{{toasts}}" wx:key="id" class="ts-t {{item.undone ? 'is-undo' : ''}} {{item.back ? 'is-back' : ''}} {{item.drag ? 'is-drag' : ''}}"
+          style="transform: translate3d({{item.x}}px, {{item.y}}px, 0) scale({{item.s}}); opacity: {{item.o}}; z-index: {{item.z}};"
+          data-id="{{item.id}}" bindtouchstart="onStart" bindtouchmove="onMove" bindtouchend="onEnd">
+      <view class="ts-ic">{{item.undone ? '↩' : '✓'}}</view>
+      <view class="ts-tx">{{item.undone ? '已撤销' : '修改已保存'}}</view>
+      <view wx:if="{{!item.undone}}" class="ts-un" catchtap="onUndo" data-id="{{item.id}}">撤销</view>
+      <view class="ts-x" catchtap="onX" data-id="{{item.id}}">×</view>
+      <view class="ts-pb"><view class="ts-pb-i" style="width: {{item.pct}}%"></view></view>
+    </view>
+  </view>
+</view>

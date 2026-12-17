@@ -1,0 +1,20 @@
+<!-- Lucian UX/UI Prompt #338 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#338 -->
+<view class="c-cube">
+  <text class="wc-k">今天的 4 个单词</text>
+  <view class="wc-main">
+    <view class="wc-sc" bindtouchstart="onHold" bindtouchend="onRelease">
+      <view class="wc-cube" style="transform: translateZ(-36px) rotateX({{turns * 90}}deg);">
+        <view wx:for="{{words}}" wx:key="*this" class="wc-f wc-f{{index}} {{index === idx ? 'on' : ''}}" style="visibility: {{vis[index] ? 'visible' : 'hidden'}};">{{item}}</view>
+      </view>
+    </view>
+    <view class="wc-ar">
+      <view class="wc-btn" bindtap="onUp" aria-role="button" aria-label="上一个词">︿</view>
+      <view class="wc-btn" bindtap="onDown" aria-role="button" aria-label="下一个词">﹀</view>
+    </view>
+  </view>
+  <view class="wc-d"><text class="wc-dt" animation="{{descAnim}}">{{descs[idx]}}</text></view>
+  <view class="wc-ft">
+    <view class="wc-dots"><view wx:for="{{words}}" wx:key="*this" class="wc-dot {{index === idx ? 'on' : ''}}" data-i="{{index}}" bindtap="onDot" aria-label="{{item}}"></view></view>
+    <view class="wc-bar"><view class="wc-bar-i" style="width: {{progress}}%; transition: width {{barMs}}ms linear;"></view></view>
+  </view>
+</view>

@@ -1,0 +1,19 @@
+<view class="c-gc" style="height: {{h}}px">
+  <view class="gc-card" style="{{cardSt}};transform: {{cardTf}};{{cardBg}}" catchtouchstart="onCardStart" catchtouchmove="onCardMove" catchtouchend="onCardEnd" catchtouchcancel="onCardEnd">
+    <canvas type="webgl" id="gc-gl" class="gc-cv"></canvas>
+    <view class="gc-txt" style="{{txtSt}}">
+      <view class="gc-row" style="{{rowSt}}">
+        <text class="gc-stars" style="{{starSt}}" space="nbsp">✱✱✱✱  ✱✱✱✱  ✱✱✱✱</text>
+        <text class="gc-l4" style="{{l4St}}">{{l4}}</text>
+      </view>
+      <text class="gc-lb" style="{{lbSt}}">余额</text>
+      <text class="gc-bal" style="{{balSt}}">{{bal}}</text>
+      <view class="gc-fill"></view>
+      <text class="gc-tier" style="{{tierSt}};opacity: {{tierOp}}">{{tier}}</text>
+    </view>
+  </view>
+  <view class="gc-pal" style="{{palSt}}">
+    <view wx:for="{{[0, 1, 2, 3]}}" wx:key="*this" class="gc-sw gc-sw{{item}}" style="transform: {{swTf[item]}}" data-i="{{item}}" catchtap="onSwatch"></view>
+    <view class="gc-ring" style="transform: translateX({{ringX}}px)"></view>
+  </view>
+</view>

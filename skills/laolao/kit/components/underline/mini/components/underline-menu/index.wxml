@@ -1,0 +1,10 @@
+<!-- Lucian UX/UI Prompt #373 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#373 -->
+<view class="ul">
+  <view class="ul-hd">菜单</view>
+  <view wx:for="{{links}}" wx:key="t" class="ul-row">
+    <view class="ul-a ul-{{index + 1}} {{on === index ? 'is-on' : ''}}" data-i="{{index}}" bindtap="onTap" aria-role="link">
+      {{item.t}}<view wx:if="{{index === 2}}" class="ul-w"><view class="ul-wave"></view></view>
+    </view>
+    <text class="ul-s">{{item.s}}</text>
+  </view>
+</view>

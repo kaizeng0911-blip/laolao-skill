@@ -1,0 +1,7 @@
+.c-gooey { display: flex; justify-content: center; padding: 40px 0; }
+.gn-nav { position: relative; padding: 6px; border-radius: 999px; background: rgba(255,255,255,.78); box-shadow: 0 0 0 1px rgba(24,24,27,.07), 0 22px 44px -22px rgba(60,40,140,.3); }
+.gn-cv { position: absolute; left: 6px; top: 6px; right: 6px; bottom: 6px; width: auto; height: auto; pointer-events: none; }
+.gn-list { position: relative; display: flex; }
+.gn-item { display: flex; align-items: center; height: 38px; padding: 0 15px; margin-right: 2px; border-radius: 999px; font-size: 14px; font-weight: 700; color: rgba(39,39,42,.62); transition: color .25s; }
+.gn-item.on { color: #fff; }
+.gn-ic { margin-right: 6px; font-size: 15px; }

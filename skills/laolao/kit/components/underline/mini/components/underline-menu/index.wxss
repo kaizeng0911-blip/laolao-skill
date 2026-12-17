@@ -1,0 +1,22 @@
+.ul { width: 340px; margin: 0 auto; padding: 24px 28px; box-sizing: border-box; border-radius: 30px; background: #FFFDF7; }
+.ul-hd { font-size: 10.5px; font-weight: 800; letter-spacing: .16em; color: #A19D92; margin-bottom: 8px; }
+.ul-row { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 6px; }
+.ul-s { font-size: 10px; font-weight: 600; color: #B5B1A6; }
+.ul-a { position: relative; display: inline-block; padding: 4px 0 8px; font-size: 30px; font-weight: 800; color: #1C1A2E; }
+.ul-a::before, .ul-a::after { content: ""; position: absolute; left: 0; bottom: 2px; height: 3px; border-radius: 2px; background: #7C63E6; }
+.ul-1::before, .ul-2::before, .ul-3::before, .ul-3::after, .ul-5::before { display: none; }
+.ul-1::after { right: 0; transform: scaleX(0); transform-origin: 100% 50%; transition: transform .35s cubic-bezier(.6,0,.2,1); }
+.ul-1.is-on::after { transform: scaleX(1); transform-origin: 0 50%; }
+.ul-2::after { right: 0; transform: scaleX(0); transition: transform .4s cubic-bezier(.3,1.4,.5,1); }
+.ul-2.is-on::after { transform: scaleX(1); }
+.ul-w { position: absolute; left: 0; right: 0; bottom: -2px; height: 12px; overflow: hidden; }
+.ul-wave { position: absolute; left: 0; top: 5px; width: 200%; height: 3px; background: #7C63E6; }
+/* 波浪：选中时换成一串半圆描边，往左流动 */
+.ul-3.is-on .ul-wave { top: 0; height: 12px; background: radial-gradient(circle at 5px 0, transparent 4px, #7C63E6 4.5px, #7C63E6 6px, transparent 6.5px) 0 6px / 20px 6px repeat-x, radial-gradient(circle at 15px 6px, transparent 4px, #7C63E6 4.5px, #7C63E6 6px, transparent 6.5px) 0 0 / 20px 6px repeat-x; animation: ul-flow 1s linear infinite; }
+@keyframes ul-flow { to { transform: translateX(-20px); } }
+.ul-4::before, .ul-4::after { height: 2px; right: 0; transform: scaleX(0); transition: transform .45s cubic-bezier(.6,0,.2,1); }
+.ul-4::before { bottom: 6px; transform-origin: 100% 50%; background: #F06595; }
+.ul-4::after { transform-origin: 0 50%; }
+.ul-4.is-on::before, .ul-4.is-on::after { transform: scaleX(1); }
+.ul-5::after { width: 6px; height: 6px; bottom: 0; border-radius: 3px; transition: width .5s cubic-bezier(.3,1.6,.5,1); }
+.ul-5.is-on::after { width: 100%; }
