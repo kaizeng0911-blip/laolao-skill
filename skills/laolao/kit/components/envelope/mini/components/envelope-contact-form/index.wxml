@@ -1,0 +1,25 @@
+<!-- Lucian UX/UI Prompt #428 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#428 -->
+<view class="c-envl {{stage === 'sent' ? 'is-sent' : ''}}">
+  <view class="ev-cd {{bad ? 'is-bad' : ''}} {{stage === 'fold' || stage === 'fly' || stage === 'sent' ? 'is-fold' : ''}} {{stage === 'fly' || stage === 'sent' ? 'is-fly' : ''}}">
+    <view class="ev-fm">
+      <view class="ev-r2">
+        <view class="ev-f"><text class="ev-lb">名字</text><input class="ev-in {{err0 ? 'is-err' : ''}}" placeholder="怎么称呼你" value="{{name}}" data-k="name" bindinput="onInput" /></view>
+        <view class="ev-f"><text class="ev-lb">邮箱</text><input class="ev-in {{err1 ? 'is-err' : ''}}" placeholder="you@example.com" value="{{email}}" data-k="email" bindinput="onInput" /></view>
+      </view>
+      <view class="ev-f"><text class="ev-lb">留言</text><textarea class="ev-in ev-tx {{err2 ? 'is-err' : ''}}" placeholder="想问什么都可以" value="{{msg}}" data-k="msg" bindinput="onInput" /></view>
+      <view class="ev-go {{stage === 'busy' ? 'is-busy' : ''}}" bindtap="onSend" aria-role="button">{{stage === 'busy' ? '' : '发送'}}</view>
+      <view wx:if="{{bad}}" class="ev-er">有空着的格子，或者邮箱格式不对</view>
+    </view>
+    <view class="ev-env">
+      <view class="ev-side ev-l"></view><view class="ev-side ev-r"></view><view class="ev-bot"></view>
+      <view class="ev-flap"></view>
+      <view class="ev-seal">♥</view>
+    </view>
+  </view>
+  <view class="ev-ok">
+    <view class="ev-ck">✓</view>
+    <text class="ev-ok-t">已发送</text>
+    <text class="ev-ok-p">一般 1 个工作日内回复你</text>
+    <view class="ev-again" bindtap="onAgain">再写一封</view>
+  </view>
+</view>

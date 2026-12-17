@@ -1,0 +1,63 @@
+{
+ "Version": 1.0,
+ "Metadata": {
+  "Project": "SwiftfulHaptics (MIT)",
+  "Created": "oscillate"
+ },
+ "Pattern": [
+  {
+   "Event": {
+    "EventDuration": 3,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.5
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 0
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 3,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.5
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.075
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 0
+   }
+  },
+  {
+   "ParameterCurve": {
+    "ParameterCurveControlPoints": [
+     {
+      "ParameterValue": 1,
+      "Time": 0
+     },
+     {
+      "ParameterValue": 1,
+      "Time": 0.5
+     },
+     {
+      "ParameterValue": 0,
+      "Time": 3
+     }
+    ],
+    "ParameterID": "HapticIntensityControl",
+    "Time": 0
+   }
+  }
+ ]
+}

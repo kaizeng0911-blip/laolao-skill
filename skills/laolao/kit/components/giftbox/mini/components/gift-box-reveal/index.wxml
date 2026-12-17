@@ -1,0 +1,11 @@
+<!-- Lucian UX/UI Prompt #342 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#342 -->
+<view class="c-gift {{open ? 'is-open' : ''}}">
+  <view class="gb-ray"></view>
+  <view class="gb-gift"><text class="gb-s">{{giftTitle}}</text><text class="gb-b">{{giftValue}}</text></view>
+  <view class="gb-box" bindtap="onOpen" aria-role="button" aria-label="礼物盒，点一下拆开">
+    <view class="gb-body"><view class="gb-rib"></view></view>
+    <view class="gb-lid"><view class="gb-rib2"></view><view class="gb-bow"><view class="gb-l"></view><view class="gb-r"></view><view class="gb-k"></view></view></view>
+  </view>
+  <view wx:for="{{sparks}}" wx:key="id" class="gb-sp" style="--dx: {{item.dx}}px; --dy: {{item.dy}}px; background: {{item.c}}; animation-delay: {{item.d}}s;"></view>
+  <view class="gb-re" bindtap="onWrap" aria-role="button">重新包好</view>
+</view>

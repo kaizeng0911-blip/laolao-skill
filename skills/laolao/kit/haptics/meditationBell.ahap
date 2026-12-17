@@ -1,0 +1,67 @@
+{
+ "Version": 1.0,
+ "Metadata": {
+  "Project": "SwiftfulHaptics (MIT)",
+  "Created": "meditationBell"
+ },
+ "Pattern": [
+  {
+   "Event": {
+    "EventDuration": 0,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.7
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.8
+     }
+    ],
+    "EventType": "HapticTransient",
+    "Time": 0
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 1.45,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.3
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": -0.4
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 0.05
+   }
+  },
+  {
+   "ParameterCurve": {
+    "ParameterCurveControlPoints": [
+     {
+      "ParameterValue": 0.4,
+      "Time": 0
+     },
+     {
+      "ParameterValue": 0.2,
+      "Time": 0.45
+     },
+     {
+      "ParameterValue": 0.1,
+      "Time": 1.05
+     },
+     {
+      "ParameterValue": 0,
+      "Time": 1.45
+     }
+    ],
+    "ParameterID": "HapticIntensityControl",
+    "Time": 0.05
+   }
+  }
+ ]
+}

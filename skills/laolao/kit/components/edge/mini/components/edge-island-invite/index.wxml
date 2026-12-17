@@ -1,0 +1,5 @@
+<view class="c-ei" style="height: {{h}}px">
+  <view class="ei-scr" style="{{scr}}" catchtouchstart="onStart" catchtouchmove="onMove" catchtouchend="onEnd" catchtouchcancel="onEnd">
+    <canvas type="2d" id="ei-cv" class="ei-cv"></canvas>
+  </view>
+</view>

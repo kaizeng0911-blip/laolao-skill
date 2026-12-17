@@ -1,0 +1,26 @@
+{
+ "Version": 1.0,
+ "Metadata": {
+  "Project": "SwiftfulHaptics (MIT)",
+  "Created": "keyboardTap"
+ },
+ "Pattern": [
+  {
+   "Event": {
+    "EventDuration": 0,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.4
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.9
+     }
+    ],
+    "EventType": "HapticTransient",
+    "Time": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+<!-- Lucian UX/UI Prompt #409 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#409 -->
+<view class="c-cookie">
+  <view class="ck-wrap {{phase}} {{entering ? 'is-in' : ''}}">
+    <view class="ck-card">
+      <view class="ck-main">
+        <view class="ck-t">可以用 Cookie 吗？</view>
+        <view class="ck-s">只用来让你用得更顺手。</view>
+        <view class="ck-act">
+          <view class="ck-btn ck-ess" bindtap="onEssential">仅必要</view>
+          <view class="ck-btn ck-ok" bindtap="onAllow">允许</view>
+        </view>
+      </view>
+      <view class="ck-pill">谢谢你</view>
+    </view>
+    <image class="ck-cookie" src="{{bitten ? bittenSrc : wholeSrc}}"/>
+    <view class="ck-crumbs">
+      <view wx:for="{{crumbs}}" wx:key="index" class="ck-crumb {{fallClass}}" style="{{item}}"></view>
+    </view>
+  </view>
+</view>

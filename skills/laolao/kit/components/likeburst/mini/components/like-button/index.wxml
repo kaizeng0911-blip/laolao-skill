@@ -1,0 +1,13 @@
+<view class="c-like">
+  <view class="t-like" bindtap="onTap">
+    <view class="t-like-icon {{popping ? 'is-pop' : ''}}">
+      <image class="t-like-heart t-like-off" src="{{off}}" style="opacity: {{liked ? 0 : 1}}"/>
+      <image class="t-like-heart" src="{{on}}" style="opacity: {{liked ? 1 : 0}}"/>
+      <view class="t-like-particles {{bursting ? 'is-bursting' : ''}}">
+        <view wx:for="{{dots}}" wx:key="index" class="t-like-dot" style="{{item}}"></view>
+      </view>
+    </view>
+    <text class="lk-txt">喜欢</text>
+    <text class="lk-n">{{count}}</text>
+  </view>
+</view>

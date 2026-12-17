@@ -1,0 +1,13 @@
+<!-- Lucian UX/UI Prompt #200 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#200 -->
+<view class="rc {{open ? 'expanded' : ''}}">
+  <view class="rc-h">This week.</view>
+  <view class="rc-total"><text class="rc-k">本周已学</text><view><text class="rc-n">{{total}}</text><text class="rc-u"> 词</text></view></view>
+  <view class="rc-btn" bindtap="toggle" aria-role="button" aria-label="{{open ? '收起明细' : '展开明细'}}">{{open ? '收起 ↑' : '明细 ↓'}}</view>
+  <view class="rc-fold">
+    <view class="rc-in">
+      <view wx:for="{{lines}}" wx:key="l" class="rc-line"><text>{{item.l}}</text><text>{{item.r}}</text></view>
+      <view class="rc-line sub"><text>正确率</text><text>{{accuracy}}</text></view>
+      <view class="rc-foot">THANK YOU · 下周见</view>
+    </view>
+  </view>
+</view>

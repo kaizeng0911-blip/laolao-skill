@@ -1,0 +1,16 @@
+.c-paypick { height: 300px; display: flex; align-items: center; justify-content: center; background: #F4F2EE; }
+.pp-ls { position: relative; width: 276px; }
+/* 选中框只有一个，滑到选中的那张卡上（卡高 54 + 间隔 8 = 62） */
+.pp-ring { position: absolute; left: 0; right: 0; top: 0; height: 54px; border-radius: 15px; box-shadow: 0 0 0 1.75px #6A57F2, 0 0 0 6px rgba(106,87,242,0.12); transition: transform 0.55s cubic-bezier(0.3, 1.45, 0.5, 1); pointer-events: none; z-index: 2; }
+.pp-c { position: relative; display: flex; align-items: center; height: 54px; margin-bottom: 8px; padding: 0 14px 0 12px; border-radius: 15px; background: #fff; box-shadow: 0 0 0 1px rgba(22,21,27,0.17), 0 6px 16px -12px rgba(40,30,80,0.3); transition: transform 0.45s cubic-bezier(0.34, 1.7, 0.5, 1); }
+.pp-c:active { transform: scale(0.97); transition: transform 0.1s; }
+.pp-mk { width: 46px; height: 30px; margin-right: 12px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 11.5px; font-weight: 800; color: #fff; }
+.pp-mk.is-card { background: #F5F3EF; color: #57535F; font-size: 16px; }
+.pp-mk.is-wx { background: #07C160; }
+.pp-mk.is-ali { background: #1677FF; font-size: 10.5px; }
+.pp-mk.is-ap { background: #111; font-size: 12px; }
+.pp-nm { flex: 1; font-size: 14.5px; font-weight: 600; color: #16151B; }
+.pp-rd { width: 22px; height: 22px; border-radius: 50%; box-shadow: inset 0 0 0 1.75px rgba(22,21,27,0.17); display: flex; align-items: center; justify-content: center; transition: background-color 0.2s, box-shadow 0.2s; }
+.pp-rd::after { content: ""; width: 9px; height: 9px; border-radius: 50%; background: #fff; transform: scale(0); transition: transform 0.2s; }
+.is-sel .pp-rd { background: #6A57F2; box-shadow: inset 0 0 0 1.75px #6A57F2; }
+.is-sel .pp-rd::after { transform: none; transition: transform 0.55s cubic-bezier(0.3, 1.9, 0.5, 1) 0.08s; }

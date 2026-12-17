@@ -1,0 +1,8 @@
+<!-- Lucian UX/UI Prompt #101 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#101 -->
+<view class="sp">
+  <view class="sp-doc" style="width: {{left}}px;"><text class="sp-k">LESSON 3</text><view class="sp-h">Sunset</view><view class="sp-p">The sky turns orange.
+天空变成了橙色。</view><view class="sp-p">Birds fly home.
+鸟儿飞回家。</view></view>
+  <view class="sp-sep {{drag ? 'on' : ''}}" bindtouchstart="onStart" catchtouchmove="onMove" bindtouchend="onEnd" aria-role="slider" aria-label="课文宽度 {{split}}%"><view class="sp-grip"></view></view>
+  <view class="sp-pre"><view class="sp-poster"><view class="sp-sun"></view><view class="sp-hill"></view></view></view>
+</view>

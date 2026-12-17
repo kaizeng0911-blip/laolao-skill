@@ -1,0 +1,11 @@
+<!-- Lucian UX/UI Prompt #340 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#340 -->
+<view class="kh">
+  <view class="kh-st">
+    <view wx:for="{{stars}}" wx:key="i" class="kh-star" style="left: {{item.x}}%; top: {{item.y}}%; animation-delay: {{item.d}}s;"></view>
+    <view class="kh-moon"></view><view class="kh-hill"></view>
+    <view class="kh-tt" style="opacity: {{o}}; transform: translateY({{(1 - o) * 20}}px);"><view class="kh-b">{{title}}</view><view class="kh-s">{{subtitle}}</view></view>
+    <canvas type="2d" id="khDoor" class="kh-door" style="opacity: {{dOp}};"></canvas>
+    <view class="kh-hint" style="opacity: {{ho}};">往下滑，从钥匙孔看进去</view>
+  </view>
+  <scroll-view class="kh-sc" scroll-y enhanced show-scrollbar="{{false}}" bindscroll="onScroll"><view style="height: 1000px;"></view></scroll-view>
+</view>

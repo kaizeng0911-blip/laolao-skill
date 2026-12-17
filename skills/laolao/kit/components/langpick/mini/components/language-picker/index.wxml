@@ -1,0 +1,15 @@
+<!-- Lucian UX/UI Prompt #448 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#448 -->
+<view class="c-langpick {{open ? 'is-open' : ''}}">
+  <view class="lp-w">
+    <view class="lp-b" bindtap="onToggle" aria-role="button" aria-label="切换语言">
+      <view class="lp-g {{spin ? 'is-spin' : ''}}"><view class="lp-mer"></view></view>
+      <text class="lp-lb {{swap ? 'is-in' : ''}}">{{langs[cur].name}}</text>
+      <text class="lp-cv">⌄</text>
+    </view>
+    <view class="lp-p">
+      <view wx:for="{{langs}}" wx:key="code" class="lp-o {{index === cur ? 'is-sel' : ''}}" style="transition-delay: 0s, {{60 + index * 30}}ms, {{60 + index * 30}}ms;" data-i="{{index}}" bindtap="onPick" aria-role="option" aria-selected="{{index === cur}}">
+        <text class="lp-n">{{item.name}}</text><text class="lp-c">{{item.code}}</text><text class="lp-ck">✓</text>
+      </view>
+    </view>
+  </view>
+</view>

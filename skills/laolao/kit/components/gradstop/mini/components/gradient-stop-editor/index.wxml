@@ -1,0 +1,9 @@
+<!-- Lucian UX/UI Prompt #115 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#115 -->
+<view class="gs">
+  <view class="gs-card" style="background: linear-gradient(90deg, #7FB2FF 0%, #A897FF {{pos}}%, #5FD3BA 100%);"><text class="gs-w">Aurora</text><text class="gs-m">n. 极光</text></view>
+  <view class="gs-track" style="background: linear-gradient(90deg, #7FB2FF, #A897FF {{pos}}%, #5FD3BA);" catchtouchstart="onMove" catchtouchmove="onMove" bindtouchend="onEnd">
+    <view class="gs-end e1"></view><view class="gs-end e2"></view>
+    <view class="gs-stop {{drag ? 'on' : ''}}" style="left: {{pos}}%;" aria-role="slider" aria-label="中间色标 {{pos}}%"><text class="gs-out">{{pos}}%</text></view>
+  </view>
+  <view class="gs-hint">拖中间的圆点，改变颜色交汇的位置</view>
+</view>

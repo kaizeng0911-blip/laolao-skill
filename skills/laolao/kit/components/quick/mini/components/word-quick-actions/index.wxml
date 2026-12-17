@@ -1,0 +1,27 @@
+<view class="c-qa" style="height: {{h}}px" bindtouchstart="onBg">
+  <view class="qa-card" style="transform: translate({{ox}}px, {{oy}}px) scale({{k}})">
+    <view class="qa-paper"></view>
+    <text class="qa-title" style="{{st.title}}">生词本</text>
+    <view class="qa-rows">
+      <view wx:for="{{words}}" wx:key="word" class="qa-row" style="{{st.rows[index]}}" data-i="{{index}}"
+            catchtouchstart="onRowDown" catchtouchmove="onRowMove" catchtouchend="onRowUp" catchtouchcancel="onRowUp">
+        <view class="qa-bg" style="{{st.bgs[index]}}"></view>
+        <view class="qa-tx"><text class="qa-word">{{item.word}}</text><text class="qa-sub">{{item.when}} · {{item.mean}}</text></view>
+        <view class="qa-badges">
+          <image class="qa-badge" src="{{icons.badgeKnown}}" style="{{st.known[index]}}"></image>
+          <image class="qa-badge" src="{{icons.badgeStar}}" style="{{st.star[index]}}"></image>
+        </view>
+      </view>
+    </view>
+    <view class="qa-foot" style="{{st.foot}}"><text>{{words.length}} 个单词</text><view class="qa-plus"><image src="{{icons.plus}}"></image></view></view>
+    <view class="qa-cap" style="{{st.cap}}">
+      <view wx:for="{{acts}}" wx:key="*this" class="qa-slot">
+        <view wx:if="{{index === 3}}" class="qa-div" style="{{st.div}}"></view>
+        <view class="qa-btn" style="{{st.btns[index]}}" data-a="{{index}}" catchtouchstart="onBtnDown" catchtouchend="onBtnUp">
+          <image src="{{st.lit[index] ? icons[item + 'On'] : icons[item]}}"></image>
+        </view>
+      </view>
+    </view>
+    <view class="qa-tip" style="{{st.tip}}"></view>
+  </view>
+</view>

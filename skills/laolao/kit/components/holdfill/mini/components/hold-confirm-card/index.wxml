@@ -1,0 +1,20 @@
+<view class="c-hf {{phase === 'charging' ? 'hold' : ''}} {{phase === 'success' ? 'ok' : ''}}">
+  <view class="hf-card" style="width: {{cardW}}px">
+    <view class="hf-head">
+      <view class="hf-ico"><text class="hf-glyph">{{phase === 'success' ? '✓' : '➤'}}</text></view>
+      <view class="hf-tt"><text class="hf-title">提交审核</text><text class="hf-sub">提交后要等审核完才能再改</text></view>
+      <view class="hf-chip"><view class="hf-dot"></view><text>{{copy.chip}}</text></view>
+    </view>
+    <view class="hf-well">
+      <view class="hf-row"><text class="k">应用</text><text class="v">专注森林 1.2.0</text></view>
+      <view class="hf-line"></view>
+      <view class="hf-row"><text class="k">截图</text><text class="v">8 张</text></view>
+      <view class="hf-line"></view>
+      <view class="hf-row"><text class="k">状态</text><text class="v hf-state">{{copy.state}}</text></view>
+    </view>
+    <view class="hf-btn" style="width: {{btnW}}px" bindtouchstart="onDown" catchtouchmove="onMove" bindtouchend="onUp" bindtouchcancel="onUp">
+      <canvas type="2d" id="hf" class="hf-cv" style="width: {{btnW + 48}}px; height: 144px"></canvas>
+    </view>
+    <text class="hf-hint">{{copy.hint}}</text>
+  </view>
+</view>

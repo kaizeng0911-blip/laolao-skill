@@ -1,0 +1,39 @@
+.c-envl { position: relative; height: 340px; display: flex; align-items: center; justify-content: center; background: #F4F2EE; overflow: hidden; }
+.ev-cd { position: relative; width: 284px; height: 236px; border-radius: 20px; background: #fff; overflow: hidden; box-shadow: 0 0 0 1px rgba(22,21,27,0.09), 0 20px 40px -26px rgba(40,30,80,0.3); transition: width 0.55s cubic-bezier(0.3, 1.25, 0.45, 1), height 0.55s cubic-bezier(0.3, 1.25, 0.45, 1), border-radius 0.45s, background-color 0.35s; }
+.ev-cd.is-bad { height: 254px; animation: ev-shake 0.42s cubic-bezier(0.36, 0.07, 0.19, 0.97); }
+@keyframes ev-shake { 15%, 55% { transform: translateX(-5px); } 35%, 75% { transform: translateX(5px); } }
+.ev-fm { padding: 16px; transition: opacity 0.2s; }
+.ev-r2 { display: flex; }
+.ev-r2 .ev-f { flex: 1; min-width: 0; }
+.ev-r2 .ev-f + .ev-f { margin-left: 8px; }
+.ev-f + .ev-f, .ev-r2 + .ev-f { margin-top: 10px; }
+.ev-lb { display: block; margin-bottom: 5px; font-size: 11px; font-weight: 700; color: #57535F; }
+.ev-in { height: 36px; padding: 0 11px; border-radius: 10px; background: #F5F3EF; box-shadow: inset 0 0 0 1px rgba(22,21,27,0.17); font-size: 12.5px; color: #16151B; }
+.ev-in.is-err { box-shadow: inset 0 0 0 1px #D93A55; }
+.ev-tx { width: auto; height: 48px; padding: 9px 11px; line-height: 1.5; }
+.ev-go { height: 40px; margin-top: 10px; border-radius: 11px; background: linear-gradient(120deg, #A897FF, #7FB2FF 55%, #5FD3BA); color: #fff; box-shadow: 0 10px 22px -12px rgba(120,130,240,0.5); font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.ev-go.is-busy::after { content: ""; width: 15px; height: 15px; border-radius: 50%; border: 2px solid #fff; border-right-color: transparent; animation: ev-spin 0.7s linear infinite; }
+@keyframes ev-spin { to { transform: rotate(360deg); } }
+.ev-er { margin-top: 8px; text-align: center; font-size: 11px; font-weight: 600; color: #D93A55; }
+/* 折起来：缩成信封大小、变纸色，封盖合上，火漆盖上去 */
+.ev-cd.is-fold { width: 132px; height: 90px; border-radius: 8px; background: #FFF4E2; }
+.ev-cd.is-fold .ev-fm { opacity: 0; }
+.ev-env { position: absolute; left: 0; top: 0; width: 132px; height: 90px; opacity: 0; transition: opacity 0.25s 0.25s; }
+.is-fold .ev-env { opacity: 1; }
+.ev-side { position: absolute; top: 0; width: 0; height: 0; border-top: 45px solid transparent; border-bottom: 45px solid transparent; }
+.ev-l { left: 0; border-left: 60px solid #F7E6C8; }
+.ev-r { right: 0; border-right: 60px solid #F7E6C8; }
+.ev-bot { position: absolute; left: 0; bottom: 0; width: 0; height: 0; border-left: 66px solid transparent; border-right: 66px solid transparent; border-bottom: 48px solid #FBEDD5; }
+.ev-flap { position: absolute; left: 0; top: 0; width: 0; height: 0; border-left: 66px solid transparent; border-right: 66px solid transparent; border-top: 54px solid #F1D9AE; transform-origin: 50% 0; transform: perspective(300px) rotateX(178deg); transition: transform 0.55s cubic-bezier(0.3, 1.3, 0.5, 1) 0.55s; }
+.is-fold .ev-flap { transform: perspective(300px) rotateX(0); }
+.ev-seal { position: absolute; left: 56px; top: 39px; width: 20px; height: 20px; line-height: 20px; border-radius: 50%; background: #E5484D; color: #fff; font-size: 11px; text-align: center; transform: scale(0) rotate(-30deg); transition: transform 0.45s cubic-bezier(0.3, 2, 0.5, 1) 1s; }
+.is-fold .ev-seal { transform: none; }
+.ev-cd.is-fly { animation: ev-fly 0.8s cubic-bezier(0.45, -0.15, 0.7, 0.5) forwards; }
+@keyframes ev-fly { 0% { transform: none; opacity: 1; } 18% { transform: translateY(6px) scale(0.97); opacity: 1; } 100% { transform: translate(150px, -190px) rotate(-18deg) scale(0.55); opacity: 0; } }
+/* 发送之后 */
+.ev-ok { position: absolute; left: 0; top: 0; right: 0; bottom: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity 0.35s, transform 0.55s cubic-bezier(0.3, 1.4, 0.5, 1), visibility 0s 0.5s; }
+.is-sent .ev-ok { opacity: 1; visibility: visible; transform: none; transition: opacity 0.4s, transform 0.6s cubic-bezier(0.3, 1.4, 0.5, 1), visibility 0s; }
+.ev-ck { width: 52px; height: 52px; margin-bottom: 12px; border-radius: 50%; background: rgba(17,156,114,0.14); box-shadow: inset 0 0 0 2px #119C72; color: #119C72; font-size: 24px; font-weight: 700; line-height: 52px; text-align: center; }
+.ev-ok-t { font-size: 18px; font-weight: 800; color: #16151B; }
+.ev-ok-p { margin-top: 6px; font-size: 12px; color: #8E8A97; }
+.ev-again { margin-top: 18px; height: 32px; line-height: 32px; padding: 0 14px; border-radius: 9px; background: #fff; box-shadow: inset 0 0 0 1px rgba(22,21,27,0.17); font-size: 12px; font-weight: 700; color: #16151B; }

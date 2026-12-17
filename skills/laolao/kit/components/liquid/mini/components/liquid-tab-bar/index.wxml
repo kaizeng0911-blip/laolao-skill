@@ -1,0 +1,5 @@
+<view class="c-lq" style="height: {{h}}px">
+  <view class="lq-scr" style="{{scr}}" catchtouchstart="onTap">
+    <canvas type="2d" id="lq-cv" class="lq-cv"></canvas>
+  </view>
+</view>

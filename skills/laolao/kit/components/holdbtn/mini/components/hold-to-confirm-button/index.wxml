@@ -1,0 +1,8 @@
+<!-- 照 React Bits「HoldButton」移植（MIT 协议）· https://reactbits.dev -->
+<view class="hb-btn {{holding ? 'is-holding' : ''}} {{done ? 'is-done' : ''}}" bindtouchstart="onStart" bindtouchmove="onMove" bindtouchend="onEnd" bindtouchcancel="onCancel"
+  aria-role="button" aria-label="{{done ? doneLabel : label}}，按住 2 秒确认">
+  <view class="hb-lb"><text class="hb-idle">{{label}}</text><text class="hb-done">{{doneLabel}}</text></view>
+  <view class="hb-fill" style="width: {{p}}%; transition: width {{ms}}ms {{holding ? 'linear' : 'cubic-bezier(.33,1,.68,1)'}};">
+    <view class="hb-lb hb-lb2" style="width: {{lbw}}px;"><text class="hb-idle">{{label}}</text><text class="hb-done">{{doneLabel}}</text></view>
+  </view>
+</view>

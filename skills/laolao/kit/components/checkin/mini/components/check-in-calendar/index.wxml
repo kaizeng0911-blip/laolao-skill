@@ -1,0 +1,45 @@
+<view class="c-cl" style="height: {{h}}px">
+  <view class="cl-card" style="transform: translate({{ox}}px, {{oy}}px) scale({{k}})" catchtouchstart="onStart" catchtouchend="onEnd">
+    <view class="cl-head">
+      <view class="cl-ttl"><text class="cl-title">11 月打卡</text><text class="cl-cap" style="{{st.capSt}}">{{st.cap}}</text></view>
+      <view class="cl-seg">
+        <view class="cl-thumb" style="{{st.thumb}}"></view>
+        <text class="cl-sl" style="{{st.seg[0]}}" data-x="0" catchtap="onSeg">周</text>
+        <text class="cl-sl" style="{{st.seg[1]}}" data-x="1" catchtap="onSeg">月</text>
+      </view>
+    </view>
+    <view class="cl-wd"><text wx:for="{{wd}}" wx:key="index" style="{{st.wd[index]}}">{{item}}</text></view>
+    <view class="cl-gclip" style="{{st.gclip}}">
+      <view class="cl-grid">
+        <view class="cl-ring" style="{{st.ring}}"></view>
+        <view class="cl-disk" style="{{st.disk}}"></view>
+        <view class="cl-nums">
+          <view wx:for="{{rows}}" wx:for-item="row" wx:for-index="r" wx:key="r" class="cl-row" style="{{st.rows[r]}}">
+            <view wx:for="{{row}}" wx:key="i" class="cl-cell {{item.today ? 'today' : ''}}" style="color: {{item.color}}" data-d="{{item.inMonth ? item.day : 0}}" data-r="{{r}}" catchtap="onDay">
+              {{item.day}}<view wx:if="{{item.dot}}" class="cl-dot" style="background: {{item.dot}}"></view>
+            </view>
+          </view>
+        </view>
+        <view class="cl-mask" style="{{st.mask}}">
+          <view class="cl-nums" style="{{st.inv}}">
+            <view wx:for="{{rows}}" wx:for-item="row" wx:for-index="r" wx:key="r" class="cl-row" style="{{st.rows[r]}}">
+              <view wx:for="{{row}}" wx:key="i" class="cl-cell cl-w {{item.today ? 'today' : ''}}">{{item.day}}</view>
+            </view>
+          </view>
+        </view>
+      </view>
+    </view>
+    <view class="cl-well" style="{{st.well}}">
+      <view wx:for="{{lists}}" wx:for-item="es" wx:for-index="k" wx:key="k" class="cl-list" style="{{st.lists[k]}}">
+        <view wx:if="{{!es.length}}" class="cl-empty" style="{{st.empty}}">这天没有打卡</view>
+        <view wx:for="{{es}}" wx:for-item="e" wx:for-index="i" wx:key="i" class="cl-ent {{i ? 'sep' : ''}}" style="{{st.ents[i]}}">
+          <view class="cl-bar" style="background: {{e.tone}}; opacity: {{e.done ? 1 : 0.35}}"></view>
+          <view class="cl-tx"><text class="cl-t1">{{e.title}}</text><text class="cl-t2">{{e.detail}}</text></view>
+          <text wx:if="{{i === 0 && es.length > 1 && st.badgeOn}}" class="cl-more" style="{{st.badge}}">+{{es.length - 1}}</text>
+          <text class="cl-time">{{e.time}}</text>
+        </view>
+      </view>
+    </view>
+    <view class="cl-touch" style="{{st.touch}}"></view>
+  </view>
+</view>

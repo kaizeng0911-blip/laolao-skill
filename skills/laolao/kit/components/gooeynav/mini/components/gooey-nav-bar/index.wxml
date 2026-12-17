@@ -1,0 +1,11 @@
+<!-- 照 React Bits「GooeyNav」移植（MIT 协议）· https://reactbits.dev -->
+<view class="c-gooey">
+  <view class="gn-nav">
+    <canvas type="2d" id="gnCanvas" class="gn-cv"></canvas>
+    <view class="gn-list">
+      <view wx:for="{{items}}" wx:key="label" class="gn-item {{index === current ? 'on' : ''}}" data-i="{{index}}" bindtap="onTap" aria-role="tab" aria-selected="{{index === current}}">
+        <text class="gn-ic">{{item.icon}}</text><text>{{item.label}}</text>
+      </view>
+    </view>
+  </view>
+</view>

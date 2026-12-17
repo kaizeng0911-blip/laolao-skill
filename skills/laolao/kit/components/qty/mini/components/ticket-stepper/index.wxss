@@ -1,0 +1,31 @@
+.c-sp { position: relative; width: 100%; overflow: hidden; font-family: "PingFang SC", sans-serif; }
+.sp-card { position: absolute; left: 0; top: 0; width: 346px; height: 346px; box-sizing: border-box; padding: 26px; display: flex; flex-direction: column; border-radius: 36px; transform-origin: 0 0; color: #141518;
+  background: radial-gradient(circle 250px at 10% 6%, rgba(237,229,255,.95), rgba(237,229,255,.45) 50%, rgba(237,229,255,0)), #fff; box-shadow: 0 0 0 0.5px rgba(20,21,24,.07), 0 18px 60px rgba(40,20,90,.08); }
+.sp-top { display: flex; align-items: flex-start; justify-content: space-between; }
+.sp-date { width: 60px; height: 60px; border-radius: 17px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: linear-gradient(#fff, #f6f2ff); box-shadow: 0 7px 24px rgba(167,139,250,.42); }
+.sp-wd { font-size: 10.5px; line-height: 13px; font-weight: 600; letter-spacing: 0.8px; color: rgba(20,21,24,.46); }
+.sp-day { font-size: 25px; line-height: 28px; font-weight: 600; letter-spacing: -0.6px; }
+.sp-pill { height: 26px; padding: 0 11px; border-radius: 13px; font-size: 12.5px; line-height: 26px; font-weight: 500; color: rgba(20,21,24,.5); background: rgba(255,255,255,.7); box-shadow: 0 0 0 0.5px rgba(20,21,24,.09); }
+.sp-fill { flex: 1; }
+.sp-title { font-size: 31px; line-height: 37px; font-weight: 600; letter-spacing: -0.6px; }
+.sp-sub { margin-top: 5px; font-size: 15.5px; line-height: 19px; color: rgba(20,21,24,.5); }
+.sp-line { height: 1px; margin-top: 22px; background: rgba(20,21,24,.07); }
+.sp-row { margin-top: 18px; display: flex; justify-content: space-between; font-size: 15px; line-height: 18px; }
+.sp-row .b { font-weight: 500; }
+.sp-row .s { color: rgba(20,21,24,.5); }
+.sp-bottom { margin-top: 20px; display: flex; align-items: flex-end; justify-content: space-between; }
+.sp-step { position: relative; width: 152px; height: 58px; box-sizing: border-box; padding: 7px; display: flex; align-items: center; border-radius: 29px; background: linear-gradient(rgba(255,255,255,.12), rgba(255,255,255,0) 50%), linear-gradient(135deg, #7c3aed, #a855f7 55%, #d946ef); }
+.sp-btn { position: relative; flex: none; width: 44px; height: 44px; border-radius: 22px; }
+.sp-ico { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.sp-bar { position: absolute; left: 50%; top: 50%; width: 13px; height: 2.2px; margin: -1.1px 0 0 -6.5px; border-radius: 2px; background: #fff; }
+.sp-bar.v { transform: rotate(90deg); }
+.sp-slot { position: relative; flex: none; width: 50px; height: 44px; }
+.sp-g { position: absolute; left: 0; right: 0; top: 0; height: 44px; line-height: 44px; text-align: center; font-size: 23px; font-weight: 600; color: #fff; }
+.sp-sum { display: flex; flex-direction: column; align-items: flex-end; padding-bottom: 4px; }
+.sp-label { font-size: 13px; line-height: 16px; color: rgba(20,21,24,.36); }
+.sp-amt { position: relative; height: 40px; display: flex; align-items: flex-end; }
+.sp-cur { font-size: 33px; line-height: 40px; font-weight: 600; letter-spacing: -0.6px; }
+.sp-cols { position: relative; height: 40px; }
+.sp-col { position: absolute; bottom: 0; width: 20.5px; height: 40px; transform-origin: 50% 100%; }
+.sp-g2 { position: absolute; left: 0; right: 0; bottom: 0; text-align: center; font-size: 33px; line-height: 40px; font-weight: 600; letter-spacing: -0.6px; }
+.sp-dec { padding-left: 1px; font-size: 19px; line-height: 28px; font-weight: 500; color: rgba(20,21,24,.36); }

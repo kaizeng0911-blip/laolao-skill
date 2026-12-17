@@ -1,0 +1,18 @@
+<!-- Lucian UX/UI Prompt #422 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#422 -->
+<view class="c-vstack">
+  <view class="vs-st" bindtouchstart="onStart" bindtouchmove="onMove" bindtouchend="onEnd" bindtouchcancel="onEnd">
+    <view wx:for="{{cards}}" wx:key="word" class="vs-cd {{item.top ? 'is-top' : ''}} {{item.fly ? 'is-fly' : ''}} {{item.drag ? 'is-drag' : ''}} {{item.lit ? 'is-on' : ''}}"
+          style="transform: translate({{item.x}}, {{item.y}}px) rotate({{item.r}}deg) scale({{item.s}}); opacity: {{item.o}}; z-index: {{item.z}};">
+      <view class="vs-hd">
+        <text class="vs-tag" style="color: {{item.color}}; background: {{item.soft}};">{{item.tag}}</text>
+        <view class="vs-sr">
+          <view wx:for="{{[0,1,2,3,4]}}" wx:for-item="k" wx:key="*this" class="vs-star {{k < item.level ? 'lit' : ''}}" style="animation-delay: {{180 + k * 80}}ms;">★</view>
+        </view>
+      </view>
+      <view class="vs-w">{{item.word}}</view>
+      <view class="vs-p">{{item.phonetic}}</view>
+      <view class="vs-m">{{item.meaning}}</view>
+      <view class="vs-e">{{item.example}}</view>
+    </view>
+  </view>
+</view>

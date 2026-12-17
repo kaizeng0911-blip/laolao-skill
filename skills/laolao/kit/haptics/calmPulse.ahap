@@ -1,0 +1,157 @@
+{
+ "Version": 1.0,
+ "Metadata": {
+  "Project": "SwiftfulHaptics (MIT)",
+  "Created": "calmPulse"
+ },
+ "Pattern": [
+  {
+   "Event": {
+    "EventDuration": 0.15,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.3
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": -0.5
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 0
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0.15,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.3
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": -0.5
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 0.617
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0.15,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.3
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": -0.5
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 1.233
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0.15,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.3
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": -0.5
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 1.85
+   }
+  },
+  {
+   "ParameterCurve": {
+    "ParameterCurveControlPoints": [
+     {
+      "ParameterValue": 0.1,
+      "Time": 0
+     },
+     {
+      "ParameterValue": 0.5,
+      "Time": 0.045
+     },
+     {
+      "ParameterValue": 0.1,
+      "Time": 0.15
+     }
+    ],
+    "ParameterID": "HapticIntensityControl",
+    "Time": 0
+   }
+  },
+  {
+   "ParameterCurve": {
+    "ParameterCurveControlPoints": [
+     {
+      "ParameterValue": 0.1,
+      "Time": 0
+     },
+     {
+      "ParameterValue": 0.5,
+      "Time": 0.045
+     },
+     {
+      "ParameterValue": 0.1,
+      "Time": 0.15
+     }
+    ],
+    "ParameterID": "HapticIntensityControl",
+    "Time": 0.617
+   }
+  },
+  {
+   "ParameterCurve": {
+    "ParameterCurveControlPoints": [
+     {
+      "ParameterValue": 0.1,
+      "Time": 0
+     },
+     {
+      "ParameterValue": 0.5,
+      "Time": 0.045
+     },
+     {
+      "ParameterValue": 0.1,
+      "Time": 0.15
+     }
+    ],
+    "ParameterID": "HapticIntensityControl",
+    "Time": 1.233
+   }
+  },
+  {
+   "ParameterCurve": {
+    "ParameterCurveControlPoints": [
+     {
+      "ParameterValue": 0.1,
+      "Time": 0
+     },
+     {
+      "ParameterValue": 0.5,
+      "Time": 0.045
+     },
+     {
+      "ParameterValue": 0.1,
+      "Time": 0.15
+     }
+    ],
+    "ParameterID": "HapticIntensityControl",
+    "Time": 1.85
+   }
+  }
+ ]
+}

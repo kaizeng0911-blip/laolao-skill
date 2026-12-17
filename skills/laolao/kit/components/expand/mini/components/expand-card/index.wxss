@@ -1,0 +1,21 @@
+.c-exp { position: relative; width: 100%; height: 400px; overflow: hidden; }
+.c-exp .glow, .c-exp .panel { position: absolute; left: 0; top: 0; }
+.c-exp .glow { border-radius: 50%; background: linear-gradient(90deg, #8b5cf6, #ec4899); }
+.c-exp .panel { background: #fff; overflow: hidden; transform-origin: 50% 50%; }
+.c-exp .it { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.c-exp .hdr { display: flex; justify-content: space-between; color: #9a9aa6; }
+.c-exp .hdr .tag { color: #7c3aed; font-weight: 600; }
+.c-exp .cover { overflow: hidden; background: linear-gradient(180deg, #8b5cf6, #ec4899); }
+.c-exp .cover .sun { position: absolute; left: 64%; top: 18%; width: 15%; padding-top: 15%; border-radius: 50%; background: rgba(255, 255, 255, .9); }
+.c-exp .cover .hill1 { position: absolute; left: -20%; top: 60%; width: 160%; height: 100%; border-radius: 50%; background: rgba(255, 255, 255, .22); }
+.c-exp .cover .hill2 { position: absolute; left: -30%; top: 75%; width: 170%; height: 100%; border-radius: 50%; background: rgba(255, 255, 255, .38); }
+.c-exp .cover .tree { position: absolute; left: 25.5%; top: 62%; width: 0; height: 0; border-left: 7px solid transparent; border-right: 7px solid transparent; border-bottom: 30px solid rgba(23, 23, 28, .55); }
+.c-exp .ttl { font-weight: 600; color: #17171c; letter-spacing: -0.6px; white-space: nowrap; }
+.c-exp .sum { color: #5d5d68; }
+.c-exp .foot { display: flex; align-items: center; }
+.c-exp .av { flex: none; border-radius: 50%; background: linear-gradient(135deg, #8b5cf6, #ec4899); }
+.c-exp .who { flex: 1; display: flex; flex-direction: column; }
+.c-exp .name { font-weight: 600; color: #17171c; }
+.c-exp .time { color: #9a9aa6; }
+.c-exp .pill { display: flex; align-items: center; background: #17171c; color: #fff; font-weight: 600; border-radius: 999px; transform-origin: 100% 50%; }
+.c-exp .x { display: flex; align-items: center; justify-content: center; border-radius: 50%; background: rgba(255, 255, 255, .9); color: #17171c; font-weight: 600; transform-origin: 50% 50%; }

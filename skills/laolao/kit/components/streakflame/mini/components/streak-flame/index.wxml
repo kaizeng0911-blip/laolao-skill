@@ -1,0 +1,11 @@
+<!-- Lucian UX/UI Prompt #379 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#379 -->
+<view class="c-flame {{done >= 7 ? 'is-week' : ''}}">
+  <view class="sf-glow" style="opacity: {{0.4 + done * 0.09}}; transform: scale({{0.8 + done * 0.06}});"></view>
+  <canvas type="2d" id="sfFlame" class="sf-fl" style="transform: scale({{0.8 + done * 0.05}});"></canvas>
+  <view class="sf-ct" aria-live="polite"><view class="sf-nw"><view class="sf-ns" style="transform: translateY({{-streak * 44}}px);"><text wx:for="{{nums}}" wx:key="*this" class="sf-n">{{item}}</text></view></view><text class="sf-u">天连续学习</text></view>
+  <view class="sf-wk">
+    <view wx:for="{{days}}" wx:key="*this" class="sf-d"><text class="sf-dy">{{item}}</text><view class="sf-dt {{index < done ? 'is-on' : ''}} {{index === done ? 'is-today' : ''}}"></view></view>
+  </view>
+  <view class="sf-bd">整周打卡！</view>
+  <view class="sf-go" bindtap="onCheckIn" aria-role="button">{{done >= 7 ? '开始下一周' : '今天学完了'}}</view>
+</view>

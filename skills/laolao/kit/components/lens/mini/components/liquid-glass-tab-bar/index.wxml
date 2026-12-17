@@ -1,0 +1,5 @@
+<view class="c-ln" style="height: {{h}}px">
+  <view class="ln-scr" style="{{scr}}" catchtouchstart="onStart" catchtouchmove="onMove" catchtouchend="onEnd" catchtouchcancel="onEnd">
+    <canvas type="webgl" id="ln-gl" class="ln-cv"></canvas>
+  </view>
+</view>

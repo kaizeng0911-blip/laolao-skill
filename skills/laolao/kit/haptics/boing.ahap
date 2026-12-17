@@ -1,0 +1,79 @@
+{
+ "Version": 1.0,
+ "Metadata": {
+  "Project": "SwiftfulHaptics (MIT)",
+  "Created": "boing"
+ },
+ "Pattern": [
+  {
+   "Event": {
+    "EventDuration": 0,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.8
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.4
+     }
+    ],
+    "EventType": "HapticTransient",
+    "Time": 0
+   }
+  },
+  {
+   "Event": {
+    "EventDuration": 0.25,
+    "EventParameters": [
+     {
+      "ParameterID": "HapticIntensity",
+      "ParameterValue": 0.8
+     },
+     {
+      "ParameterID": "HapticSharpness",
+      "ParameterValue": 0.4
+     }
+    ],
+    "EventType": "HapticContinuous",
+    "Time": 0.015
+   }
+  },
+  {
+   "ParameterCurve": {
+    "ParameterCurveControlPoints": [
+     {
+      "ParameterValue": 1,
+      "Time": 0
+     },
+     {
+      "ParameterValue": 0.5,
+      "Time": 0.1
+     },
+     {
+      "ParameterValue": 0,
+      "Time": 0.25
+     }
+    ],
+    "ParameterID": "HapticIntensityControl",
+    "Time": 0.015
+   }
+  },
+  {
+   "ParameterCurve": {
+    "ParameterCurveControlPoints": [
+     {
+      "ParameterValue": 0,
+      "Time": 0
+     },
+     {
+      "ParameterValue": -0.3,
+      "Time": 0.25
+     }
+    ],
+    "ParameterID": "HapticSharpnessControl",
+    "Time": 0.015
+   }
+  }
+ ]
+}

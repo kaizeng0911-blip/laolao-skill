@@ -1,0 +1,19 @@
+<!-- 照 React Bits「HoloCard」移植（MIT 协议）· https://reactbits.dev -->
+<view class="c-holo">
+  <view class="hc-card" bindtouchstart="onMove" bindtouchmove="onMove" bindtouchend="onEnd" bindtap="onTap" aria-role="button" aria-label="全息单词卡 {{word}}，点一下翻面"
+    style="transform: perspective(1100px) scale({{lift}}) rotateX({{tx}}deg) rotateY({{ty + (flipped ? 180 : 0)}}deg); transition: transform {{touching ? '.12s' : '.9s'}} cubic-bezier(.22,1,.36,1);">
+    <view class="hc-face hc-front" style="--lx: {{lx}}%; --ly: {{ly}}%;">
+      <view class="hc-top"><text>稀有单词卡</text><text class="hc-no">No. 0712</text></view>
+      <view class="hc-stars">★★★★★</view>
+      <view class="hc-box"><view class="hc-w">{{word}}</view><view class="hc-ph">{{phonetic}}</view><view class="hc-tip">点一下翻到背面看释义</view></view>
+      <view class="hc-ft">六级 · 已收集 12 / 60</view>
+      <view class="hc-foil"></view>
+      <view class="hc-glare"></view>
+    </view>
+    <view class="hc-face hc-back">
+      <text class="hc-k">释义</text><view class="hc-m">{{meaning}}</view>
+      <text class="hc-k">例句</text><view class="hc-e">{{example}}</view><view class="hc-ez">{{exampleZh}}</view>
+      <view class="hc-ft2">再点一下翻回正面</view>
+    </view>
+  </view>
+</view>

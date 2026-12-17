@@ -1,0 +1,8 @@
+<!-- Lucian UX/UI Prompt #113 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#113 -->
+<view class="pb">
+  <view class="pb-hd"><text class="pb-t">画一个单词图标</text><text class="pb-ct">{{count}} 格</text></view>
+  <view class="pb-grid" catchtouchstart="onStart" catchtouchmove="onMove" bindtouchend="onEnd">
+    <view wx:for="{{cells}}" wx:key="*this" class="pb-px {{item ? 'on' : ''}}"></view>
+  </view>
+  <view class="pb-ft"><text>点格子涂色，按住拖可以连着涂</text><view class="pb-rs" bindtap="reset">还原</view></view>
+</view>

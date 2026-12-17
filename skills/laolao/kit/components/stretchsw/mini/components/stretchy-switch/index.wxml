@@ -1,0 +1,13 @@
+<!-- Lucian UX/UI Prompt #013 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#013 -->
+<view class="c-ss {{on ? 'is-on' : ''}} {{stretch ? 'is-stretch' : ''}} {{dragging ? 'is-drag' : ''}}">
+  <view class="ss-sw" bindtap="onTap" bindtouchstart="onStart" bindtouchmove="onMove" bindtouchend="onEnd"
+        aria-role="switch" aria-checked="{{on}}" aria-label="{{title}}">
+    <view class="ss-knob" style="{{dragging ? 'left:' + dragLeft + 'px;width:' + dragW + 'px;' : ''}}">
+      <text class="ss-x">✕</text><text class="ss-v">✓</text>
+    </view>
+  </view>
+  <view class="ss-txt">
+    <view class="ss-lab">{{title}}</view>
+    <view class="ss-sub"><text class="ss-off">{{offText}}</text><text class="ss-on">{{onText}}</text></view>
+  </view>
+</view>

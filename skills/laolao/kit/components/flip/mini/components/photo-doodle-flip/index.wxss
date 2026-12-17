@@ -1,0 +1,3 @@
+.c-flp { position: relative; width: 100%; overflow: hidden; }
+.fl-scr { position: absolute; left: 0; top: 0; overflow: hidden; border-radius: 40px; transform-origin: 0 0; background: #efeff1; box-shadow: 0 22px 50px -16px rgba(30,30,50,.28); }
+.fl-cv { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }

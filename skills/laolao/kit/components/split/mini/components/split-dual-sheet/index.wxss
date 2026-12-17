@@ -1,0 +1,3 @@
+.c-sp2 { position: relative; width: 100%; overflow: hidden; }
+.s2-scr { position: absolute; left: 0; top: 0; overflow: hidden; border-radius: 40px; transform-origin: 0 0; background: #090a0e; box-shadow: 0 22px 50px -16px rgba(0,0,0,.45); }
+.s2-cv { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }

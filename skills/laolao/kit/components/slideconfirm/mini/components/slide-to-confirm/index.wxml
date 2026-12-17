@@ -1,0 +1,11 @@
+<!-- Lucian UX/UI Prompt #462 · MIT License (c) 2026 Seokwoooo · https://lucianlabs.dev/uxui-prompt/#462 -->
+<view class="c-slidecf {{done ? 'is-done' : ''}} {{dragging ? 'is-run' : ''}}">
+  <view class="sc-tr">
+    <view class="sc-fill" style="width: {{px + 60}}px;"></view>
+    <view class="sc-lb sc-sh" style="opacity: {{1 - p * 1.7}}; transform: translateX({{p * 18}}px);">向右滑动支付 ¥68</view>
+    <view class="sc-lb sc-ok">支付成功</view>
+    <view class="sc-th" style="transform: translateX({{px}}px) scale({{1 - sq}}, {{1 + sq * 0.5}});" bindtouchstart="onStart" catchtouchmove="onMove" bindtouchend="onEnd" bindtouchcancel="onEnd" aria-role="slider" aria-label="向右滑动支付 68 元">
+      <text class="sc-ar">»</text><text class="sc-ck">✓</text>
+    </view>
+  </view>
+</view>

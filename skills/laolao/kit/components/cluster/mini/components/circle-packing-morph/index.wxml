@@ -1,0 +1,5 @@
+<view class="c-clu" style="height: {{h}}px">
+  <view class="cu-scr" style="{{scr}}" catchtouchstart="onStart" catchtouchmove="onMove" catchtouchend="onEnd" catchtouchcancel="onEnd">
+    <canvas type="2d" id="cu-cv" class="cu-cv"></canvas>
+  </view>
+</view>

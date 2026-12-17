@@ -1,0 +1,34 @@
+<view class="c-wal" style="height: {{h}}px">
+  <view class="cw-scr" style="height: {{h}}px" bindtouchstart="onStart" catchtouchmove="onMove" bindtouchend="onEnd" bindtouchcancel="onCancel">
+    <view class="cw-glow" style="{{glowBg}};{{st.glow}}"></view>
+    <view class="cw-sheet" style="{{st.sheet}}">
+      <view class="cw-handle"></view>
+      <text class="cw-st">最近账单</text>
+      <view wx:for="{{bills}}" wx:key="name" class="cw-bill" style="{{st.bills[index]}}">
+        <view class="cw-cat" style="background: rgba({{st.tint}}, .14); color: rgb({{st.tint}})">{{item.c}}</view>
+        <view class="cw-bt"><text class="cw-bn">{{item.name}}</text><text class="cw-bd">{{item.time}}</text></view>
+        <text class="cw-amt {{item.isIn ? 'in' : ''}}">{{item.amt}}</text>
+      </view>
+    </view>
+    <view wx:for="{{skins}}" wx:key="kind" class="cw-card" style="background: linear-gradient(135deg, rgb({{item.c0}}), rgb({{item.c1}})); {{st.cards[index]}}">
+      <view class="cw-orb" style="{{orbs.o1}}; background: linear-gradient(230deg, rgba({{item.orb}}, .42), rgba({{item.orb}}, .04) 80%)"></view>
+      <view class="cw-orb" style="{{orbs.o2}}; background: rgba({{item.orb}}, .10)"></view>
+      <view class="cw-sheen" style="{{st.sheens[index]}}"></view>
+      <view class="cw-top"><text class="cw-kind">{{item.kind}}</text><image class="cw-glyph" src="{{item.icon}}"></image></view>
+      <view class="cw-bot"><text class="cw-name">{{item.name}}</text><text class="cw-money">{{item.amt}}</text></view>
+    </view>
+    <view class="cw-head" style="{{st.head}}">
+      <view class="cw-h0" style="{{st.h0}}">
+        <text class="cw-title">账本</text>
+        <view class="cw-pill"><image src="{{icons.plus}}"></image></view>
+        <view class="cw-pill"><image src="{{icons.search}}"></image></view>
+        <view class="cw-pill"><image src="{{icons.more}}"></image></view>
+      </view>
+      <view class="cw-h1" style="{{st.h1}}">
+        <view class="cw-pill"><image src="{{icons.close}}"></image></view>
+        <view class="cw-pill"><image src="{{icons.chart}}"></image></view>
+      </view>
+    </view>
+    <view class="cw-dot" style="{{st.dot}}"></view>
+  </view>
+</view>

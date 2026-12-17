@@ -1,0 +1,5 @@
+<view class="c-pel" style="height: {{h}}px">
+  <view class="pl-scr" style="{{scr}}" catchtouchstart="onStart" catchtouchmove="onMove" catchtouchend="onEnd" catchtouchcancel="onEnd">
+    <canvas type="2d" id="pl-cv" class="pl-cv"></canvas>
+  </view>
+</view>

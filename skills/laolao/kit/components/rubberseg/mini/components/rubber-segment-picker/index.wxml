@@ -1,0 +1,5 @@
+<!-- 照 React Bits「RubberSegment」移植（MIT 协议）· https://reactbits.dev -->
+<view class="rs" role="radiogroup" aria-label="筛选单词">
+  <view class="rs-thumb" style="left: {{l}}px; width: {{r - l}}px; transition: {{tr}};"></view>
+  <view wx:for="{{items}}" wx:key="*this" class="rs-item {{index === sel ? 'on' : ''}}" data-i="{{index}}" bindtap="onTap" aria-role="radio" aria-checked="{{index === sel}}">{{item}}</view>
+</view>
