@@ -1,6 +1,6 @@
 # 姥姥的 skill 库
 
-42 个别人做的 skill，2026-12-18 整理。先看总表，再看对应的小节。「演示」都来自作者自己的 GitHub 说明页，姥姥都能学没有逐个实测。
+45 个别人做的 skill，2026-12-18 整理。先看总表，再看对应的小节。「演示」都来自作者自己的 GitHub 说明页，姥姥都能学没有逐个实测。
 
 | id | 名字 | 分类 | 能做什么 | 要花钱吗 |
 |---|---|---|---|---|
@@ -46,6 +46,9 @@
 | game-studios | Claude Code Game Studios | 写代码 | 把 Claude Code 变成一个游戏工作室：说一句想做什么游戏，它问几个问题、写一页策划，再做出双击就能玩的网页小游戏，并自己测一遍。 | 免费 |
 | understand-anything | Understand Anything | 写代码 | 把一个项目的代码或文档变成能点、能搜、能提问的知识图谱，用大白话告诉你每个文件、每个函数是干什么的、怎么连在一起。 | 免费 |
 | last30days | last30days | 写作与调研 | 调研最近 30 天大家在聊什么：同时搜 Reddit、X、YouTube、TikTok、Hacker News 等 15 个以上的平台，按点赞、播放这些真实热度排序后总结给你。 | 部分要付费 |
+| ian-handdrawn-ppt | Ian Handdrawn PPT | PPT 与图表 | 把文章、笔记、PDF 变成一套中文手绘风的技术配图：21:9 的文章封面加 16:9 的正文配图，近白纸底、细铅笔线、浅色块、字少而准。 | 部分要付费 |
+| fancy-components | Fancy Components | 网页设计 | 一个好玩的 React 动效组件库：图片跟着鼠标拖尾、文字乱码翻转、弹性文字、视差排版……一个组件一条命令装进你的项目。 | 免费 |
+| hue | hue | 网页设计 | 给一个网址、品牌名或截图，它把这个品牌的配色、字体、间距、组件、深浅色模式整理成一套设计规范，存成一个新的 skill；以后 AI 做的每个界面都照着它来。 | 免费 |
 
 ## Scroll World（scroll-world）
 
@@ -642,4 +645,53 @@ git clone https://github.com/Donchitos/Claude-Code-Game-Studios.git my-game
 
 ```bash
 npx skills add mvanhorn/last30days-skill -g
+```
+
+## Ian Handdrawn PPT（ian-handdrawn-ppt）
+
+- 仓库：https://github.com/helloianneo/ian-handdrawn-ppt · ★ 1554 · 许可证 MIT
+- 分类：PPT 与图表 · 部分要付费
+- 能做什么：把文章、笔记、PDF 变成一套中文手绘风的技术配图：21:9 的文章封面加 16:9 的正文配图，近白纸底、细铅笔线、浅色块、字少而准。
+- 适合：中文技术文章、公众号的封面和系列配图；课程笔记、知识分享想配一套风格统一的手绘图
+- 别用在：需要能改的 PPTX、Keynote 或网页幻灯片：它出的是图片；手机信息流里要一眼抓人的流量封面，或数据很密的页面
+- 需要准备：skill 本身 MIT 免费（转载要保留作者 Ian 的名字）；要用带生图能力的 AI 来画：Codex 自带；Claude Code 没有内置生图，只能先做逐页规划，出图要另接生图服务（可能付费）
+- 备注：Stringers 实测：适合中文技术文章的 21:9 封面和 16:9 系列配图；不适合要可编辑 PPTX / Keynote / 网页幻灯片，也不适合信息流抓眼球封面和密集数据页。
+- 怎么装：用户可以直接对 AI 说「帮我安装这个 skill：https://github.com/helloianneo/ian-handdrawn-ppt ，把里面的 ian-handdrawn-ppt 文件夹放到你读取 skill 的位置。」
+
+```bash
+git clone https://github.com/helloianneo/ian-handdrawn-ppt.git
+cp -R ian-handdrawn-ppt/ian-handdrawn-ppt ~/.codex/skills/   # Codex
+cp -R ian-handdrawn-ppt/ian-handdrawn-ppt ~/.claude/skills/   # Claude Code
+```
+
+## Fancy Components（fancy-components）
+
+- 仓库：https://github.com/danielpetho/fancy · ★ 3361 · 许可证 MIT
+- 分类：网页设计 · 免费
+- 能做什么：一个好玩的 React 动效组件库：图片跟着鼠标拖尾、文字乱码翻转、弹性文字、视差排版……一个组件一条命令装进你的项目。
+- 适合：设计师、摄影师的作品集；创意工作室、个人品牌官网
+- 别用在：中文为主的页面：乱码翻字会变成英文字母串，中文字重也不会跟着「呼吸」；B 端后台、数据产品这类正经界面
+- 需要准备：MIT 开源免费；它不是 skill，是组件库，要装进一个用 React 和 shadcn 搭的项目，需要 Node.js
+- 备注：Stringers 实测：适合设计师 / 摄影师作品集与创意工作室官网；不适合中文为主的页面和 B 端后台。
+- 演示说明：作者的演示是官网每个组件页上的实时示例，用鼠标就能玩；这里的图是作者官网的分享封面。
+- 怎么装：用户可以直接对 AI 说「我的项目是 React + shadcn，帮我从 https://fancycomponents.dev 装 Image Trail（图片拖尾）组件，并放到作品集首页上。」
+
+```bash
+npx shadcn@latest add https://fancycomponents.dev/r/image-trail.json   # 以图片拖尾为例，其他组件换名字
+```
+
+## hue（hue）
+
+- 仓库：https://github.com/dominikmartn/hue · ★ 989 · 许可证 MIT
+- 分类：网页设计 · 免费
+- 能做什么：给一个网址、品牌名或截图，它把这个品牌的配色、字体、间距、组件、深浅色模式整理成一套设计规范，存成一个新的 skill；以后 AI 做的每个界面都照着它来。
+- 适合：想让 App 或网站一直保持同一种风格；喜欢某个网站的感觉，想做一套「灵感来自它」的设计规范
+- 别用在：只做一两个页面的小活：生成整套规范有点重；照搬别人品牌上线：用来学风格可以，Logo、品牌名和文案要换成自己的
+- 需要准备：MIT 开源免费；最后的自动检查要用 Node.js（可选）
+- 演示说明：截图是仓库里作者做好的示例网页（fizz、halcyon、ledger、stint 都是虚构品牌），我们在浏览器里打开后截的。
+- 怎么装：用户可以直接对 AI 说「帮我安装这个 skill：https://github.com/dominikmartn/hue ，然后用它照着我喜欢的网站生成一套设计规范。」
+
+```bash
+git clone https://github.com/dominikmartn/hue ~/.claude/skills/hue   # Claude Code
+git clone https://github.com/dominikmartn/hue ~/.agents/skills/hue   # Codex
 ```
