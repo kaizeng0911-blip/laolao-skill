@@ -1,6 +1,6 @@
 # 姥姥的 skill 库
 
-45 个别人做的 skill，2026-12-18 整理。先看总表，再看对应的小节。「演示」都来自作者自己的 GitHub 说明页，姥姥都能学没有逐个实测。
+52 个别人做的 skill，2026-12-18 整理。先看总表，再看对应的小节。「演示」都来自作者自己的 GitHub 说明页，姥姥都能学没有逐个实测。
 
 | id | 名字 | 分类 | 能做什么 | 要花钱吗 |
 |---|---|---|---|---|
@@ -49,6 +49,13 @@
 | ian-handdrawn-ppt | Ian Handdrawn PPT | PPT 与图表 | 把文章、笔记、PDF 变成一套中文手绘风的技术配图：21:9 的文章封面加 16:9 的正文配图，近白纸底、细铅笔线、浅色块、字少而准。 | 部分要付费 |
 | fancy-components | Fancy Components | 网页设计 | 一个好玩的 React 动效组件库：图片跟着鼠标拖尾、文字乱码翻转、弹性文字、视差排版……一个组件一条命令装进你的项目。 | 免费 |
 | hue | hue | 网页设计 | 给一个网址、品牌名或截图，它把这个品牌的配色、字体、间距、组件、深浅色模式整理成一套设计规范，存成一个新的 skill；以后 AI 做的每个界面都照着它来。 | 免费 |
+| icon-design | Icon Design | 网页设计 | 帮 App 和网站画图标、修图标：先看你项目里已经在用哪套图标，缺的照着同样的线条粗细补画；也能从零画一整套，画完放在浅色、深色背景和文字旁边逐个检查。 | 免费 |
+| garden-skills | Garden Skills | 视频动画 | 一位中文作者做的 8 个 skill 合集：用代码做动画短片、把资料排成好看的网页长文、画架构图和论文配图、做提示音和音效、把口播稿做成能录屏的网页演示，可以只挑其中一个装。 | 部分要付费 |
+| vibe-knowledge-film | Vibe Knowledge Film | 视频动画 | 做抖音上那种没有旁白、看底部字幕、屏幕上把这句话「演」出来的知识科普短片：给一个题目或一段文案，先写字幕和分镜，出 30 秒样片给你确认，再用代码一帧帧画完整片、自动配音效。 | 免费 |
+| rea-video | rea-video | 视频动画 | 给它一条视频，它逐个镜头告诉你是实拍、AI 生成、3D 还是代码做的动画，字幕、音效、配乐和剪辑节奏是怎么安排的，最后出一页看得懂的报告和「想做类似的片子该怎么做」的方案。 | 部分要付费 |
+| caveman | Caveman | 写代码 | 让 AI 说话变短：开场白、客套话、复述全去掉，先给答案再给理由，代码、命令和报错原样保留，能少用不少字数（token）。说一句「stop caveman」就恢复正常。 | 免费 |
+| drawio-skill | drawio-skill | PPT 与图表 | 用一句话画能接着改的 draw.io 图：架构图、流程图、数据库关系图、泳道图、思维导图都行，画完自己导出图片检查有没有重叠、字被截断再改；也能直接读代码、数据库表结构画成图。 | 免费 |
+| fast-anything | Fast Anything | 写代码 | 程序跑得慢时用：先测出时间花在哪个函数上，在一份副本里试着改，确认结果没变、而且确实快了，才把改动和省下的时间拿给你看，你同意后再改进项目，也能一键撤回。 | 免费 |
 
 ## Scroll World（scroll-world）
 
@@ -694,4 +701,110 @@ npx shadcn@latest add https://fancycomponents.dev/r/image-trail.json   # 以图�
 ```bash
 git clone https://github.com/dominikmartn/hue ~/.claude/skills/hue   # Claude Code
 git clone https://github.com/dominikmartn/hue ~/.agents/skills/hue   # Codex
+```
+
+## Icon Design（icon-design）
+
+- 仓库：https://github.com/Jaksenc/icon-design · ★ 1115 · 许可证 MIT
+- 分类：网页设计 · 免费
+- 能做什么：帮 App 和网站画图标、修图标：先看你项目里已经在用哪套图标，缺的照着同样的线条粗细补画；也能从零画一整套，画完放在浅色、深色背景和文字旁边逐个检查。
+- 适合：App 里缺几个图标，网上找来的和原来那套粗细、风格对不上；图标看着歪、偏、发虚，想让 AI 查出原因并修好
+- 别用在：做 Logo、App 桌面图标这类品牌图形：它只管界面里的小图标；彩色插画、复杂图案
+- 需要准备：MIT 开源免费；自带的检查工具要电脑上有 Python 3.10 以上，不用另外装包
+- 怎么装：用户可以直接对 AI 说「帮我安装这个 skill：https://github.com/Jaksenc/icon-design」
+
+```bash
+npx skills add Jaksenc/icon-design -g
+```
+
+## Garden Skills（garden-skills）
+
+- 仓库：https://github.com/ConardLi/garden-skills · ★ 17093 · 许可证 MIT
+- 分类：视频动画 · 部分要付费
+- 能做什么：一位中文作者做的 8 个 skill 合集：用代码做动画短片、把资料排成好看的网页长文、画架构图和论文配图、做提示音和音效、把口播稿做成能录屏的网页演示，可以只挑其中一个装。
+- 适合：想给 App 做宣传短片、片头动画，又不会用剪辑软件；要把一篇长文排成好看的网页，或者画一张还能在 PPT 里接着改的图
+- 别用在：剪辑实拍视频、真人出镜的片子：它做的是代码画出来的动画；不想在电脑上装 Node.js、ffmpeg 这些工具：大部分功能要在本机跑
+- 需要准备：MIT 开源免费；做视频要 Node.js 和 ffmpeg（都免费）；AI 生图（gpt-image-2）要你自己的 OpenAI 或兼容接口的密钥，按张付费；配音可以接 MiniMax、Gemini、OpenAI 的语音接口，也按量付费，不配就做无配音的版本；找音效是从 Pixabay、Freesound 等免费素材站下载，会记下每个文件的授权
+- 演示说明：卡片动画是作者 README 里用 motion-showreel 做的三段作品（每段 4 秒），我们按原样接在一起；截图里还有两张是 figure-studio 画的架构图。
+- 怎么装：用户可以直接对 AI 说「帮我看看这个 skill 合集，按我要做的东西挑一个装上：https://github.com/ConardLi/garden-skills」
+
+```bash
+npx skills add ConardLi/garden-skills
+npx skills add ConardLi/garden-skills -s motion-showreel   # 只装其中一个
+```
+
+## Vibe Knowledge Film（vibe-knowledge-film）
+
+- 仓库：https://github.com/HeyChengC/vibe-knowledge-film · ★ 2108 · 许可证 MIT
+- 分类：视频动画 · 免费
+- 能做什么：做抖音上那种没有旁白、看底部字幕、屏幕上把这句话「演」出来的知识科普短片：给一个题目或一段文案，先写字幕和分镜，出 30 秒样片给你确认，再用代码一帧帧画完整片、自动配音效。
+- 适合：给 App、公众号做 2 到 5 分钟讲原理、讲概念的横屏科普片；想把一个难懂的东西讲到外行一看就懂
+- 别用在：要真人口播、竖屏的短视频：它只做 16:9 横屏、没有人声；照着别人的爆款一比一翻做再发出去：仓库里两段学习对照片的字幕和画面版权归原作者
+- 需要准备：MIT 开源免费；电脑上要有 Google Chrome 和 ffmpeg（免费），第一次用要装几个 Python 包、下载开源字体
+- 演示说明：演示是作者用它做的《折叠》（讲蛋白质折叠）开头；截图里有两张是作者两条样片的关键帧拼图。
+- 怎么装：用户可以直接对 AI 说「帮我安装这个 skill，按它 README 里的步骤把依赖和字体也装好：https://github.com/HeyChengC/vibe-knowledge-film」
+
+```bash
+git clone https://github.com/HeyChengC/vibe-knowledge-film.git ~/.claude/skills/vibe-knowledge-film
+cd ~/.claude/skills/vibe-knowledge-film && pip install -r requirements.txt && python -m playwright install && python engine/get_fonts.py
+```
+
+## rea-video（rea-video）
+
+- 仓库：https://github.com/JuneYaooo/rea-video · ★ 21519 · 许可证 Apache-2.0
+- 分类：视频动画 · 部分要付费
+- 能做什么：给它一条视频，它逐个镜头告诉你是实拍、AI 生成、3D 还是代码做的动画，字幕、音效、配乐和剪辑节奏是怎么安排的，最后出一页看得懂的报告和「想做类似的片子该怎么做」的方案。
+- 适合：刷到一条做得好的宣传片、带货片，想知道它是怎么做出来的；做 App 宣传视频前，先拆几条同类视频学学节奏和做法
+- 别用在：把别人的视频换个产品一比一翻拍再发：学做法可以，照搬有版权风险；只想直接拿到一条成片：它只拆解、出方案，不生成视频
+- 需要准备：Apache-2.0 开源，拆解在本机跑、不花钱；要电脑上有 ffmpeg 和 Python 3.10 以上，第一次运行会自动下载几百 MB 的识别模型；可选：接一个能看视频的模型（Gemini、豆包等）判断更准，要你自己的密钥、按量付费，视频片段会发给那家服务商
+- 演示说明：截图是作者用它拆一条 3D 科普短片得出的分镜拼图，每格标着这个镜头的制作方式和把握有多大。
+- 怎么装：用户可以直接对 AI 说「帮我安装这个 skill：https://github.com/JuneYaooo/rea-video ，装好后拆解这条视频：（把视频文件路径贴在这里）」
+
+```bash
+npx skills add JuneYaooo/rea-video
+pip install "rea-video[ocr] @ git+https://github.com/JuneYaooo/rea-video"
+```
+
+## Caveman（caveman）
+
+- 仓库：https://github.com/JuliusBrussee/caveman · ★ 128520 · 许可证 Apache-2.0
+- 分类：写代码 · 免费
+- 能做什么：让 AI 说话变短：开场白、客套话、复述全去掉，先给答案再给理由，代码、命令和报错原样保留，能少用不少字数（token）。说一句「stop caveman」就恢复正常。
+- 适合：按用量付费、想让 AI 少花点钱；已经看得懂代码，嫌 AI 回答太啰嗦
+- 别用在：刚开始学、需要 AI 把每一步讲清楚的人：回答会短到看不懂；按次数收费的工具（比如 GitHub Copilot）：字少了也不省钱
+- 需要准备：只装 skill：Apache-2.0 开源免费，不联网、不上传任何东西；作者另有一个一键安装的命令行工具（npx @caveman-ai/cli），会接管 AI 的网络请求，并且默认上传使用统计（可以关）；新手不用装它
+- 怎么装：用户可以直接对 AI 说「帮我只安装 caveman 这个 skill，不要装它的命令行工具：https://github.com/JuliusBrussee/caveman」
+
+```bash
+npx skills add JuliusBrussee/caveman -g
+```
+
+## drawio-skill（drawio-skill）
+
+- 仓库：https://github.com/Agents365-ai/drawio-skill · ★ 11470 · 许可证 MITNC-1.0
+- 分类：PPT 与图表 · 免费
+- 能做什么：用一句话画能接着改的 draw.io 图：架构图、流程图、数据库关系图、泳道图、思维导图都行，画完自己导出图片检查有没有重叠、字被截断再改；也能直接读代码、数据库表结构画成图。
+- 适合：汇报、方案里要一张以后还能拖拽修改的流程图或架构图；想看清一个项目的数据库表、模块之间是怎么连的
+- 别用在：随手画的手绘风草图：作者建议改用他的 excalidraw-skill；插画、海报：它画的是方框和连线
+- 需要准备：免费；要装 draw.io 桌面版（免费，用来导出 PNG、PDF），自动排版要 Graphviz（免费、可选）；许可证是作者改过的 MIT：个人随便用，只是不授权给 Anthropic 公司本身
+- 怎么装：用户可以直接对 AI 说「帮我安装这个 skill：https://github.com/Agents365-ai/drawio-skill」
+
+```bash
+brew install --cask drawio
+npx skills add Agents365-ai/drawio-skill -g
+```
+
+## Fast Anything（fast-anything）
+
+- 仓库：https://github.com/EL4CTEO/fast-anything · ★ 8213 · 许可证 MIT / Apache-2.0
+- 分类：写代码 · 免费
+- 能做什么：程序跑得慢时用：先测出时间花在哪个函数上，在一份副本里试着改，确认结果没变、而且确实快了，才把改动和省下的时间拿给你看，你同意后再改进项目，也能一键撤回。
+- 适合：App 或网站的某个功能、某个脚本明显很慢，想知道慢在哪；AI 说「我优化好了」，你想看真实的前后对比数字
+- 别用在：界面卡顿、动画掉帧这类页面问题：它测的是能在终端里跑完的命令；还没有能跑起来的项目时
+- 需要准备：MIT / Apache-2.0 开源免费；要装 Node.js 24.14 以上和 Git，再装它的命令行工具
+- 怎么装：用户可以直接对 AI 说「帮我安装 Fast Anything，命令行工具和 skill 都装上：https://github.com/EL4CTEO/fast-anything」
+
+```bash
+npm i -g @el4cteo/fast-anything
+npx skills add EL4CTEO/fast-anything
 ```
