@@ -19,6 +19,25 @@ colors:
   score-good: "#1AC28B"
   streak-tint: "#FFECE7"
   streak: "#FF5A3C"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "白": 40   # #FFFFFF
+  "长春花蓝": 35   # #E7EDFF
+  "钴蓝": 8   # #3E7CF9
+  "紫": 2   # #6958EB
+  "灰紫": 1   # #818093
+  "墨蓝黑": 1   # #1C2230
+  "钴蓝底边": <1   # #2C5FD6
+  "暖黄": <1   # #FFC540
+  "洋红": <1   # #F11FDA
+  "薄荷绿": <1   # #1AC28B
+  "火苗橙": 0   # #FF5A3C
+  "图片 / 插画": 12
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [19, 28, 30, 34, 36]
+  body: 19
+  step: 1.17
+  weights: [400, 600, 700]
+  families: [sans]
 ---
 
 # Design System: Periwinkle Chat (iOS)

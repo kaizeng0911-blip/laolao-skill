@@ -17,6 +17,25 @@ colors:
   violet: "#9550EE"
   orchid: "#D84ED6"
   caret: "#8B5CF6"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "纯黑": 37   # #000000
+  "卡": 30   # #0D0C0F
+  "紫雾": 7   # #3F325A
+  "浮灰": 7   # #1D1C21
+  "细线": 4   # #2A2930
+  "暗银": 3   # #6E6D74
+  "白": 2   # #FFFFFF
+  "灰": 2   # #8E8C94
+  "亮银": 1   # #ECECF2
+  "蓝紫": <1   # #7A6FFD
+  "品红": <1   # #D84ED6
+  "图片 / 插画": 8
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [13, 18, 22, 30, 40, 56]
+  body: 18
+  step: 1.34
+  weights: [400, 600, 700, 800]
+  families: [sans]
 ---
 
 # Design System: Silver Haze (iOS)

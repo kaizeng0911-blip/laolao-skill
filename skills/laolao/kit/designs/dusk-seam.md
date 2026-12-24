@@ -18,6 +18,25 @@ colors:
   dusk-amber: "#F6A15B"
   dusk-sun: "#FBE3B5"
   paper: "#F1ECE2"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "纯黑": 45   # #000000
+  "深灰卡": 15   # #1C1C1E
+  "画布纸": 6   # #F1ECE2
+  "白": 6   # #FFFFFF
+  "浮灰": 5   # #2C2C2E
+  "暮紫": 3   # #2A214B
+  "系统灰": 3   # #8E8E93
+  "梅紫": 2   # #5B3B73
+  "玫粉": 1   # #E26A86
+  "橘": <1   # #F6A15B
+  "落日": <1   # #FBE3B5
+  "图片 / 插画": 14
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [13, 24, 32, 38, 40, 80]
+  body: 13
+  step: 1.44
+  weights: [400, 500, 600, 700]
+  families: [sans, serif]
 ---
 
 # Design System: Dusk Seam (iOS)

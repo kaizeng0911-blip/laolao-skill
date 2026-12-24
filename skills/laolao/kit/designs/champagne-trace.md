@@ -17,6 +17,25 @@ colors:
   gain-well: "#183A31"
   loss: "#E8737A"
   loss-well: "#3A1C1F"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "近黑": 54   # #030303
+  "深灰卡": 38   # #131313
+  "细线": 3   # #232325
+  "浮灰": 2   # #1E1E20
+  "灰": 1   # #8A8A8E
+  "深绿底": 1   # #183A31
+  "白": <1   # #F2F2F2
+  "深红底": <1   # #3A1C1F
+  "香槟金": <1   # #EDD8B1
+  "薄荷绿": <1   # #6EDBA4
+  "珊瑚红": 0   # #E8737A
+  "图片 / 插画": 1
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [14, 16, 19, 30, 34, 64]
+  body: 14
+  step: 1.36
+  weights: [300, 400, 500, 600]
+  families: [sans]
 ---
 
 # Design System: Champagne Trace (iOS)

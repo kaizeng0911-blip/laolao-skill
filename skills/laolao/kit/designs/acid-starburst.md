@@ -18,6 +18,24 @@ colors:
   smile: "#F0503C"
   heart: "#F2509C"
   on-acid: "#050407"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "纯黑": 45   # #050407
+  "深灰卡": 16   # #141318
+  "浮灰": 9   # #1E1E24
+  "紫罗兰": 9   # #8A84F6
+  "白": 3   # #FFFFFF
+  "荧光绿": 3   # #C5FB20
+  "橙": 2   # #FE9A0A
+  "灰": 1   # #9C9AA6
+  "红": <1   # #F0503C
+  "心粉": <1   # #F2509C
+  "图片 / 插画": 12
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [12, 17, 28, 30, 34, 64]
+  body: 17
+  step: 1.4
+  weights: [800, 900]
+  families: [sans]
 ---
 
 # Design System: Acid Starburst (iOS)

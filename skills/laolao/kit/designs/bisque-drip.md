@@ -22,6 +22,27 @@ colors:
   mustard: "#E4B65A"
   mint: "#90B8A4"
   plum: "#7A3348"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "陶坯": 32   # #E7DCCB
+  "奶白": 19   # #F3EFE3
+  "浅陶": 12   # #E0D4C6
+  "钴蓝": 9   # #4062A6
+  "焦糖": 8   # #6E3F2A
+  "印章": 6   # #C9B8A2
+  "咖啡字": 5   # #2C221C
+  "灰褐": 2   # #716655
+  "薄荷": 2   # #90B8A4
+  "柿橙": 2   # #DB773B
+  "芥黄": 1   # #E4B65A
+  "按钮": 1   # #2E2620
+  "梅紫": <1   # #7A3348
+  "图片 / 插画": 3
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [11, 14, 20, 38, 50, 72]
+  body: 14
+  step: 1.46
+  weights: [400, 600, 700]
+  families: [sans, serif]
 ---
 
 # Design System: Bisque Drip (iOS)

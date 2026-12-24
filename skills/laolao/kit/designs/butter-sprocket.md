@@ -17,6 +17,25 @@ colors:
   rainbow-red: "#E5484F"
   rainbow-orange: "#FDB54E"
   rainbow-green: "#71E082"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "近黑": 32   # #0C0B0E
+  "深灰卡": 18   # #1E1E20
+  "柱灰": 10   # #363538
+  "浮灰": 6   # #252527
+  "暖白": 5   # #F4F2EE
+  "灰": 5   # #8E8C90
+  "奶油黄": 2   # #F1EA7B
+  "漏光红": <1   # #E5484F
+  "日期橙": <1   # #E8803A
+  "漏光橙": <1   # #FDB54E
+  "漏光绿": <1   # #71E082
+  "图片 / 插画": 22
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [13, 17, 20, 28, 44, 76]
+  body: 17
+  step: 1.42
+  weights: [400, 500, 600, 700, 800, 900]
+  families: [mono, sans]
 ---
 
 # Design System: Butter Sprocket (iOS)

@@ -17,6 +17,22 @@ colors:
   candle: "#E2683A"
   white-card: "#FFFFFF"
   on-white: "#1E160F"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "深咖底板": 39   # #2B2119
+  "房间中调": 26   # #775B37
+  "暗处": 16   # #1E160F
+  "亮处": 6   # #CFA272
+  "白": 4   # #FFFFFF
+  "灯光奶白": 1   # #FCE3B9
+  "灯光琥珀": 1   # #E6A75A
+  "烛光橙": <1   # #E2683A
+  "图片 / 插画": 8
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [13, 18, 22, 30, 40, 56]
+  body: 18
+  step: 1.34
+  weights: [400, 500, 600, 700]
+  families: [sans]
 ---
 
 # Design System: Amber Pendant (iOS)

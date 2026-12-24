@@ -16,6 +16,23 @@ colors:
   cinnabar: "#DD5C46"
   cinnabar-deep: "#CC4C35"
   led-off: "#3D3B39"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "面板": 24   # #4A4846
+  "炭灰": 19   # #33302F
+  "LED 熄灭": 17   # #3D3B39
+  "奶油纸": 13   # #F8EBD4
+  "朱砂红": 9   # #DD5C46
+  "显示窗": 9   # #2A2827
+  "深褐": 3   # #2A2624
+  "灰米": 2   # #A8A294
+  "奶油白": 2   # #F3EADB
+  "图片 / 插画": 2
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [13, 17, 22, 26, 44, 48]
+  body: 17
+  step: 1.3
+  weights: [400, 500, 600]
+  families: [sans, serif]
 ---
 
 # Design System: Cinnabar Reel (iOS)

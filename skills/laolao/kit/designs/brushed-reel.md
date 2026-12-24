@@ -15,6 +15,24 @@ colors:
   panel-dim: "#8A8C8E"
   bar: "#8E9092"
   rec-red: "#E83B2F"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "深铝": 30   # #E6E8EA
+  "黑面板": 21   # #151515
+  "铝面": 18   # #EEF0F2
+  "刻线": 15   # #D9DBDD
+  "面板白": 11   # #F4F5F6
+  "墨": 2   # #1A1C1E
+  "钢灰": 1   # #6B6E71
+  "柱": 1   # #8E9092
+  "面板灰": <1   # #8A8C8E
+  "录音红": <1   # #E83B2F
+  "图片 / 插画": <1
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [12, 15, 18, 20, 44, 64]
+  body: 18
+  step: 1.4
+  weights: [200, 300, 400, 500]
+  families: [mono, sans]
 ---
 
 # Design System: Brushed Reel (iOS)

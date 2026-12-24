@@ -16,6 +16,24 @@ colors:
   coral: "#F4515A"
   burst-top: "#D74694"
   burst-bottom: "#6A3AD5"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "白卡": 34   # #FFFFFF
+  "浅冷灰": 22   # #EDF0EF
+  "浅灰": 18   # #ECEEEE
+  "柠檬绿": 7   # #CDFF2F
+  "近黑": 4   # #1B1A1D
+  "洋红": 2   # #D74694
+  "标题灰": 2   # #5A5E5F
+  "珊瑚红": 2   # #F4515A
+  "紫": 1   # #6A3AD5
+  "中灰": 1   # #6E7273
+  "图片 / 插画": 7
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [16, 17, 19, 40, 64, 80]
+  body: 16
+  step: 1.38
+  weights: [400, 600, 800, 900]
+  families: [sans]
 ---
 
 # Design System: Lime Deal (iOS)

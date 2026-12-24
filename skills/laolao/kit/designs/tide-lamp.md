@@ -18,6 +18,22 @@ colors:
   teal-deep: "#0C6478"
   butter: "#F4DD7A"
   white: "#FFFFFF"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "奶油": 27   # #FCFCF1
+  "画布顶": 17   # #B6E5EA
+  "浅水": 17   # #D4F1F3
+  "深青": 13   # #1D8FA8
+  "画布底": 11   # #F4FBFB
+  "描边": 6   # #8CC4CB
+  "黄油黄": 4   # #F4DD7A
+  "深青墨": 2   # #06505E
+  "图片 / 插画": 3
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [15, 16, 28]
+  body: 15
+  step: 1.37
+  weights: [500, 600, 700]
+  families: [sans]
 ---
 
 # Design System: Sea Glass (iOS)

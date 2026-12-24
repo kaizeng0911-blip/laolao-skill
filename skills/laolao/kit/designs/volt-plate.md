@@ -15,6 +15,23 @@ colors:
   volt-dim: "#3A4200"
   volt-tint: "#1C2008"
   on-volt: "#0D0C0F"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "近黑": 44   # #0D0C0F
+  "深灰卡": 28   # #1B1A1D
+  "浮灰": 7   # #28272C
+  "柱灰": 6   # #2C2B30
+  "主角卡底": 3   # #1C2008
+  "电光柠檬": 3   # #E4FF20
+  "白": 2   # #FFFFFF
+  "灰": 2   # #8E8E93
+  "暗柠檬": 1   # #3A4200
+  "图片 / 插画": 4
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [13, 19, 34, 44, 56, 64]
+  body: 19
+  step: 1.38
+  weights: [600, 700, 800, 900]
+  families: [sans]
 ---
 
 # Design System: Volt Plate (iOS)

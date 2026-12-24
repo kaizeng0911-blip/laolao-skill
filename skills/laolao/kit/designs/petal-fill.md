@@ -25,6 +25,28 @@ colors:
   periwinkle: "#9DB3E7"
   periwinkle-tint: "#E8ECFA"
   lilac-tint: "#F0E8FC"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "背景底": 28   # #FFF8FA
+  "白卡": 26   # #FFFFFF
+  "背景顶": 22   # #FEE4E8
+  "天蓝": 4   # #71D1E7
+  "玫红": 3   # #F15875
+  "浅玫": 2   # #FDC9D2
+  "桃": 2   # #FBA48F
+  "Ink": 2   # #1F1A1E
+  "薄荷": 1   # #79DCAF
+  "奶黄": 1   # #FCD46D
+  "珊瑚": 1   # #FE6963
+  "粉灰": 1   # #8A7F84
+  "玫粉": 1   # #FA5A89
+  "长春花": <1   # #9DB3E7
+  "图片 / 插画": 5
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [15, 19, 34, 44, 58]
+  body: 15
+  step: 1.4
+  weights: [400, 500, 700, 800]
+  families: [sans]
 ---
 
 # Design System: Petal Fill (iOS)

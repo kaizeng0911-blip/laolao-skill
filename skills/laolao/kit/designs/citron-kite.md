@@ -21,6 +21,26 @@ colors:
   royal: "#3B6FE0"
   blush: "#FEC5CF"
   scarlet: "#F2384F"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "浅灰蓝卡": 46   # #EEF0F6
+  "天蓝": 19   # #98C9F9
+  "靛紫": 11   # #43407D
+  "墨黑": 6   # #0B0C13
+  "薄荷": 3   # #A9D3CE
+  "明黄": 2   # #FBE44B
+  "柠檬黄绿": 2   # #E5F559
+  "柠檬绿": 2   # #CAE49B
+  "宝蓝": 1   # #3B6FE0
+  "雾蓝灰": 1   # #75889F
+  "红": 1   # #E8384F
+  "绿": <1   # #25C26E
+  "图片 / 插画": 6
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [17, 24, 34, 52, 56, 72]
+  body: 17
+  step: 1.33
+  weights: [600, 700, 800]
+  families: [sans]
 ---
 
 # Design System: Citron Kite (iOS)

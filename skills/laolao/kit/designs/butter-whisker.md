@@ -17,6 +17,25 @@ colors:
   blush-tint: "#FADCDD"
   sky: "#9CC3EC"
   sky-tint: "#E3EEFA"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "白底板": 34   # #FFFFFF
+  "浅灰卡": 29   # #F3F5F7
+  "柔光顶": 12   # #EEF3F1
+  "柔光底": 8   # #F6F0DE
+  "奶黄": 5   # #FFF6D9
+  "向日葵黄": 3   # #FEC721
+  "近黑": 2   # #1C1C1E
+  "灰": 2   # #8E8E93
+  "浅黄": 2   # #FDE8A6
+  "腮红粉": <1   # #F28B98
+  "天空蓝": <1   # #9CC3EC
+  "图片 / 插画": 3
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [15, 19, 28, 30, 40]
+  body: 28
+  step: 1.28
+  weights: [400, 600, 700]
+  families: [sans]
 ---
 
 # Design System: Butter Whisker (iOS)

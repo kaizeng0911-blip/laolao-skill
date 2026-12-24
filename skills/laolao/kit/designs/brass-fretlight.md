@@ -16,6 +16,25 @@ colors:
   teal-tag: "#A9C5CE"
   electric: "#1F6FEC"
   brick-light: "#4C3015"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "暖近黑": 34   # #0C0A08
+  "卡": 27   # #141211
+  "浮层": 9   # #1E1B18
+  "描边": 7   # #2A2622
+  "暗琥珀": 6   # #65532B
+  "琥珀": 2   # #EDB441
+  "卡其": 2   # #C7984C
+  "暖灰": 2   # #8C8780
+  "暖白": 1   # #F2EFEA
+  "浅青": <1   # #A9C5CE
+  "电光蓝": <1   # #1F6FEC
+  "图片 / 插画": 10
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [12, 17, 26, 34, 36, 48]
+  body: 17
+  step: 1.32
+  weights: [400, 600, 700]
+  families: [sans]
 ---
 
 # Design System: Brass Fretlight (iOS)

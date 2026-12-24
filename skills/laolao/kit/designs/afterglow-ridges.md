@@ -17,6 +17,23 @@ colors:
   cream-deep: "#F3D3A4"
   sun: "#FEF6DF"
   on-cream: "#2C1A10"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "山脊": 23   # #9A663F
+  "深山脊": 23   # #664533
+  "夕照": 11   # #ECBC81
+  "地面": 10   # #2C1005
+  "按钮字": 8   # #2C1A10
+  "暮紫褐": 8   # #715A5B
+  "奶油白": 3   # #FFF2DD
+  "暖黄": 2   # #F3D3A4
+  "白": 1   # #FFFFFF
+  "图片 / 插画": 10
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [13, 19, 36, 44, 48, 96]
+  body: 19
+  step: 1.49
+  weights: [500, 600, 700]
+  families: [sans]
 ---
 
 # Design System: Afterglow Ridges (iOS)

@@ -19,6 +19,24 @@ colors:
   orb-coral: "#FB6D64"
   orb-amber: "#F6A04A"
   you-blue: "#3B5BFF"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "奶油白": 61   # #FCF6EF
+  "浅沙丘": 11   # #FEE1C6
+  "白": 9   # #FFFFFF
+  "深沙丘": 8   # #FFA264
+  "暖橘": 3   # #F26A20
+  "深咖": 2   # #2A2420
+  "暖灰": 1   # #6E655E
+  "圆球粉": 1   # #FF6F8A
+  "圆球橘": <1   # #F6A04A
+  "你蓝": <1   # #3B5BFF
+  "图片 / 插画": 4
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [17, 20, 36, 44, 72]
+  body: 20
+  step: 1.43
+  weights: [400, 600, 700]
+  families: [sans]
 ---
 
 # Design System: Apricot Orb (iOS)

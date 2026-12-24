@@ -17,6 +17,23 @@ colors:
   red-tint: "#FFE3E8"
   on-dark: "#FFFFFF"
   on-dark-dim: "#A8AAAE"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "浅灰白": 32   # #F6F6F6
+  "胶囊灰": 13   # #ECECEC
+  "白卡": 13   # #FFFFFF
+  "碳纤维": 11   # #1F2125
+  "墨黑": 8   # #141414
+  "商品灰": 7   # #F0EFF2
+  "信号红": 4   # #E6002A
+  "中灰": 2   # #616161
+  "浅红": 1   # #FFE3E8
+  "图片 / 插画": 9
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [12, 17, 30, 36, 64]
+  body: 17
+  step: 1.52
+  weights: [400, 800, 900]
+  families: [sans]
 ---
 
 # Design System: Carbon Cornermark (iOS)

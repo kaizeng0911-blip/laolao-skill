@@ -17,6 +17,23 @@ colors:
   apricot-deep: "#F39A2C"
   bar-soft: "#FDE3BF"
   line: "#1A1612"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "白": 37   # #FFFFFF
+  "暖白": 33   # #FEFDF9
+  "杏白": 15   # #FEF1DE
+  "杏橘": 4   # #FBB051
+  "墨黑": 3   # #1A1612
+  "柱浅杏": 3   # #FDE3BF
+  "浅杏": 2   # #FDC77E
+  "杏橘晕染": 1   # #FEE5BD
+  "暖灰": 1   # #7A7268
+  "图片 / 插画": 2
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [18, 24, 34, 36, 40, 60]
+  body: 18
+  step: 1.27
+  weights: [500, 700, 800]
+  families: [sans]
 ---
 
 # Design System: Apricot Stencil (iOS)

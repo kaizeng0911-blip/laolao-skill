@@ -16,6 +16,24 @@ colors:
   lilac: "#B59BE6"
   photo-top: "#D7D9D9"
   photo-bottom: "#3E4042"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "浅灰底": 37   # #EFEFEF
+  "白卡": 18   # #FFFFFF
+  "浅灰": 10   # #A5A7A9
+  "主角卡底": 8   # #26282A
+  "近黑": 8   # #0A0A0A
+  "中灰": 7   # #6E6E70
+  "细线": 6   # #E1E1E1
+  "按钮黑": 5   # #1D1F20
+  "浅灰白": 1   # #F6F6F6
+  "淡紫": <1   # #B59BE6
+  "图片 / 插画": <1
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [10, 15, 18, 30, 44]
+  body: 15
+  step: 1.45
+  weights: [400, 500, 600, 700, 800]
+  families: [sans, serif]
 ---
 
 # Design System: Basalt Period (iOS)

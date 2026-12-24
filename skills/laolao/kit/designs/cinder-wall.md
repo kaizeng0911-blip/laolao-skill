@@ -20,6 +20,26 @@ colors:
   poster-mustard: "#F8C93A"
   player-top: "#0A2440"
   player-bottom: "#03111C"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "近黑": 46   # #0C0B0E
+  "深灰卡": 14   # #17191A
+  "浮灰": 11   # #232428
+  "海报海军蓝": 10   # #172F5E
+  "暖白": 4   # #F4F1EA
+  "余烬橙": 2   # #F87529
+  "海报奶油": 2   # #F1E3BF
+  "海报砖红": 1   # #C9542E
+  "灰": 1   # #8C8D90
+  "火光深": 1   # #F05A1E
+  "海报芥黄": <1   # #F8C93A
+  "火光亮": <1   # #FFA24A
+  "图片 / 插画": 6
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [13, 19, 40, 44, 76, 80]
+  body: 19
+  step: 1.44
+  weights: [500, 600, 900]
+  families: [sans]
 ---
 
 # Design System: Cinder Wall (iOS)

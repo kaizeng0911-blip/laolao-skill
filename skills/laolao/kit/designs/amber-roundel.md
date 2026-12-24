@@ -21,6 +21,25 @@ colors:
   poster-cream: "#F6F0E4"
   poster-red: "#E0303A"
   poster-yellow: "#F0C02A"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "纯黑": 74   # #0D0D0D
+  "海军蓝": 4   # #1B1F4B
+  "细线": 3   # #2A2A2A
+  "奶白": 3   # #F6F0E4
+  "粉": 3   # #FE5C89
+  "宝蓝": 2   # #2442E4
+  "白": 2   # #FFFFFF
+  "深青": 1   # #0C5A6C
+  "灰": 1   # #959595
+  "信号琥珀": 1   # #FFA301
+  "绿": <1   # #06905A
+  "图片 / 插画": 5
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [12, 19, 26, 36, 64, 104]
+  body: 19
+  step: 1.54
+  weights: [700, 800, 900]
+  families: [sans]
 ---
 
 # Design System: Amber Roundel (iOS)

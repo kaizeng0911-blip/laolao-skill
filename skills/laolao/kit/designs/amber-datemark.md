@@ -15,6 +15,22 @@ colors:
   red: "#E8453C"
   bar: "#747474"
   on-white: "#000000"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "纯黑": 42   # #000000
+  "近黑卡": 12   # #0D0C0F
+  "深灰": 10   # #1C1B20
+  "白": 2   # #FFFFFF
+  "竖条灰": 2   # #747474
+  "灰": 1   # #8E8D93
+  "琥珀": <1   # #F6A727
+  "红": <1   # #E8453C
+  "图片 / 插画": 31
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [12, 17, 34, 40, 44, 72]
+  body: 17
+  step: 1.43
+  weights: [500, 700]
+  families: [mono, sans]
 ---
 
 # Design System: Amber Datemark (iOS)

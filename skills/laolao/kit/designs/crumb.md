@@ -20,6 +20,27 @@ colors:
   plate-straw: "#E9D08B"
   plate-olive: "#AEA982"
   plate-dark: "#38322B"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "纸": 56   # #F0EAD8
+  "浅纸": 13   # #F8F4EC
+  "贴纸白": 8   # #FCFAF6
+  "细线": 4   # #D9D2BE
+  "墨": 4   # #1F1E1B
+  "灰绿": 3   # #98A599
+  "淡": 2   # #ABA38C
+  "次要": 2   # #696457
+  "黄油": 2   # #F8E199
+  "暮蓝": 2   # #9EAAB4
+  "暖黑": 2   # #38322B
+  "陶土": 1   # #D3A58E
+  "瓶绿": <1   # #23866F
+  "图片 / 插画": <1
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [9.5, 14, 16, 22, 31, 57]
+  body: 14
+  step: 1.43
+  weights: [400, 600, 700]
+  families: [sans, serif]
 ---
 
 # Design System: Pen & Plate (iOS)

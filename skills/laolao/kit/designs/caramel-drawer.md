@@ -21,6 +21,27 @@ colors:
   honey: "#EEAA3F"
   sage: "#B5CDB7"
   cocoa-swatch: "#7A5446"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "奶油": 26   # #FEF4EA
+  "白卡": 23   # #FFFFFF
+  "焦糖": 17   # #C98450
+  "燕麦": 12   # #F5E3D4
+  "沙": 7   # #F5E8DC
+  "可可": 2   # #8A6451
+  "鼠尾草": 1   # #B5CDB7
+  "黑胶囊": 1   # #1C1A19
+  "暖近黑": 1   # #1E1A17
+  "蜜桃": 1   # #F2A27E
+  "暖灰": 1   # #8A7F76
+  "陶土": 1   # #E17861
+  "蜂蜜": <1   # #EEAA3F
+  "图片 / 插画": 5
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [14, 16, 19, 34, 40, 64]
+  body: 16
+  step: 1.36
+  weights: [400, 600, 700]
+  families: [sans]
 ---
 
 # Design System: Caramel Drawer (iOS)

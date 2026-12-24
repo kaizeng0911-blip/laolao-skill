@@ -17,6 +17,25 @@ colors:
   sun: "#FCEBB0"
   hill-orange: "#F57A4A"
   sea-blue: "#2C4FD8"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "淡天蓝": 34   # #E7EEFE
+  "白": 30   # #FFFFFF
+  "淡蓝灰": 16   # #EEF2FC
+  "淡紫蓝": 3   # #A9B4F5
+  "海蓝": 2   # #2C4FD8
+  "钴蓝": 2   # #1F3DFF
+  "山丘橙": 2   # #F57A4A
+  "深海军蓝": 1   # #0F1440
+  "灰蓝": 1   # #6B7393
+  "番茄橙": <1   # #FF4A2A
+  "太阳": <1   # #FCEBB0
+  "图片 / 插画": 8
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [12, 17, 30, 34, 36, 42]
+  body: 17
+  step: 1.28
+  weights: [600, 700, 800]
+  families: [mono, sans]
 ---
 
 # Design System: Airmail Perf (iOS)

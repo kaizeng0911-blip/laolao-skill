@@ -19,6 +19,25 @@ colors:
   status-dot: "#F5E33A"
   meter-on: "#3EC3F1"
   meter-off: "#3A383E"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "屏幕": 17   # #16151A
+  "枪灰外壳": 17   # #6F6B6C
+  "天蓝外壳": 14   # #0CA7DE
+  "葡萄紫外壳": 13   # #702577
+  "洋红": 12   # #BD1C69
+  "奶白键": 4   # #F3F1ED
+  "粉": 3   # #F6B4CF
+  "玫红外壳": 3   # #BE1C67
+  "浅天蓝": 2   # #A6E0F6
+  "青柠": 2   # #A1CF69
+  "状态黄": <1   # #F5E33A
+  "图片 / 插画": 13
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [11, 15, 40, 44]
+  body: 15
+  step: 1.59
+  weights: [400, 500, 600, 900]
+  families: [sans]
 ---
 
 # Design System: Candy Wheel (iOS)

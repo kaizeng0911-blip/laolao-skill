@@ -20,6 +20,27 @@ colors:
   tint-straw: "#F3E1A8"
   tint-sage: "#DBE4D5"
   tint-mist: "#E1E1EA"
+ratio:   # 面积占比 %，从 4 张截图实测（scripts/measure_ratio.py）；点缀色少才有效果，照这个比例用
+  "背景": 42   # #F6F5F0
+  "白卡": 40   # #FFFFFF
+  "AI 气泡": 8   # #EAEAE4
+  "三级文字": 2   # #A0A09C
+  "分割线": 2   # #EBEBEB
+  "次要文字": 1   # #626261
+  "主按钮": 1   # #111111
+  "标题": 1   # #000000
+  "雾紫": 1   # #E1E1EA
+  "正文": 1   # #1A1814
+  "灰绿": <1   # #DBE4D5
+  "麦黄": <1   # #F3E1A8
+  "信号橙": <1   # #D6724F
+  "图片 / 插画": <1
+type:    # 字号阶梯（pt），只用这几级；相邻两级平均差 step 倍
+  scale: [14, 16.5, 18, 26, 37, 50]
+  body: 16.5
+  step: 1.29
+  weights: [400, 500, 600]
+  families: [sans, serif]
 ---
 
 # Design System: Linen Queue (iOS)
