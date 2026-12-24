@@ -1,0 +1,5529 @@
+{
+ "components": {
+  "expand": {
+   "name": "卡片原地展开",
+   "tags": [
+    "卡片",
+    "弹窗",
+    "点卡片展开详情，再点一下收起；不点它会自己循环"
+   ],
+   "files": [
+    "kit/components/expand/README.md",
+    "kit/components/expand/android/ExpandCard.kt",
+    "kit/components/expand/android/Theme.kt",
+    "kit/components/expand/ios/ExpandCard.swift",
+    "kit/components/expand/ios/Theme.swift",
+    "kit/components/expand/mini/components/expand-card/index.js",
+    "kit/components/expand/mini/components/expand-card/index.json",
+    "kit/components/expand/mini/components/expand-card/index.wxml",
+    "kit/components/expand/mini/components/expand-card/index.wxss"
+   ]
+  },
+  "fan": {
+   "name": "扇面抽牌",
+   "tags": [
+    "卡片",
+    "滑动",
+    "选择器",
+    "左右拖动换牌，点哪张就翻到哪张；点正中那张它会跳一下"
+   ],
+   "files": [
+    "kit/components/fan/README.md",
+    "kit/components/fan/android/FanDeckPicker.kt",
+    "kit/components/fan/android/Theme.kt",
+    "kit/components/fan/ios/FanDeckPicker.swift",
+    "kit/components/fan/ios/Theme.swift",
+    "kit/components/fan/mini/components/fan-deck-picker/index.js",
+    "kit/components/fan/mini/components/fan-deck-picker/index.json",
+    "kit/components/fan/mini/components/fan-deck-picker/index.wxml",
+    "kit/components/fan/mini/components/fan-deck-picker/index.wxss"
+   ]
+  },
+  "island": {
+   "name": "灵动岛提示",
+   "tags": [
+    "弹窗",
+    "进度",
+    "点一下胶囊展开或收起；按住会停住，往上一甩收起，还能拖着晃"
+   ],
+   "files": [
+    "kit/components/island/README.md",
+    "kit/components/island/ios/IslandToast.swift",
+    "kit/components/island/ios/Theme.swift"
+   ]
+  },
+  "holdfill": {
+   "name": "长按确认",
+   "tags": [
+    "按钮",
+    "进度",
+    "按住按钮，颜色会像液体一样灌满；中途松手就退回去"
+   ],
+   "files": [
+    "kit/components/holdfill/README.md",
+    "kit/components/holdfill/android/HoldConfirmCard.kt",
+    "kit/components/holdfill/android/Theme.kt",
+    "kit/components/holdfill/ios/HoldConfirmCard.swift",
+    "kit/components/holdfill/ios/Theme.swift",
+    "kit/components/holdfill/mini/components/hold-confirm-card/index.js",
+    "kit/components/holdfill/mini/components/hold-confirm-card/index.json",
+    "kit/components/holdfill/mini/components/hold-confirm-card/index.wxml",
+    "kit/components/holdfill/mini/components/hold-confirm-card/index.wxss"
+   ]
+  },
+  "wallet": {
+   "name": "账本卡包",
+   "tags": [
+    "卡片",
+    "滑动",
+    "往下拉卡片会弹开；点一张卡打开账单，点左上角 × 或往下拖收回"
+   ],
+   "files": [
+    "kit/components/wallet/README.md",
+    "kit/components/wallet/android/LedgerWallet.kt",
+    "kit/components/wallet/android/Theme.kt",
+    "kit/components/wallet/ios/LedgerWallet.swift",
+    "kit/components/wallet/ios/Theme.swift",
+    "kit/components/wallet/mini/components/ledger-wallet/index.js",
+    "kit/components/wallet/mini/components/ledger-wallet/index.json",
+    "kit/components/wallet/mini/components/ledger-wallet/index.wxml",
+    "kit/components/wallet/mini/components/ledger-wallet/index.wxss"
+   ]
+  },
+  "quick": {
+   "name": "长按快捷操作",
+   "tags": [
+    "弹窗",
+    "按钮",
+    "长按一个单词，上方弹出操作；点空白处收起"
+   ],
+   "files": [
+    "kit/components/quick/README.md",
+    "kit/components/quick/android/Theme.kt",
+    "kit/components/quick/android/WordQuickActions.kt",
+    "kit/components/quick/ios/Theme.swift",
+    "kit/components/quick/ios/WordQuickActions.swift",
+    "kit/components/quick/mini/components/word-quick-actions/index.js",
+    "kit/components/quick/mini/components/word-quick-actions/index.json",
+    "kit/components/quick/mini/components/word-quick-actions/index.wxml",
+    "kit/components/quick/mini/components/word-quick-actions/index.wxss"
+   ]
+  },
+  "water": {
+   "name": "喝水计数",
+   "tags": [
+    "按钮",
+    "进度",
+    "点一下喝一杯，水位涨一格；满 8 杯再点会放水，拖动能拨水面"
+   ],
+   "files": [
+    "kit/components/water/README.md",
+    "kit/components/water/android/Theme.kt",
+    "kit/components/water/android/WaterCounter.kt",
+    "kit/components/water/ios/Theme.swift",
+    "kit/components/water/ios/WaterCounter.swift",
+    "kit/components/water/mini/components/water-counter/index.js",
+    "kit/components/water/mini/components/water-counter/index.json",
+    "kit/components/water/mini/components/water-counter/index.wxml",
+    "kit/components/water/mini/components/water-counter/index.wxss"
+   ]
+  },
+  "qty": {
+   "name": "数量步进器",
+   "tags": [
+    "按钮",
+    "点 − / + 改张数，胶囊会往按的那一侧歪一下，小计像里程表一样滚"
+   ],
+   "files": [
+    "kit/components/qty/README.md",
+    "kit/components/qty/android/Theme.kt",
+    "kit/components/qty/android/TicketStepper.kt",
+    "kit/components/qty/ios/Theme.swift",
+    "kit/components/qty/ios/TicketStepper.swift",
+    "kit/components/qty/mini/components/ticket-stepper/index.js",
+    "kit/components/qty/mini/components/ticket-stepper/index.json",
+    "kit/components/qty/mini/components/ticket-stepper/index.wxml",
+    "kit/components/qty/mini/components/ticket-stepper/index.wxss"
+   ]
+  },
+  "glass": {
+   "name": "炫彩卡面",
+   "tags": [
+    "卡片",
+    "选择器",
+    "点下面的色块换卡面，轻点卡片换下一套，按住拖动卡片会倾斜"
+   ],
+   "files": [
+    "kit/components/glass/README.md",
+    "kit/components/glass/android/GlassCardPalette.kt",
+    "kit/components/glass/android/Theme.kt",
+    "kit/components/glass/ios/GlassCardPalette.swift",
+    "kit/components/glass/ios/Theme.swift",
+    "kit/components/glass/mini/components/glass-card-palette/index.js",
+    "kit/components/glass/mini/components/glass-card-palette/index.json",
+    "kit/components/glass/mini/components/glass-card-palette/index.wxml",
+    "kit/components/glass/mini/components/glass-card-palette/index.wxss"
+   ]
+  },
+  "checkin": {
+   "name": "打卡日历",
+   "tags": [
+    "卡片",
+    "选择器",
+    "点「月」展开整月，点某一天看那天的打卡；在卡片上往下划展开、往上划收起"
+   ],
+   "files": [
+    "kit/components/checkin/README.md",
+    "kit/components/checkin/android/CheckInCalendar.kt",
+    "kit/components/checkin/android/Theme.kt",
+    "kit/components/checkin/ios/CheckInCalendar.swift",
+    "kit/components/checkin/ios/Theme.swift",
+    "kit/components/checkin/mini/components/check-in-calendar/index.js",
+    "kit/components/checkin/mini/components/check-in-calendar/index.json",
+    "kit/components/checkin/mini/components/check-in-calendar/index.wxml",
+    "kit/components/checkin/mini/components/check-in-calendar/index.wxss"
+   ]
+  },
+  "chisel": {
+   "name": "凿石小猫",
+   "tags": [
+    "进度",
+    "卡片",
+    "看石头被凿三下炸成小猫；点一下冒星星、再多弹一下，按住拖动草坪会倾斜"
+   ],
+   "files": [
+    "kit/components/chisel/README.md",
+    "kit/components/chisel/android/ChiselCat.kt",
+    "kit/components/chisel/android/Theme.kt",
+    "kit/components/chisel/ios/ChiselCat.swift",
+    "kit/components/chisel/ios/Theme.swift",
+    "kit/components/chisel/mini/components/chisel-cat/index.js",
+    "kit/components/chisel/mini/components/chisel-cat/index.json",
+    "kit/components/chisel/mini/components/chisel-cat/index.wxml",
+    "kit/components/chisel/mini/components/chisel-cat/index.wxss"
+   ]
+  },
+  "edge": {
+   "name": "侧边灵动条",
+   "tags": [
+    "滑动",
+    "选择器",
+    "点「邀请协作者」，或从屏幕右边缘按住往外拉；上下滑选人，松手展开名单"
+   ],
+   "files": [
+    "kit/components/edge/README.md",
+    "kit/components/edge/android/EdgeIslandInvite.kt",
+    "kit/components/edge/android/Theme.kt",
+    "kit/components/edge/ios/EdgeIslandInvite.swift",
+    "kit/components/edge/ios/Theme.swift",
+    "kit/components/edge/mini/components/edge-island-invite/index.js",
+    "kit/components/edge/mini/components/edge-island-invite/index.json",
+    "kit/components/edge/mini/components/edge-island-invite/index.wxml",
+    "kit/components/edge/mini/components/edge-island-invite/index.wxss"
+   ]
+  },
+  "liquid": {
+   "name": "液态底栏",
+   "tags": [
+    "按钮",
+    "选择器",
+    "点底栏的标签看选中块拉丝，点左边的放大镜，液体漫过去变成搜索框，再点 × 收回"
+   ],
+   "files": [
+    "kit/components/liquid/README.md",
+    "kit/components/liquid/android/LiquidTabBar.kt",
+    "kit/components/liquid/android/Theme.kt",
+    "kit/components/liquid/ios/LiquidTabBar.swift",
+    "kit/components/liquid/ios/Theme.swift",
+    "kit/components/liquid/mini/components/liquid-tab-bar/index.js",
+    "kit/components/liquid/mini/components/liquid-tab-bar/index.json",
+    "kit/components/liquid/mini/components/liquid-tab-bar/index.wxml",
+    "kit/components/liquid/mini/components/liquid-tab-bar/index.wxss"
+   ]
+  },
+  "lens": {
+   "name": "玻璃底栏",
+   "tags": [
+    "按钮",
+    "选择器",
+    "按住底栏左右拖，放大镜会抬起来划过标签；点右边的「+」打开工具抽屉"
+   ],
+   "files": [
+    "kit/components/lens/README.md",
+    "kit/components/lens/android/LiquidGlassTabBar.kt",
+    "kit/components/lens/android/Theme.kt",
+    "kit/components/lens/ios/LiquidGlassTabBar.swift",
+    "kit/components/lens/ios/Theme.swift",
+    "kit/components/lens/mini/components/liquid-glass-tab-bar/index.js",
+    "kit/components/lens/mini/components/liquid-glass-tab-bar/index.json",
+    "kit/components/lens/mini/components/liquid-glass-tab-bar/index.wxml",
+    "kit/components/lens/mini/components/liquid-glass-tab-bar/index.wxss"
+   ]
+  },
+  "split": {
+   "name": "分屏弹性双页",
+   "tags": [
+    "滑动",
+    "卡片",
+    "按住屏幕往下拖，一周的日期条会拉成整月（在首页往下拖会直接切到日历）；点一下展开 / 收起，点底栏的首页回去"
+   ],
+   "files": [
+    "kit/components/split/README.md",
+    "kit/components/split/android/SplitDualSheet.kt",
+    "kit/components/split/android/Theme.kt",
+    "kit/components/split/ios/SplitDualSheet.swift",
+    "kit/components/split/ios/Theme.swift",
+    "kit/components/split/mini/components/split-dual-sheet/index.js",
+    "kit/components/split/mini/components/split-dual-sheet/index.json",
+    "kit/components/split/mini/components/split-dual-sheet/index.wxml",
+    "kit/components/split/mini/components/split-dual-sheet/index.wxss"
+   ]
+  },
+  "sleep": {
+   "name": "睡眠定时滚轮",
+   "tags": [
+    "选择器",
+    "弹窗",
+    "滑动",
+    "点右下角的月亮按钮呼出面板，上下拖滚轮选时长，点「开始」后左上角开始倒计时；点面板上方空白处收起"
+   ],
+   "files": [
+    "kit/components/sleep/README.md",
+    "kit/components/sleep/android/SleepTimerWheel.kt",
+    "kit/components/sleep/android/Theme.kt",
+    "kit/components/sleep/ios/SleepTimerWheel.swift",
+    "kit/components/sleep/ios/Theme.swift",
+    "kit/components/sleep/mini/components/sleep-timer-wheel/index.js",
+    "kit/components/sleep/mini/components/sleep-timer-wheel/index.json",
+    "kit/components/sleep/mini/components/sleep-timer-wheel/index.wxml",
+    "kit/components/sleep/mini/components/sleep-timer-wheel/index.wxss"
+   ]
+  },
+  "flip": {
+   "name": "照片涂鸦翻转卡",
+   "tags": [
+    "卡片",
+    "滑动",
+    "左右拖卡片可以手动翻（松手会吸到最近的一面），点卡片或底部按钮翻一次；翻到背面时涂鸦会一笔一笔画出来"
+   ],
+   "files": [
+    "kit/components/flip/README.md",
+    "kit/components/flip/android/PhotoDoodleFlip.kt",
+    "kit/components/flip/android/Theme.kt",
+    "kit/components/flip/ios/PhotoDoodleFlip.swift",
+    "kit/components/flip/ios/Theme.swift",
+    "kit/components/flip/mini/components/photo-doodle-flip/index.js",
+    "kit/components/flip/mini/components/photo-doodle-flip/index.json",
+    "kit/components/flip/mini/components/photo-doodle-flip/index.wxml",
+    "kit/components/flip/mini/components/photo-doodle-flip/index.wxss"
+   ]
+  },
+  "peel": {
+   "name": "银行卡滑切 + 数字键盘",
+   "tags": [
+    "卡片",
+    "滑动",
+    "弹窗",
+    "左右滑切换银行卡，点卡片弹出数字键盘输卡号，往下拉或点上下空白处收起"
+   ],
+   "files": [
+    "kit/components/peel/README.md",
+    "kit/components/peel/android/CardPeelSwitch.kt",
+    "kit/components/peel/android/Theme.kt",
+    "kit/components/peel/ios/CardPeelSwitch.swift",
+    "kit/components/peel/ios/Theme.swift",
+    "kit/components/peel/mini/components/card-peel-switch/index.js",
+    "kit/components/peel/mini/components/card-peel-switch/index.json",
+    "kit/components/peel/mini/components/card-peel-switch/index.wxml",
+    "kit/components/peel/mini/components/card-peel-switch/index.wxss"
+   ]
+  },
+  "cluster": {
+   "name": "圆点团变形",
+   "tags": [
+    "加载",
+    "卡片",
+    "不用碰它也会自己变；手指按住，附近的圆点会被推开，点一下有一圈涟漪"
+   ],
+   "files": [
+    "kit/components/cluster/README.md",
+    "kit/components/cluster/android/CirclePackingMorph.kt",
+    "kit/components/cluster/android/Theme.kt",
+    "kit/components/cluster/ios/CirclePackingMorph.swift",
+    "kit/components/cluster/ios/Theme.swift",
+    "kit/components/cluster/mini/components/circle-packing-morph/index.js",
+    "kit/components/cluster/mini/components/circle-packing-morph/index.json",
+    "kit/components/cluster/mini/components/circle-packing-morph/index.wxml",
+    "kit/components/cluster/mini/components/circle-packing-morph/index.wxss"
+   ]
+  },
+  "drip": {
+   "name": "灵动岛下拉刷新",
+   "tags": [
+    "加载",
+    "滑动",
+    "在屏幕上往下拉，墨滴从灵动岛里被拉出来；拉够了或点一下就开始刷新"
+   ],
+   "files": [
+    "kit/components/drip/README.md",
+    "kit/components/drip/ios/IslandDripRefresh.swift",
+    "kit/components/drip/ios/Theme.swift"
+   ]
+  },
+  "tilt": {
+   "name": "卡片悬停倾斜",
+   "tags": [
+    "卡片",
+    "鼠标移到卡片上（手机上按住拖），卡片朝指针那一侧倾斜，指针处有一团柔光"
+   ],
+   "files": [
+    "kit/components/tilt/README.md",
+    "kit/components/tilt/android/Theme.kt",
+    "kit/components/tilt/android/TiltCard.kt",
+    "kit/components/tilt/ios/Theme.swift",
+    "kit/components/tilt/ios/TiltCard.swift",
+    "kit/components/tilt/mini/components/tilt-card/index.js",
+    "kit/components/tilt/mini/components/tilt-card/index.json",
+    "kit/components/tilt/mini/components/tilt-card/index.wxml",
+    "kit/components/tilt/mini/components/tilt-card/index.wxss"
+   ]
+  },
+  "likeburst": {
+   "name": "点赞按钮",
+   "tags": [
+    "按钮",
+    "点一下：爱心填满变红、弹一下，周围炸开一圈小点；再点取消"
+   ],
+   "files": [
+    "kit/components/likeburst/README.md",
+    "kit/components/likeburst/android/LikeButton.kt",
+    "kit/components/likeburst/android/Theme.kt",
+    "kit/components/likeburst/ios/LikeButton.swift",
+    "kit/components/likeburst/ios/Theme.swift",
+    "kit/components/likeburst/mini/components/like-button/index.js",
+    "kit/components/likeburst/mini/components/like-button/index.json",
+    "kit/components/likeburst/mini/components/like-button/index.wxml",
+    "kit/components/likeburst/mini/components/like-button/index.wxss"
+   ]
+  },
+  "swipeword": {
+   "name": "左滑单词条",
+   "tags": [
+    "滑动",
+    "卡片",
+    "单词往左滑露出「收藏」「斩」；一口气滑到底直接斩掉"
+   ],
+   "files": [
+    "kit/components/swipeword/README.md",
+    "kit/components/swipeword/android/SwipeWordList.kt",
+    "kit/components/swipeword/android/Theme.kt",
+    "kit/components/swipeword/ios/SwipeWordList.swift",
+    "kit/components/swipeword/ios/Theme.swift",
+    "kit/components/swipeword/mini/components/swipe-word-list/index.js",
+    "kit/components/swipeword/mini/components/swipe-word-list/index.json",
+    "kit/components/swipeword/mini/components/swipe-word-list/index.wxml",
+    "kit/components/swipeword/mini/components/swipe-word-list/index.wxss"
+   ]
+  },
+  "cookie": {
+   "name": "饼干 Cookie 弹窗",
+   "tags": [
+    "弹窗",
+    "按钮",
+    "点「允许」饼干被咬一口、碎屑滚落；点「仅必要」饼干缩成碎屑悄悄收起"
+   ],
+   "files": [
+    "kit/components/cookie/README.md",
+    "kit/components/cookie/android/CookieConsent.kt",
+    "kit/components/cookie/android/Theme.kt",
+    "kit/components/cookie/ios/CookieConsent.swift",
+    "kit/components/cookie/ios/Theme.swift",
+    "kit/components/cookie/mini/components/cookie-consent/index.js",
+    "kit/components/cookie/mini/components/cookie-consent/index.json",
+    "kit/components/cookie/mini/components/cookie-consent/index.wxml",
+    "kit/components/cookie/mini/components/cookie-consent/index.wxss"
+   ]
+  },
+  "toaststack": {
+   "name": "堆叠提示条",
+   "tags": [
+    "弹窗",
+    "滑动",
+    "多点几次「保存」叠成一摞，鼠标移上去展开；往旁边一甩就关掉"
+   ],
+   "files": [
+    "kit/components/toaststack/README.md",
+    "kit/components/toaststack/android/Theme.kt",
+    "kit/components/toaststack/android/ToastStackDemo.kt",
+    "kit/components/toaststack/ios/Theme.swift",
+    "kit/components/toaststack/ios/ToastStackDemo.swift",
+    "kit/components/toaststack/mini/components/toast-stack-demo/index.js",
+    "kit/components/toaststack/mini/components/toast-stack-demo/index.json",
+    "kit/components/toaststack/mini/components/toast-stack-demo/index.wxml",
+    "kit/components/toaststack/mini/components/toast-stack-demo/index.wxss"
+   ]
+  },
+  "vocabstack": {
+   "name": "单词卡片堆",
+   "tags": [
+    "卡片",
+    "滑动",
+    "最上面那张单词卡拖着往旁边一划就翻到下一张，新卡的熟练度星星一颗颗亮起"
+   ],
+   "files": [
+    "kit/components/vocabstack/README.md",
+    "kit/components/vocabstack/android/Theme.kt",
+    "kit/components/vocabstack/android/VocabCardStack.kt",
+    "kit/components/vocabstack/ios/Theme.swift",
+    "kit/components/vocabstack/ios/VocabCardStack.swift",
+    "kit/components/vocabstack/mini/components/vocab-card-stack/index.js",
+    "kit/components/vocabstack/mini/components/vocab-card-stack/index.json",
+    "kit/components/vocabstack/mini/components/vocab-card-stack/index.wxml",
+    "kit/components/vocabstack/mini/components/vocab-card-stack/index.wxss"
+   ]
+  },
+  "faq": {
+   "name": "FAQ 折叠问答",
+   "tags": [
+    "卡片",
+    "点一个问题，答案顺滑展开，右边的加号转一下变成减号；一次只开一个"
+   ],
+   "files": [
+    "kit/components/faq/README.md",
+    "kit/components/faq/android/FAQAccordion.kt",
+    "kit/components/faq/android/Theme.kt",
+    "kit/components/faq/ios/FAQAccordion.swift",
+    "kit/components/faq/ios/Theme.swift",
+    "kit/components/faq/mini/components/f-a-q-accordion/index.js",
+    "kit/components/faq/mini/components/f-a-q-accordion/index.json",
+    "kit/components/faq/mini/components/f-a-q-accordion/index.wxml",
+    "kit/components/faq/mini/components/f-a-q-accordion/index.wxss"
+   ]
+  },
+  "paypick": {
+   "name": "支付方式选择",
+   "tags": [
+    "选择器",
+    "卡片",
+    "点不同的支付方式，看紫色选中框弹着滑过去、圆圈里的小白点啵地弹出来"
+   ],
+   "files": [
+    "kit/components/paypick/README.md",
+    "kit/components/paypick/android/PaymentMethodPicker.kt",
+    "kit/components/paypick/android/Theme.kt",
+    "kit/components/paypick/ios/PaymentMethodPicker.swift",
+    "kit/components/paypick/ios/Theme.swift",
+    "kit/components/paypick/mini/components/payment-method-picker/index.js",
+    "kit/components/paypick/mini/components/payment-method-picker/index.json",
+    "kit/components/paypick/mini/components/payment-method-picker/index.wxml",
+    "kit/components/paypick/mini/components/payment-method-picker/index.wxss"
+   ]
+  },
+  "envelope": {
+   "name": "信封留言表单",
+   "tags": [
+    "卡片",
+    "按钮",
+    "三格都填上再点发送，表单会折成信封、盖上火漆飞走；空着发它会晃一下"
+   ],
+   "files": [
+    "kit/components/envelope/README.md",
+    "kit/components/envelope/android/EnvelopeContactForm.kt",
+    "kit/components/envelope/android/Theme.kt",
+    "kit/components/envelope/ios/EnvelopeContactForm.swift",
+    "kit/components/envelope/ios/Theme.swift",
+    "kit/components/envelope/mini/components/envelope-contact-form/index.js",
+    "kit/components/envelope/mini/components/envelope-contact-form/index.json",
+    "kit/components/envelope/mini/components/envelope-contact-form/index.wxml",
+    "kit/components/envelope/mini/components/envelope-contact-form/index.wxss"
+   ]
+  },
+  "daynight": {
+   "name": "昼夜开关",
+   "tags": [
+    "按钮",
+    "选择器",
+    "点一下开关，太阳滚过去变成月亮，蓝天变夜空、云沉下去、星星落下来"
+   ],
+   "files": [
+    "kit/components/daynight/README.md",
+    "kit/components/daynight/android/DayNightToggle.kt",
+    "kit/components/daynight/android/Theme.kt",
+    "kit/components/daynight/ios/DayNightToggle.swift",
+    "kit/components/daynight/ios/Theme.swift",
+    "kit/components/daynight/mini/components/day-night-toggle/index.js",
+    "kit/components/daynight/mini/components/day-night-toggle/index.json",
+    "kit/components/daynight/mini/components/day-night-toggle/index.wxml",
+    "kit/components/daynight/mini/components/day-night-toggle/index.wxss"
+   ]
+  },
+  "langpick": {
+   "name": "语言选择",
+   "tags": [
+    "选择器",
+    "弹窗",
+    "点地球仪按钮选一种语言：列表弹出来，选中后地球仪转一下、按钮上的字换掉"
+   ],
+   "files": [
+    "kit/components/langpick/README.md",
+    "kit/components/langpick/android/LanguagePicker.kt",
+    "kit/components/langpick/android/Theme.kt",
+    "kit/components/langpick/ios/LanguagePicker.swift",
+    "kit/components/langpick/ios/Theme.swift",
+    "kit/components/langpick/mini/components/language-picker/index.js",
+    "kit/components/langpick/mini/components/language-picker/index.json",
+    "kit/components/langpick/mini/components/language-picker/index.wxml",
+    "kit/components/langpick/mini/components/language-picker/index.wxss"
+   ]
+  },
+  "slideconfirm": {
+   "name": "滑动确认",
+   "tags": [
+    "滑动",
+    "按钮",
+    "把紫色把手拖到最右边：轨道缩成「支付成功」；中途松手会弹回去"
+   ],
+   "files": [
+    "kit/components/slideconfirm/README.md",
+    "kit/components/slideconfirm/android/SlideToConfirm.kt",
+    "kit/components/slideconfirm/android/Theme.kt",
+    "kit/components/slideconfirm/ios/SlideToConfirm.swift",
+    "kit/components/slideconfirm/ios/Theme.swift",
+    "kit/components/slideconfirm/mini/components/slide-to-confirm/index.js",
+    "kit/components/slideconfirm/mini/components/slide-to-confirm/index.json",
+    "kit/components/slideconfirm/mini/components/slide-to-confirm/index.wxml",
+    "kit/components/slideconfirm/mini/components/slide-to-confirm/index.wxss"
+   ]
+  },
+  "boarding": {
+   "name": "登机牌",
+   "tags": [
+    "卡片",
+    "滑动",
+    "鼠标移到登机牌上看它倾斜反光，再把右边的座位存根往外拖，撕下来"
+   ],
+   "files": [
+    "kit/components/boarding/README.md",
+    "kit/components/boarding/android/BoardingPassCard.kt",
+    "kit/components/boarding/android/Theme.kt",
+    "kit/components/boarding/ios/BoardingPassCard.swift",
+    "kit/components/boarding/ios/Theme.swift",
+    "kit/components/boarding/mini/components/boarding-pass-card/index.js",
+    "kit/components/boarding/mini/components/boarding-pass-card/index.json",
+    "kit/components/boarding/mini/components/boarding-pass-card/index.wxml",
+    "kit/components/boarding/mini/components/boarding-pass-card/index.wxss"
+   ]
+  },
+  "evpop": {
+   "name": "今日不再弹出",
+   "tags": [
+    "弹窗",
+    "滑动",
+    "横着拖活动横幅，再点「今天不再显示」：弹窗缩进右下角的礼物按钮"
+   ],
+   "files": [
+    "kit/components/evpop/README.md",
+    "kit/components/evpop/android/EventPopup.kt",
+    "kit/components/evpop/android/Theme.kt",
+    "kit/components/evpop/ios/EPBannerView.swift",
+    "kit/components/evpop/ios/Theme.swift",
+    "kit/components/evpop/mini/components/e-p-banner-view/index.js",
+    "kit/components/evpop/mini/components/e-p-banner-view/index.json",
+    "kit/components/evpop/mini/components/e-p-banner-view/index.wxml",
+    "kit/components/evpop/mini/components/e-p-banner-view/index.wxss"
+   ]
+  },
+  "reveal": {
+   "name": "圆形扩散深色模式",
+   "tags": [
+    "按钮",
+    "卡片",
+    "点页面右上角的太阳：深色页面从按钮那里画圆扩散开，再点就收回去"
+   ],
+   "files": [
+    "kit/components/reveal/README.md",
+    "kit/components/reveal/android/CircularThemeReveal.kt",
+    "kit/components/reveal/android/Theme.kt",
+    "kit/components/reveal/ios/RevealDemoPage.swift",
+    "kit/components/reveal/ios/Theme.swift",
+    "kit/components/reveal/mini/components/reveal-demo-page/index.js",
+    "kit/components/reveal/mini/components/reveal-demo-page/index.json",
+    "kit/components/reveal/mini/components/reveal-demo-page/index.wxml",
+    "kit/components/reveal/mini/components/reveal-demo-page/index.wxss"
+   ]
+  },
+  "stretchsw": {
+   "name": "弹力开关",
+   "tags": [
+    "开关",
+    "滑动",
+    "点一下开关，或者按住滑块左右拖：滑块会像橡皮一样拉长再弹回去"
+   ],
+   "files": [
+    "kit/components/stretchsw/README.md",
+    "kit/components/stretchsw/android/StretchySwitch.kt",
+    "kit/components/stretchsw/android/Theme.kt",
+    "kit/components/stretchsw/ios/StretchySwitch.swift",
+    "kit/components/stretchsw/ios/Theme.swift",
+    "kit/components/stretchsw/mini/components/stretchy-switch/index.js",
+    "kit/components/stretchsw/mini/components/stretchy-switch/index.json",
+    "kit/components/stretchsw/mini/components/stretchy-switch/index.wxml",
+    "kit/components/stretchsw/mini/components/stretchy-switch/index.wxss"
+   ]
+  },
+  "lightbox": {
+   "name": "缩略图放大查看",
+   "tags": [
+    "卡片",
+    "弹窗",
+    "滑动",
+    "点一张照片放大；在大图里双击放大、横着拖换照片、往下拖关掉（键盘：Enter 打开、方向键换、Esc 关）"
+   ],
+   "files": [
+    "kit/components/lightbox/README.md",
+    "kit/components/lightbox/android/Theme.kt",
+    "kit/components/lightbox/android/ThumbnailLightbox.kt",
+    "kit/components/lightbox/ios/Theme.swift",
+    "kit/components/lightbox/ios/ThumbnailLightbox.swift",
+    "kit/components/lightbox/mini/components/thumbnail-lightbox/index.js",
+    "kit/components/lightbox/mini/components/thumbnail-lightbox/index.json",
+    "kit/components/lightbox/mini/components/thumbnail-lightbox/index.wxml",
+    "kit/components/lightbox/mini/components/thumbnail-lightbox/index.wxss"
+   ]
+  },
+  "onboard": {
+   "name": "液态波浪引导页",
+   "tags": [
+    "卡片",
+    "按钮",
+    "点“下一步”：下一页的颜色像浪一样从底下涨上来盖满屏幕，最后一页是“开始学习”"
+   ],
+   "files": [
+    "kit/components/onboard/README.md",
+    "kit/components/onboard/android/LiquidOnboarding.kt",
+    "kit/components/onboard/android/Theme.kt",
+    "kit/components/onboard/ios/LiquidOnboarding.swift",
+    "kit/components/onboard/ios/Theme.swift",
+    "kit/components/onboard/mini/components/liquid-onboarding/index.js",
+    "kit/components/onboard/mini/components/liquid-onboarding/index.json",
+    "kit/components/onboard/mini/components/liquid-onboarding/index.wxml",
+    "kit/components/onboard/mini/components/liquid-onboarding/index.wxss"
+   ]
+  },
+  "stickystack": {
+   "name": "滚动叠卡",
+   "tags": [
+    "卡片",
+    "滑动",
+    "在卡片里往下滚：每张卡停在顶上，下一张盖上来时下面那张缩小变暗，最后叠成台阶"
+   ],
+   "files": [
+    "kit/components/stickystack/README.md",
+    "kit/components/stickystack/android/StickyCardStack.kt",
+    "kit/components/stickystack/android/Theme.kt",
+    "kit/components/stickystack/ios/StickyCardStack.swift",
+    "kit/components/stickystack/ios/Theme.swift",
+    "kit/components/stickystack/mini/components/sticky-card-stack/index.js",
+    "kit/components/stickystack/mini/components/sticky-card-stack/index.json",
+    "kit/components/stickystack/mini/components/sticky-card-stack/index.wxml",
+    "kit/components/stickystack/mini/components/sticky-card-stack/index.wxss"
+   ]
+  },
+  "scratch": {
+   "name": "刮刮卡",
+   "tags": [
+    "卡片",
+    "滑动",
+    "按住在银色区域来回擦，刮开一半多结果就会弹出来；点“换一张”再刮"
+   ],
+   "files": [
+    "kit/components/scratch/README.md",
+    "kit/components/scratch/android/ScratchTicket.kt",
+    "kit/components/scratch/android/Theme.kt",
+    "kit/components/scratch/ios/ScratchTicket.swift",
+    "kit/components/scratch/ios/Theme.swift",
+    "kit/components/scratch/mini/components/scratch-ticket/index.js",
+    "kit/components/scratch/mini/components/scratch-ticket/index.json",
+    "kit/components/scratch/mini/components/scratch-ticket/index.wxml",
+    "kit/components/scratch/mini/components/scratch-ticket/index.wxss"
+   ]
+  },
+  "wheel": {
+   "name": "转盘抽奖",
+   "tags": [
+    "滑动",
+    "按钮",
+    "用手拨一下转盘，或者点“转一下”：甩得越用力转得越久，停下时中奖那格会亮起来"
+   ],
+   "files": [
+    "kit/components/wheel/README.md",
+    "kit/components/wheel/android/PrizeWheel.kt",
+    "kit/components/wheel/android/Theme.kt",
+    "kit/components/wheel/ios/PrizeWheel.swift",
+    "kit/components/wheel/ios/Theme.swift",
+    "kit/components/wheel/mini/components/prize-wheel/index.js",
+    "kit/components/wheel/mini/components/prize-wheel/index.json",
+    "kit/components/wheel/mini/components/prize-wheel/index.wxml",
+    "kit/components/wheel/mini/components/prize-wheel/index.wxss"
+   ]
+  },
+  "giftbox": {
+   "name": "拆礼物盒",
+   "tags": [
+    "按钮",
+    "卡片",
+    "点礼物盒：蝴蝶结解开、盖子翻走，礼券在星星里弹出来；点“重新包好”倒着包回去"
+   ],
+   "files": [
+    "kit/components/giftbox/README.md",
+    "kit/components/giftbox/android/GiftBoxReveal.kt",
+    "kit/components/giftbox/android/Theme.kt",
+    "kit/components/giftbox/ios/GiftBoxReveal.swift",
+    "kit/components/giftbox/ios/Theme.swift",
+    "kit/components/giftbox/mini/components/gift-box-reveal/index.js",
+    "kit/components/giftbox/mini/components/gift-box-reveal/index.json",
+    "kit/components/giftbox/mini/components/gift-box-reveal/index.wxml",
+    "kit/components/giftbox/mini/components/gift-box-reveal/index.wxss"
+   ]
+  },
+  "streakflame": {
+   "name": "连胜火焰",
+   "tags": [
+    "按钮",
+    "卡片",
+    "点“今天学完了”打卡：火苗蹿一下再稳定大一号，连续天数加 1；七天打满会亮出徽章"
+   ],
+   "files": [
+    "kit/components/streakflame/README.md",
+    "kit/components/streakflame/android/StreakFlame.kt",
+    "kit/components/streakflame/android/Theme.kt",
+    "kit/components/streakflame/ios/StreakFlame.swift",
+    "kit/components/streakflame/ios/Theme.swift",
+    "kit/components/streakflame/mini/components/streak-flame/index.js",
+    "kit/components/streakflame/mini/components/streak-flame/index.json",
+    "kit/components/streakflame/mini/components/streak-flame/index.wxml",
+    "kit/components/streakflame/mini/components/streak-flame/index.wxss"
+   ]
+  },
+  "wordcube": {
+   "name": "滚动词块",
+   "tags": [
+    "卡片",
+    "按钮",
+    "关键词写在 3D 方块上，每 2.6 秒往下滚一面；点上下箭头手动滚，点小圆点跳到那个词，鼠标放在方块上暂停"
+   ],
+   "files": [
+    "kit/components/wordcube/README.md",
+    "kit/components/wordcube/android/RollingWordCube.kt",
+    "kit/components/wordcube/android/Theme.kt",
+    "kit/components/wordcube/ios/RollingWordCube.swift",
+    "kit/components/wordcube/ios/Theme.swift",
+    "kit/components/wordcube/mini/components/rolling-word-cube/index.js",
+    "kit/components/wordcube/mini/components/rolling-word-cube/index.json",
+    "kit/components/wordcube/mini/components/rolling-word-cube/index.wxml",
+    "kit/components/wordcube/mini/components/rolling-word-cube/index.wxss"
+   ]
+  },
+  "borderglow": {
+   "name": "边框流光单词卡",
+   "tags": [
+    "卡片",
+    "手指或鼠标往卡片边上移：靠近的那段边框亮起三色流光，外面一圈柔光；点一下翻出释义和例句"
+   ],
+   "files": [
+    "kit/components/borderglow/README.md",
+    "kit/components/borderglow/android/BorderGlowWordCard.kt",
+    "kit/components/borderglow/android/Theme.kt",
+    "kit/components/borderglow/ios/BorderGlowWordCard.swift",
+    "kit/components/borderglow/ios/Theme.swift",
+    "kit/components/borderglow/mini/components/border-glow-word-card/index.js",
+    "kit/components/borderglow/mini/components/border-glow-word-card/index.json",
+    "kit/components/borderglow/mini/components/border-glow-word-card/index.wxml",
+    "kit/components/borderglow/mini/components/border-glow-word-card/index.wxss"
+   ]
+  },
+  "gooeynav": {
+   "name": "黏液导航栏",
+   "tags": [
+    "导航",
+    "按钮",
+    "点另一个标签：原来那颗药丸碎成十几滴黏液飞过去，在新标签那里汇合成新药丸；左右方向键也能切"
+   ],
+   "files": [
+    "kit/components/gooeynav/README.md",
+    "kit/components/gooeynav/android/GooeyNavBar.kt",
+    "kit/components/gooeynav/android/Theme.kt",
+    "kit/components/gooeynav/ios/GooeyNavBar.swift",
+    "kit/components/gooeynav/ios/Theme.swift",
+    "kit/components/gooeynav/mini/components/gooey-nav-bar/index.js",
+    "kit/components/gooeynav/mini/components/gooey-nav-bar/index.json",
+    "kit/components/gooeynav/mini/components/gooey-nav-bar/index.wxml",
+    "kit/components/gooeynav/mini/components/gooey-nav-bar/index.wxss"
+   ]
+  },
+  "holocard": {
+   "name": "全息单词闪卡",
+   "tags": [
+    "卡片",
+    "指针在卡上移动：卡片朝指针倾斜，全息箔片的彩光跟着光源走；点一下翻到背面看释义"
+   ],
+   "files": [
+    "kit/components/holocard/README.md",
+    "kit/components/holocard/android/HoloWordCard.kt",
+    "kit/components/holocard/android/Theme.kt",
+    "kit/components/holocard/ios/HoloWordCard.swift",
+    "kit/components/holocard/ios/Theme.swift",
+    "kit/components/holocard/mini/components/holo-word-card/index.js",
+    "kit/components/holocard/mini/components/holo-word-card/index.json",
+    "kit/components/holocard/mini/components/holo-word-card/index.wxml",
+    "kit/components/holocard/mini/components/holo-word-card/index.wxss"
+   ]
+  },
+  "holdbtn": {
+   "name": "长按确认按钮",
+   "tags": [
+    "按钮",
+    "按住按钮 2 秒：颜色从左往右灌满才算确认；中途松手就退回去，轻点不会触发"
+   ],
+   "files": [
+    "kit/components/holdbtn/README.md",
+    "kit/components/holdbtn/android/HoldToConfirmButton.kt",
+    "kit/components/holdbtn/android/Theme.kt",
+    "kit/components/holdbtn/ios/HoldToConfirmButton.swift",
+    "kit/components/holdbtn/ios/Theme.swift",
+    "kit/components/holdbtn/mini/components/hold-to-confirm-button/index.js",
+    "kit/components/holdbtn/mini/components/hold-to-confirm-button/index.json",
+    "kit/components/holdbtn/mini/components/hold-to-confirm-button/index.wxml",
+    "kit/components/holdbtn/mini/components/hold-to-confirm-button/index.wxss"
+   ]
+  },
+  "rubberseg": {
+   "name": "橡皮筋分段选择",
+   "tags": [
+    "开关",
+    "滑动",
+    "点另一段：白色滑块像橡皮筋一样先拉长罩住两段，再前沿先到、后沿跟上；也可以直接拖滑块，拖过头有阻力，甩一下会滑得更远"
+   ],
+   "files": [
+    "kit/components/rubberseg/README.md",
+    "kit/components/rubberseg/android/RubberSegmentPicker.kt",
+    "kit/components/rubberseg/android/Theme.kt",
+    "kit/components/rubberseg/ios/RubberSegmentPicker.swift",
+    "kit/components/rubberseg/ios/Theme.swift",
+    "kit/components/rubberseg/mini/components/rubber-segment-picker/index.js",
+    "kit/components/rubberseg/mini/components/rubber-segment-picker/index.json",
+    "kit/components/rubberseg/mini/components/rubber-segment-picker/index.wxml",
+    "kit/components/rubberseg/mini/components/rubber-segment-picker/index.wxss"
+   ]
+  },
+  "underline": {
+   "name": "五种下划线",
+   "tags": [
+    "导航",
+    "按钮",
+    "鼠标放到每个链接上（手机上点一下）：五种下划线动法各不相同"
+   ],
+   "files": [
+    "kit/components/underline/README.md",
+    "kit/components/underline/android/Theme.kt",
+    "kit/components/underline/android/UnderlineMenu.kt",
+    "kit/components/underline/ios/Theme.swift",
+    "kit/components/underline/ios/UnderlineMenu.swift",
+    "kit/components/underline/mini/components/underline-menu/index.js",
+    "kit/components/underline/mini/components/underline-menu/index.json",
+    "kit/components/underline/mini/components/underline-menu/index.wxml",
+    "kit/components/underline/mini/components/underline-menu/index.wxss"
+   ]
+  },
+  "curtain": {
+   "name": "幕布转场",
+   "tags": [
+    "导航",
+    "弹窗",
+    "点顶部菜单的另一页：彩色幕布从下面升起盖住屏幕、浮出页名，再往上掀走露出新页"
+   ],
+   "files": [
+    "kit/components/curtain/README.md",
+    "kit/components/curtain/android/CurtainTransitionDemo.kt",
+    "kit/components/curtain/android/Theme.kt",
+    "kit/components/curtain/ios/CurtainTransitionDemo.swift",
+    "kit/components/curtain/ios/Theme.swift",
+    "kit/components/curtain/mini/components/curtain-transition-demo/index.js",
+    "kit/components/curtain/mini/components/curtain-transition-demo/index.json",
+    "kit/components/curtain/mini/components/curtain-transition-demo/index.wxml",
+    "kit/components/curtain/mini/components/curtain-transition-demo/index.wxss"
+   ]
+  },
+  "keyhole": {
+   "name": "钥匙孔转场",
+   "tags": [
+    "卡片",
+    "滑动",
+    "在卡片里往下滑：钥匙孔越变越大，一直钻进门后的夜景，标题升起；往回滑就退出来"
+   ],
+   "files": [
+    "kit/components/keyhole/README.md",
+    "kit/components/keyhole/android/KeyholeIntro.kt",
+    "kit/components/keyhole/android/Theme.kt",
+    "kit/components/keyhole/ios/KeyholeIntro.swift",
+    "kit/components/keyhole/ios/Theme.swift",
+    "kit/components/keyhole/mini/components/keyhole-intro/index.js",
+    "kit/components/keyhole/mini/components/keyhole-intro/index.json",
+    "kit/components/keyhole/mini/components/keyhole-intro/index.wxml",
+    "kit/components/keyhole/mini/components/keyhole-intro/index.wxss"
+   ]
+  },
+  "splitpane": {
+   "name": "可拖分栏",
+   "tags": [
+    "滑动",
+    "卡片",
+    "左右拖中间的分隔条：课文和配图一起变宽变窄；键盘 ←/→ 也能调，Esc 回到原来的宽度"
+   ],
+   "files": [
+    "kit/components/splitpane/README.md",
+    "kit/components/splitpane/android/SplitPaneLesson.kt",
+    "kit/components/splitpane/android/Theme.kt",
+    "kit/components/splitpane/ios/SplitPaneLesson.swift",
+    "kit/components/splitpane/ios/Theme.swift",
+    "kit/components/splitpane/mini/components/split-pane-lesson/index.js",
+    "kit/components/splitpane/mini/components/split-pane-lesson/index.json",
+    "kit/components/splitpane/mini/components/split-pane-lesson/index.wxml",
+    "kit/components/splitpane/mini/components/split-pane-lesson/index.wxss"
+   ]
+  },
+  "pixelboard": {
+   "name": "像素画板",
+   "tags": [
+    "按钮",
+    "滑动",
+    "点格子涂色、再点擦掉；按住拖过去可以连着涂（或连着擦）；Esc 或“还原”回到原图"
+   ],
+   "files": [
+    "kit/components/pixelboard/README.md",
+    "kit/components/pixelboard/android/PixelBoard.kt",
+    "kit/components/pixelboard/android/Theme.kt",
+    "kit/components/pixelboard/ios/PixelBoard.swift",
+    "kit/components/pixelboard/ios/Theme.swift",
+    "kit/components/pixelboard/mini/components/pixel-board/index.js",
+    "kit/components/pixelboard/mini/components/pixel-board/index.json",
+    "kit/components/pixelboard/mini/components/pixel-board/index.wxml",
+    "kit/components/pixelboard/mini/components/pixel-board/index.wxss"
+   ]
+  },
+  "gradstop": {
+   "name": "渐变色标",
+   "tags": [
+    "滑动",
+    "卡片",
+    "左右拖中间的圆点：三色渐变交汇的位置跟着移动，下面显示百分比；键盘 ←/→ 也能调"
+   ],
+   "files": [
+    "kit/components/gradstop/README.md",
+    "kit/components/gradstop/android/GradientStopEditor.kt",
+    "kit/components/gradstop/android/Theme.kt",
+    "kit/components/gradstop/ios/GradientStopEditor.swift",
+    "kit/components/gradstop/ios/Theme.swift",
+    "kit/components/gradstop/mini/components/gradient-stop-editor/index.js",
+    "kit/components/gradstop/mini/components/gradient-stop-editor/index.json",
+    "kit/components/gradstop/mini/components/gradient-stop-editor/index.wxml",
+    "kit/components/gradstop/mini/components/gradient-stop-editor/index.wxss"
+   ]
+  },
+  "signoff": {
+   "name": "盖章打卡",
+   "tags": [
+    "按钮",
+    "卡片",
+    "按下面的按钮：下一个章位“啪”地盖上；三个都盖满后按钮变成“重来”"
+   ],
+   "files": [
+    "kit/components/signoff/README.md",
+    "kit/components/signoff/android/StampCheckIn.kt",
+    "kit/components/signoff/android/Theme.kt",
+    "kit/components/signoff/ios/StampCheckIn.swift",
+    "kit/components/signoff/ios/Theme.swift",
+    "kit/components/signoff/mini/components/stamp-check-in/index.js",
+    "kit/components/signoff/mini/components/stamp-check-in/index.json",
+    "kit/components/signoff/mini/components/stamp-check-in/index.wxml",
+    "kit/components/signoff/mini/components/stamp-check-in/index.wxss"
+   ]
+  },
+  "receipt": {
+   "name": "折叠小票",
+   "tags": [
+    "卡片",
+    "按钮",
+    "按“明细”：小票往下展开，露出本周的新词、复习、听力和正确率；再按一下折回去"
+   ],
+   "files": [
+    "kit/components/receipt/README.md",
+    "kit/components/receipt/android/Theme.kt",
+    "kit/components/receipt/android/WeeklyReceipt.kt",
+    "kit/components/receipt/ios/Theme.swift",
+    "kit/components/receipt/ios/WeeklyReceipt.swift",
+    "kit/components/receipt/mini/components/weekly-receipt/index.js",
+    "kit/components/receipt/mini/components/weekly-receipt/index.json",
+    "kit/components/receipt/mini/components/weekly-receipt/index.wxml",
+    "kit/components/receipt/mini/components/weekly-receipt/index.wxss"
+   ]
+  }
+ },
+ "sounds": {
+  "click_002": {
+   "name": "点击 1",
+   "tags": [
+    "干脆 · 极短",
+    "按钮、列表项点击"
+   ],
+   "files": [
+    "kit/sounds/click_002.mp3",
+    "kit/sounds/click_002.md"
+   ]
+  },
+  "click_003": {
+   "name": "点击 2",
+   "tags": [
+    "干脆 · 极短",
+    "按钮、列表项点击"
+   ],
+   "files": [
+    "kit/sounds/click_003.mp3",
+    "kit/sounds/click_003.md"
+   ]
+  },
+  "click_004": {
+   "name": "点击 3",
+   "tags": [
+    "干脆 · 极短",
+    "按钮、列表项点击"
+   ],
+   "files": [
+    "kit/sounds/click_004.mp3",
+    "kit/sounds/click_004.md"
+   ]
+  },
+  "click_005": {
+   "name": "点击 4",
+   "tags": [
+    "干脆 · 极短",
+    "按钮、列表项点击"
+   ],
+   "files": [
+    "kit/sounds/click_005.mp3",
+    "kit/sounds/click_005.md"
+   ]
+  },
+  "select_001": {
+   "name": "选中 1",
+   "tags": [
+    "清脆 · 极短",
+    "选中选项、切换标签"
+   ],
+   "files": [
+    "kit/sounds/select_001.mp3",
+    "kit/sounds/select_001.md"
+   ]
+  },
+  "select_002": {
+   "name": "选中 2",
+   "tags": [
+    "清脆 · 极短",
+    "选中选项、切换标签"
+   ],
+   "files": [
+    "kit/sounds/select_002.mp3",
+    "kit/sounds/select_002.md"
+   ]
+  },
+  "select_005": {
+   "name": "选中 3",
+   "tags": [
+    "圆润 · 短",
+    "选中选项、切换标签"
+   ],
+   "files": [
+    "kit/sounds/select_005.mp3",
+    "kit/sounds/select_005.md"
+   ]
+  },
+  "select_006": {
+   "name": "选中 4",
+   "tags": [
+    "圆润 · 短",
+    "选中选项、切换标签"
+   ],
+   "files": [
+    "kit/sounds/select_006.mp3",
+    "kit/sounds/select_006.md"
+   ]
+  },
+  "tick_002": {
+   "name": "滴答 1",
+   "tags": [
+    "明亮 · 极短",
+    "滚轮刻度、倒计时、计数跳动"
+   ],
+   "files": [
+    "kit/sounds/tick_002.mp3",
+    "kit/sounds/tick_002.md"
+   ]
+  },
+  "switch_002": {
+   "name": "拨开关 1",
+   "tags": [
+    "清脆 · 适中",
+    "设置里的开关拨动"
+   ],
+   "files": [
+    "kit/sounds/switch_002.mp3",
+    "kit/sounds/switch_002.md"
+   ]
+  },
+  "switch_004": {
+   "name": "拨开关 2",
+   "tags": [
+    "明亮 · 适中",
+    "设置里的开关拨动"
+   ],
+   "files": [
+    "kit/sounds/switch_004.mp3",
+    "kit/sounds/switch_004.md"
+   ]
+  },
+  "switch_005": {
+   "name": "拨开关 3",
+   "tags": [
+    "清脆 · 适中",
+    "设置里的开关拨动"
+   ],
+   "files": [
+    "kit/sounds/switch_005.mp3",
+    "kit/sounds/switch_005.md"
+   ]
+  },
+  "switch_006": {
+   "name": "拨开关 4",
+   "tags": [
+    "清脆 · 短",
+    "设置里的开关拨动"
+   ],
+   "files": [
+    "kit/sounds/switch_006.mp3",
+    "kit/sounds/switch_006.md"
+   ]
+  },
+  "switch_007": {
+   "name": "拨开关 5",
+   "tags": [
+    "清脆 · 适中",
+    "设置里的开关拨动"
+   ],
+   "files": [
+    "kit/sounds/switch_007.mp3",
+    "kit/sounds/switch_007.md"
+   ]
+  },
+  "toggle_001": {
+   "name": "勾选 1",
+   "tags": [
+    "明亮 · 短",
+    "勾选 / 取消勾选、收藏"
+   ],
+   "files": [
+    "kit/sounds/toggle_001.mp3",
+    "kit/sounds/toggle_001.md"
+   ]
+  },
+  "toggle_003": {
+   "name": "勾选 2",
+   "tags": [
+    "明亮 · 短",
+    "勾选 / 取消勾选、收藏"
+   ],
+   "files": [
+    "kit/sounds/toggle_003.mp3",
+    "kit/sounds/toggle_003.md"
+   ]
+  },
+  "toggle_004": {
+   "name": "勾选 3",
+   "tags": [
+    "明亮 · 短",
+    "勾选 / 取消勾选、收藏"
+   ],
+   "files": [
+    "kit/sounds/toggle_004.mp3",
+    "kit/sounds/toggle_004.md"
+   ]
+  },
+  "confirmation_001": {
+   "name": "成功 1",
+   "tags": [
+    "圆润 · 往上扬 · 适中",
+    "保存成功、打卡完成、支付完成"
+   ],
+   "files": [
+    "kit/sounds/confirmation_001.mp3",
+    "kit/sounds/confirmation_001.md"
+   ]
+  },
+  "confirmation_002": {
+   "name": "成功 2",
+   "tags": [
+    "清脆 · 往上扬 · 适中",
+    "保存成功、打卡完成、支付完成"
+   ],
+   "files": [
+    "kit/sounds/confirmation_002.mp3",
+    "kit/sounds/confirmation_002.md"
+   ]
+  },
+  "confirmation_004": {
+   "name": "成功 3",
+   "tags": [
+    "圆润 · 往上扬 · 稍长",
+    "保存成功、打卡完成、支付完成"
+   ],
+   "files": [
+    "kit/sounds/confirmation_004.mp3",
+    "kit/sounds/confirmation_004.md"
+   ]
+  },
+  "error_001": {
+   "name": "出错 1",
+   "tags": [
+    "明亮 · 短",
+    "操作失败、输入有误、密码错误"
+   ],
+   "files": [
+    "kit/sounds/error_001.mp3",
+    "kit/sounds/error_001.md"
+   ]
+  },
+  "error_002": {
+   "name": "出错 2",
+   "tags": [
+    "明亮 · 适中",
+    "操作失败、输入有误、密码错误"
+   ],
+   "files": [
+    "kit/sounds/error_002.mp3",
+    "kit/sounds/error_002.md"
+   ]
+  },
+  "error_003": {
+   "name": "出错 3",
+   "tags": [
+    "明亮 · 适中",
+    "操作失败、输入有误、密码错误"
+   ],
+   "files": [
+    "kit/sounds/error_003.mp3",
+    "kit/sounds/error_003.md"
+   ]
+  },
+  "error_004": {
+   "name": "出错 4",
+   "tags": [
+    "清脆 · 短",
+    "操作失败、输入有误、密码错误"
+   ],
+   "files": [
+    "kit/sounds/error_004.mp3",
+    "kit/sounds/error_004.md"
+   ]
+  },
+  "error_005": {
+   "name": "出错 5",
+   "tags": [
+    "圆润 · 短",
+    "操作失败、输入有误、密码错误"
+   ],
+   "files": [
+    "kit/sounds/error_005.mp3",
+    "kit/sounds/error_005.md"
+   ]
+  },
+  "error_006": {
+   "name": "出错 6",
+   "tags": [
+    "圆润 · 适中",
+    "操作失败、输入有误、密码错误"
+   ],
+   "files": [
+    "kit/sounds/error_006.mp3",
+    "kit/sounds/error_006.md"
+   ]
+  },
+  "error_007": {
+   "name": "出错 7",
+   "tags": [
+    "清脆 · 适中",
+    "操作失败、输入有误、密码错误"
+   ],
+   "files": [
+    "kit/sounds/error_007.mp3",
+    "kit/sounds/error_007.md"
+   ]
+  },
+  "error_008": {
+   "name": "出错 8",
+   "tags": [
+    "清脆 · 短",
+    "操作失败、输入有误、密码错误"
+   ],
+   "files": [
+    "kit/sounds/error_008.mp3",
+    "kit/sounds/error_008.md"
+   ]
+  },
+  "glitch_001": {
+   "name": "故障 1",
+   "tags": [
+    "电流感 · 中等 · 极短",
+    "出错、删除、故障特效"
+   ],
+   "files": [
+    "kit/sounds/glitch_001.mp3",
+    "kit/sounds/glitch_001.md"
+   ]
+  },
+  "glitch_002": {
+   "name": "故障 2",
+   "tags": [
+    "电流感 · 中等 · 极短",
+    "出错、删除、故障特效"
+   ],
+   "files": [
+    "kit/sounds/glitch_002.mp3",
+    "kit/sounds/glitch_002.md"
+   ]
+  },
+  "glitch_003": {
+   "name": "故障 3",
+   "tags": [
+    "电流感 · 中等 · 极短",
+    "出错、删除、故障特效"
+   ],
+   "files": [
+    "kit/sounds/glitch_003.mp3",
+    "kit/sounds/glitch_003.md"
+   ]
+  },
+  "glitch_004": {
+   "name": "故障 4",
+   "tags": [
+    "电流感 · 中等 · 极短",
+    "出错、删除、故障特效"
+   ],
+   "files": [
+    "kit/sounds/glitch_004.mp3",
+    "kit/sounds/glitch_004.md"
+   ]
+  },
+  "open_001": {
+   "name": "打开 1",
+   "tags": [
+    "轻薄 · 适中",
+    "打开弹窗、展开菜单"
+   ],
+   "files": [
+    "kit/sounds/open_001.mp3",
+    "kit/sounds/open_001.md"
+   ]
+  },
+  "open_002": {
+   "name": "打开 2",
+   "tags": [
+    "轻薄 · 往上扬 · 适中",
+    "打开弹窗、展开菜单"
+   ],
+   "files": [
+    "kit/sounds/open_002.mp3",
+    "kit/sounds/open_002.md"
+   ]
+  },
+  "open_003": {
+   "name": "打开 3",
+   "tags": [
+    "轻薄 · 往上扬 · 适中",
+    "打开弹窗、展开菜单"
+   ],
+   "files": [
+    "kit/sounds/open_003.mp3",
+    "kit/sounds/open_003.md"
+   ]
+  },
+  "open_004": {
+   "name": "打开 4",
+   "tags": [
+    "轻薄 · 适中",
+    "打开弹窗、展开菜单"
+   ],
+   "files": [
+    "kit/sounds/open_004.mp3",
+    "kit/sounds/open_004.md"
+   ]
+  },
+  "close_001": {
+   "name": "关闭 1",
+   "tags": [
+    "轻薄 · 适中",
+    "关闭弹窗、收起菜单"
+   ],
+   "files": [
+    "kit/sounds/close_001.mp3",
+    "kit/sounds/close_001.md"
+   ]
+  },
+  "close_002": {
+   "name": "关闭 2",
+   "tags": [
+    "轻薄 · 往下落 · 适中",
+    "关闭弹窗、收起菜单"
+   ],
+   "files": [
+    "kit/sounds/close_002.mp3",
+    "kit/sounds/close_002.md"
+   ]
+  },
+  "close_003": {
+   "name": "关闭 3",
+   "tags": [
+    "轻薄 · 往下落 · 适中",
+    "关闭弹窗、收起菜单"
+   ],
+   "files": [
+    "kit/sounds/close_003.mp3",
+    "kit/sounds/close_003.md"
+   ]
+  },
+  "close_004": {
+   "name": "关闭 4",
+   "tags": [
+    "轻薄 · 适中",
+    "关闭弹窗、收起菜单"
+   ],
+   "files": [
+    "kit/sounds/close_004.mp3",
+    "kit/sounds/close_004.md"
+   ]
+  },
+  "maximize_001": {
+   "name": "放大 1",
+   "tags": [
+    "明亮 · 适中",
+    "展开卡片、进入全屏、弹出面板"
+   ],
+   "files": [
+    "kit/sounds/maximize_001.mp3",
+    "kit/sounds/maximize_001.md"
+   ]
+  },
+  "maximize_002": {
+   "name": "放大 2",
+   "tags": [
+    "清脆 · 往上扬 · 适中",
+    "展开卡片、进入全屏、弹出面板"
+   ],
+   "files": [
+    "kit/sounds/maximize_002.mp3",
+    "kit/sounds/maximize_002.md"
+   ]
+  },
+  "maximize_003": {
+   "name": "放大 3",
+   "tags": [
+    "明亮 · 适中",
+    "展开卡片、进入全屏、弹出面板"
+   ],
+   "files": [
+    "kit/sounds/maximize_003.mp3",
+    "kit/sounds/maximize_003.md"
+   ]
+  },
+  "maximize_004": {
+   "name": "放大 4",
+   "tags": [
+    "明亮 · 往上扬 · 稍长",
+    "展开卡片、进入全屏、弹出面板"
+   ],
+   "files": [
+    "kit/sounds/maximize_004.mp3",
+    "kit/sounds/maximize_004.md"
+   ]
+  },
+  "maximize_005": {
+   "name": "放大 5",
+   "tags": [
+    "明亮 · 稍长",
+    "展开卡片、进入全屏、弹出面板"
+   ],
+   "files": [
+    "kit/sounds/maximize_005.mp3",
+    "kit/sounds/maximize_005.md"
+   ]
+  },
+  "maximize_006": {
+   "name": "放大 6",
+   "tags": [
+    "低沉 · 往上扬 · 稍长",
+    "展开卡片、进入全屏、弹出面板"
+   ],
+   "files": [
+    "kit/sounds/maximize_006.mp3",
+    "kit/sounds/maximize_006.md"
+   ]
+  },
+  "maximize_008": {
+   "name": "放大 7",
+   "tags": [
+    "低沉 · 适中",
+    "展开卡片、进入全屏、弹出面板"
+   ],
+   "files": [
+    "kit/sounds/maximize_008.mp3",
+    "kit/sounds/maximize_008.md"
+   ]
+  },
+  "maximize_009": {
+   "name": "放大 8",
+   "tags": [
+    "圆润 · 适中",
+    "展开卡片、进入全屏、弹出面板"
+   ],
+   "files": [
+    "kit/sounds/maximize_009.mp3",
+    "kit/sounds/maximize_009.md"
+   ]
+  },
+  "back_001": {
+   "name": "返回 1",
+   "tags": [
+    "清脆 · 极短",
+    "返回上一页、撤销"
+   ],
+   "files": [
+    "kit/sounds/back_001.mp3",
+    "kit/sounds/back_001.md"
+   ]
+  },
+  "back_002": {
+   "name": "返回 2",
+   "tags": [
+    "圆润 · 短",
+    "返回上一页、撤销"
+   ],
+   "files": [
+    "kit/sounds/back_002.mp3",
+    "kit/sounds/back_002.md"
+   ]
+  },
+  "back_003": {
+   "name": "返回 3",
+   "tags": [
+    "明亮 · 短",
+    "返回上一页、撤销"
+   ],
+   "files": [
+    "kit/sounds/back_003.mp3",
+    "kit/sounds/back_003.md"
+   ]
+  },
+  "back_004": {
+   "name": "返回 4",
+   "tags": [
+    "圆润 · 短",
+    "返回上一页、撤销"
+   ],
+   "files": [
+    "kit/sounds/back_004.mp3",
+    "kit/sounds/back_004.md"
+   ]
+  },
+  "glass_006": {
+   "name": "玻璃叮 1",
+   "tags": [
+    "圆润 · 极短",
+    "清脆的小提醒、完成一小步"
+   ],
+   "files": [
+    "kit/sounds/glass_006.mp3",
+    "kit/sounds/glass_006.md"
+   ]
+  },
+  "pluck_001": {
+   "name": "拨弦 1",
+   "tags": [
+    "明亮 · 极短",
+    "轻提醒、点赞、新消息"
+   ],
+   "files": [
+    "kit/sounds/pluck_001.mp3",
+    "kit/sounds/pluck_001.md"
+   ]
+  },
+  "pluck_002": {
+   "name": "拨弦 2",
+   "tags": [
+    "明亮 · 短",
+    "轻提醒、点赞、新消息"
+   ],
+   "files": [
+    "kit/sounds/pluck_002.mp3",
+    "kit/sounds/pluck_002.md"
+   ]
+  },
+  "question_001": {
+   "name": "疑问 1",
+   "tags": [
+    "圆润 · 往下落 · 稍长",
+    "需要用户确认、询问提示"
+   ],
+   "files": [
+    "kit/sounds/question_001.mp3",
+    "kit/sounds/question_001.md"
+   ]
+  },
+  "question_002": {
+   "name": "疑问 2",
+   "tags": [
+    "圆润 · 适中",
+    "需要用户确认、询问提示"
+   ],
+   "files": [
+    "kit/sounds/question_002.mp3",
+    "kit/sounds/question_002.md"
+   ]
+  },
+  "question_004": {
+   "name": "疑问 3",
+   "tags": [
+    "低沉 · 适中",
+    "需要用户确认、询问提示"
+   ],
+   "files": [
+    "kit/sounds/question_004.mp3",
+    "kit/sounds/question_004.md"
+   ]
+  },
+  "bong_001": {
+   "name": "咚 1",
+   "tags": [
+    "低沉 · 短",
+    "低沉的提示、计时结束"
+   ],
+   "files": [
+    "kit/sounds/bong_001.mp3",
+    "kit/sounds/bong_001.md"
+   ]
+  },
+  "drop_001": {
+   "name": "放下 1",
+   "tags": [
+    "清脆 · 极短",
+    "拖放落下、加入购物车"
+   ],
+   "files": [
+    "kit/sounds/drop_001.mp3",
+    "kit/sounds/drop_001.md"
+   ]
+  },
+  "drop_002": {
+   "name": "放下 2",
+   "tags": [
+    "圆润 · 短",
+    "拖放落下、加入购物车"
+   ],
+   "files": [
+    "kit/sounds/drop_002.mp3",
+    "kit/sounds/drop_002.md"
+   ]
+  },
+  "drop_003": {
+   "name": "放下 3",
+   "tags": [
+    "圆润 · 短",
+    "拖放落下、加入购物车"
+   ],
+   "files": [
+    "kit/sounds/drop_003.mp3",
+    "kit/sounds/drop_003.md"
+   ]
+  },
+  "drop_004": {
+   "name": "放下 4",
+   "tags": [
+    "圆润 · 短",
+    "拖放落下、加入购物车"
+   ],
+   "files": [
+    "kit/sounds/drop_004.mp3",
+    "kit/sounds/drop_004.md"
+   ]
+  }
+ },
+ "haptics": {
+  "selection": {
+   "name": "选择切换",
+   "tags": [
+    "基础",
+    "滚轮、选项、刻度每换一格",
+    "系统震动"
+   ],
+   "files": [
+    "kit/haptics/selection.md"
+   ]
+  },
+  "soft": {
+   "name": "软轻点",
+   "tags": [
+    "基础",
+    "柔和的按下，像按在软垫上",
+    "系统震动"
+   ],
+   "files": [
+    "kit/haptics/soft.md"
+   ]
+  },
+  "rigid": {
+   "name": "硬轻点",
+   "tags": [
+    "基础",
+    "清脆的按下，像敲在硬板上",
+    "系统震动"
+   ],
+   "files": [
+    "kit/haptics/rigid.md"
+   ]
+  },
+  "light": {
+   "name": "轻",
+   "tags": [
+    "基础",
+    "普通按键、开关",
+    "系统震动"
+   ],
+   "files": [
+    "kit/haptics/light.md"
+   ]
+  },
+  "medium": {
+   "name": "中等",
+   "tags": [
+    "基础",
+    "开始一个动作、打开面板",
+    "系统震动"
+   ],
+   "files": [
+    "kit/haptics/medium.md"
+   ]
+  },
+  "heavy": {
+   "name": "重",
+   "tags": [
+    "基础",
+    "重要确认、拖到底",
+    "系统震动"
+   ],
+   "files": [
+    "kit/haptics/heavy.md"
+   ]
+  },
+  "success": {
+   "name": "成功",
+   "tags": [
+    "基础",
+    "保存成功、完成任务",
+    "系统震动"
+   ],
+   "files": [
+    "kit/haptics/success.md"
+   ]
+  },
+  "error": {
+   "name": "失败",
+   "tags": [
+    "基础",
+    "操作失败、密码错误",
+    "系统震动"
+   ],
+   "files": [
+    "kit/haptics/error.md"
+   ]
+  },
+  "warning": {
+   "name": "警告",
+   "tags": [
+    "基础",
+    "快要超出限制、需要注意",
+    "系统震动"
+   ],
+   "files": [
+    "kit/haptics/warning.md"
+   ]
+  },
+  "lightningStrikeQuick": {
+   "name": "闪电一击",
+   "tags": [
+    "游戏",
+    "一道快闪电、快速技能",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/lightningStrikeQuick.md",
+    "kit/haptics/lightningStrikeQuick.ahap"
+   ]
+  },
+  "lightningStrikeChain": {
+   "name": "连环闪电",
+   "tags": [
+    "游戏",
+    "闪电连着跳好几下",
+    "7 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/lightningStrikeChain.md",
+    "kit/haptics/lightningStrikeChain.ahap"
+   ]
+  },
+  "lightningStrikeHeavy": {
+   "name": "重雷劈下",
+   "tags": [
+    "游戏",
+    "大招闪电、雷击落地",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/lightningStrikeHeavy.md",
+    "kit/haptics/lightningStrikeHeavy.ahap"
+   ]
+  },
+  "coinCollectSingle": {
+   "name": "捡一枚金币",
+   "tags": [
+    "游戏",
+    "拿到一个金币、一颗星",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/coinCollectSingle.md",
+    "kit/haptics/coinCollectSingle.ahap"
+   ]
+  },
+  "coinCollectMulti": {
+   "name": "捡一串金币",
+   "tags": [
+    "游戏",
+    "连着拿到好几个金币",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/coinCollectMulti.md",
+    "kit/haptics/coinCollectMulti.ahap"
+   ]
+  },
+  "coinCollectJackpot": {
+   "name": "金币大奖",
+   "tags": [
+    "游戏",
+    "爆金币、中大奖",
+    "15 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/coinCollectJackpot.md",
+    "kit/haptics/coinCollectJackpot.ahap"
+   ]
+  },
+  "swordSlashLight": {
+   "name": "轻斩",
+   "tags": [
+    "游戏",
+    "一刀轻砍、划开",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/swordSlashLight.md",
+    "kit/haptics/swordSlashLight.ahap"
+   ]
+  },
+  "swordSlashHeavy": {
+   "name": "重斩",
+   "tags": [
+    "游戏",
+    "蓄力重砍",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/swordSlashHeavy.md",
+    "kit/haptics/swordSlashHeavy.ahap"
+   ]
+  },
+  "arrowRelease": {
+   "name": "放箭",
+   "tags": [
+    "游戏",
+    "拉弓松手、发射",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/arrowRelease.md",
+    "kit/haptics/arrowRelease.ahap"
+   ]
+  },
+  "explosionSmall": {
+   "name": "小爆炸",
+   "tags": [
+    "游戏",
+    "小炸弹、气球爆开",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/explosionSmall.md",
+    "kit/haptics/explosionSmall.ahap"
+   ]
+  },
+  "explosionMassive": {
+   "name": "大爆炸",
+   "tags": [
+    "游戏",
+    "大爆炸、Boss 倒下",
+    "4 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/explosionMassive.md",
+    "kit/haptics/explosionMassive.ahap"
+   ]
+  },
+  "shieldBlock": {
+   "name": "举盾格挡",
+   "tags": [
+    "游戏",
+    "挡住攻击、被拦下",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/shieldBlock.md",
+    "kit/haptics/shieldBlock.ahap"
+   ]
+  },
+  "criticalHit": {
+   "name": "暴击",
+   "tags": [
+    "游戏",
+    "打出暴击、命中要害",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/criticalHit.md",
+    "kit/haptics/criticalHit.ahap"
+   ]
+  },
+  "comboHit3x": {
+   "name": "三连击",
+   "tags": [
+    "游戏",
+    "连击 3 下",
+    "4 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/comboHit3x.md",
+    "kit/haptics/comboHit3x.ahap"
+   ]
+  },
+  "comboHit5x": {
+   "name": "五连击",
+   "tags": [
+    "游戏",
+    "连击 5 下",
+    "6 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/comboHit5x.md",
+    "kit/haptics/comboHit5x.ahap"
+   ]
+  },
+  "footstepGrass": {
+   "name": "草地脚步",
+   "tags": [
+    "游戏",
+    "角色在草地上走",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/footstepGrass.md",
+    "kit/haptics/footstepGrass.ahap"
+   ]
+  },
+  "footstepMetal": {
+   "name": "金属脚步",
+   "tags": [
+    "游戏",
+    "角色走在铁板上",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/footstepMetal.md",
+    "kit/haptics/footstepMetal.ahap"
+   ]
+  },
+  "engineStart": {
+   "name": "引擎发动",
+   "tags": [
+    "游戏",
+    "发动机启动、准备出发",
+    "4 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/engineStart.md",
+    "kit/haptics/engineStart.ahap"
+   ]
+  },
+  "turboBoost": {
+   "name": "涡轮加速",
+   "tags": [
+    "游戏",
+    "氮气加速、冲刺",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/turboBoost.md",
+    "kit/haptics/turboBoost.ahap"
+   ]
+  },
+  "portalEnter": {
+   "name": "进传送门",
+   "tags": [
+    "游戏",
+    "传送、切换关卡",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/portalEnter.md",
+    "kit/haptics/portalEnter.ahap"
+   ]
+  },
+  "magicCharge": {
+   "name": "魔法蓄力",
+   "tags": [
+    "游戏",
+    "按住蓄力、法术充能",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/magicCharge.md",
+    "kit/haptics/magicCharge.ahap"
+   ]
+  },
+  "machineGun": {
+   "name": "机枪连射",
+   "tags": [
+    "游戏",
+    "连续射击",
+    "33 下"
+   ],
+   "files": [
+    "kit/haptics/machineGun.md",
+    "kit/haptics/machineGun.ahap"
+   ]
+  },
+  "cascade": {
+   "name": "瀑布连落",
+   "tags": [
+    "游戏",
+    "一串东西接连落下、连锁消除",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/cascade.md",
+    "kit/haptics/cascade.ahap"
+   ]
+  },
+  "elasticBounce": {
+   "name": "弹力球",
+   "tags": [
+    "游戏",
+    "弹起又落下，越弹越低",
+    "5 下"
+   ],
+   "files": [
+    "kit/haptics/elasticBounce.md",
+    "kit/haptics/elasticBounce.ahap"
+   ]
+  },
+  "drums": {
+   "name": "鼓点",
+   "tags": [
+    "游戏",
+    "一段节奏鼓点",
+    "12 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/drums.md",
+    "kit/haptics/drums.ahap"
+   ]
+  },
+  "achievementUnlocked": {
+   "name": "解锁成就",
+   "tags": [
+    "学习成就",
+    "拿到一个成就",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/achievementUnlocked.md",
+    "kit/haptics/achievementUnlocked.ahap"
+   ]
+  },
+  "levelUp": {
+   "name": "升级",
+   "tags": [
+    "学习成就",
+    "等级提升",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/levelUp.md",
+    "kit/haptics/levelUp.ahap"
+   ]
+  },
+  "starRating": {
+   "name": "得星",
+   "tags": [
+    "学习成就",
+    "一关结束按星数给评价",
+    "6 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/starRating.md",
+    "kit/haptics/starRating.ahap"
+   ]
+  },
+  "badgeEarned": {
+   "name": "获得徽章",
+   "tags": [
+    "学习成就",
+    "拿到一枚徽章",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/badgeEarned.md",
+    "kit/haptics/badgeEarned.ahap"
+   ]
+  },
+  "streakMilestone": {
+   "name": "连续打卡里程碑",
+   "tags": [
+    "学习成就",
+    "连续天数到了一个节点",
+    "7 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/streakMilestone.md",
+    "kit/haptics/streakMilestone.ahap"
+   ]
+  },
+  "perfectScore": {
+   "name": "满分",
+   "tags": [
+    "学习成就",
+    "全部答对、拿满分",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/perfectScore.md",
+    "kit/haptics/perfectScore.ahap"
+   ]
+  },
+  "rankPromotion": {
+   "name": "段位晋升",
+   "tags": [
+    "学习成就",
+    "升段、升级别",
+    "6 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/rankPromotion.md",
+    "kit/haptics/rankPromotion.ahap"
+   ]
+  },
+  "dailyGoalComplete": {
+   "name": "完成今日目标",
+   "tags": [
+    "学习成就",
+    "今天的任务全部完成",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/dailyGoalComplete.md",
+    "kit/haptics/dailyGoalComplete.ahap"
+   ]
+  },
+  "trophyUnlock": {
+   "name": "解锁奖杯",
+   "tags": [
+    "学习成就",
+    "拿到奖杯",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/trophyUnlock.md",
+    "kit/haptics/trophyUnlock.ahap"
+   ]
+  },
+  "questComplete": {
+   "name": "任务完成",
+   "tags": [
+    "学习成就",
+    "完成一个任务、关卡",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/questComplete.md",
+    "kit/haptics/questComplete.ahap"
+   ]
+  },
+  "highScore": {
+   "name": "新高分",
+   "tags": [
+    "学习成就",
+    "打破最高分",
+    "7 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/highScore.md",
+    "kit/haptics/highScore.ahap"
+   ]
+  },
+  "masteryAchieved": {
+   "name": "完全掌握",
+   "tags": [
+    "学习成就",
+    "一个技能练到满级",
+    "6 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/masteryAchieved.md",
+    "kit/haptics/masteryAchieved.ahap"
+   ]
+  },
+  "correctAnswerBasic": {
+   "name": "答对·基础",
+   "tags": [
+    "学习成就",
+    "答对一题（最常用）",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/correctAnswerBasic.md",
+    "kit/haptics/correctAnswerBasic.ahap"
+   ]
+  },
+  "correctAnswerSimple": {
+   "name": "答对·简洁",
+   "tags": [
+    "学习成就",
+    "答对一题，更短更轻",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/correctAnswerSimple.md",
+    "kit/haptics/correctAnswerSimple.ahap"
+   ]
+  },
+  "correctAnswerStreak": {
+   "name": "答对·连对",
+   "tags": [
+    "学习成就",
+    "连着答对好几题",
+    "2 下"
+   ],
+   "files": [
+    "kit/haptics/correctAnswerStreak.md",
+    "kit/haptics/correctAnswerStreak.ahap"
+   ]
+  },
+  "correctAnswerPerfect": {
+   "name": "答对·完美",
+   "tags": [
+    "学习成就",
+    "又快又准地答对",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/correctAnswerPerfect.md",
+    "kit/haptics/correctAnswerPerfect.ahap"
+   ]
+  },
+  "perfectLessonComplete": {
+   "name": "满分过一课",
+   "tags": [
+    "学习成就",
+    "一课全对、零失误",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/perfectLessonComplete.md",
+    "kit/haptics/perfectLessonComplete.ahap"
+   ]
+  },
+  "badgeUnlock": {
+   "name": "解锁徽章",
+   "tags": [
+    "学习成就",
+    "新徽章出现",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/badgeUnlock.md",
+    "kit/haptics/badgeUnlock.ahap"
+   ]
+  },
+  "skillMastery": {
+   "name": "技能精通",
+   "tags": [
+    "学习成就",
+    "一个技能学会了",
+    "7 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/skillMastery.md",
+    "kit/haptics/skillMastery.ahap"
+   ]
+  },
+  "leaguePromotion": {
+   "name": "联赛晋级",
+   "tags": [
+    "学习成就",
+    "排行榜升到上一级联赛",
+    "9 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/leaguePromotion.md",
+    "kit/haptics/leaguePromotion.ahap"
+   ]
+  },
+  "celebrationBurst": {
+   "name": "庆祝烟花",
+   "tags": [
+    "学习成就",
+    "撒花、放烟花",
+    "10 下"
+   ],
+   "files": [
+    "kit/haptics/celebrationBurst.md",
+    "kit/haptics/celebrationBurst.ahap"
+   ]
+  },
+  "ascendingSuccess": {
+   "name": "步步高",
+   "tags": [
+    "学习成就",
+    "一下比一下强的成功",
+    "3 下"
+   ],
+   "files": [
+    "kit/haptics/ascendingSuccess.md",
+    "kit/haptics/ascendingSuccess.ahap"
+   ]
+  },
+  "correctAnswer": {
+   "name": "答对",
+   "tags": [
+    "学习成就",
+    "答对一题",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/correctAnswer.md",
+    "kit/haptics/correctAnswer.ahap"
+   ]
+  },
+  "incorrectGentle": {
+   "name": "答错·温和",
+   "tags": [
+    "学习成就",
+    "答错了，但不吓人",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/incorrectGentle.md",
+    "kit/haptics/incorrectGentle.ahap"
+   ]
+  },
+  "hintAvailable": {
+   "name": "有提示了",
+   "tags": [
+    "学习成就",
+    "提示可以用了",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/hintAvailable.md",
+    "kit/haptics/hintAvailable.ahap"
+   ]
+  },
+  "progressCheckpoint": {
+   "name": "到达检查点",
+   "tags": [
+    "学习成就",
+    "学到一个节点",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/progressCheckpoint.md",
+    "kit/haptics/progressCheckpoint.ahap"
+   ]
+  },
+  "encouragementTap": {
+   "name": "鼓励一下",
+   "tags": [
+    "学习成就",
+    "给用户一个小鼓励",
+    "3 下"
+   ],
+   "files": [
+    "kit/haptics/encouragementTap.md",
+    "kit/haptics/encouragementTap.ahap"
+   ]
+  },
+  "skillUnlocked": {
+   "name": "解锁新技能",
+   "tags": [
+    "学习成就",
+    "新内容开放",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/skillUnlocked.md",
+    "kit/haptics/skillUnlocked.ahap"
+   ]
+  },
+  "lessonComplete": {
+   "name": "学完一课",
+   "tags": [
+    "学习成就",
+    "一课结束",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/lessonComplete.md",
+    "kit/haptics/lessonComplete.ahap"
+   ]
+  },
+  "practiceReminder": {
+   "name": "练习提醒",
+   "tags": [
+    "学习成就",
+    "该来练一练了",
+    "4 下"
+   ],
+   "files": [
+    "kit/haptics/practiceReminder.md",
+    "kit/haptics/practiceReminder.ahap"
+   ]
+  },
+  "knowledgeGained": {
+   "name": "学到新知",
+   "tags": [
+    "学习成就",
+    "学会一个新词、新知识点",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/knowledgeGained.md",
+    "kit/haptics/knowledgeGained.ahap"
+   ]
+  },
+  "feedbackPositive": {
+   "name": "正向反馈",
+   "tags": [
+    "学习成就",
+    "做得好、点赞",
+    "4 下"
+   ],
+   "files": [
+    "kit/haptics/feedbackPositive.md",
+    "kit/haptics/feedbackPositive.ahap"
+   ]
+  },
+  "wrongAnswerGentle": {
+   "name": "答错·轻",
+   "tags": [
+    "学习成就",
+    "答错了，轻轻提醒",
+    "一段持续震动"
+   ],
+   "files": [
+    "kit/haptics/wrongAnswerGentle.md",
+    "kit/haptics/wrongAnswerGentle.ahap"
+   ]
+  },
+  "wrongAnswerStandard": {
+   "name": "答错·标准",
+   "tags": [
+    "学习成就",
+    "答错了，明确告诉用户",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/wrongAnswerStandard.md",
+    "kit/haptics/wrongAnswerStandard.ahap"
+   ]
+  },
+  "nearMissAnswer": {
+   "name": "差一点",
+   "tags": [
+    "学习成就",
+    "接近正确答案",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/nearMissAnswer.md",
+    "kit/haptics/nearMissAnswer.ahap"
+   ]
+  },
+  "grammarError": {
+   "name": "语法错误",
+   "tags": [
+    "学习成就",
+    "拼写、语法不对",
+    "4 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/grammarError.md",
+    "kit/haptics/grammarError.ahap"
+   ]
+  },
+  "hintActivation": {
+   "name": "使用提示",
+   "tags": [
+    "学习成就",
+    "点了提示",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/hintActivation.md",
+    "kit/haptics/hintActivation.ahap"
+   ]
+  },
+  "hintReveal": {
+   "name": "揭开提示",
+   "tags": [
+    "学习成就",
+    "提示内容出现",
+    "2 下"
+   ],
+   "files": [
+    "kit/haptics/hintReveal.md",
+    "kit/haptics/hintReveal.ahap"
+   ]
+  },
+  "timeCriticalWarning": {
+   "name": "时间快到了",
+   "tags": [
+    "学习成就",
+    "倒计时最后几秒",
+    "6 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/timeCriticalWarning.md",
+    "kit/haptics/timeCriticalWarning.ahap"
+   ]
+  },
+  "partialCredit": {
+   "name": "部分得分",
+   "tags": [
+    "学习成就",
+    "对了一部分",
+    "4 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/partialCredit.md",
+    "kit/haptics/partialCredit.ahap"
+   ]
+  },
+  "tryAgainEncouragement": {
+   "name": "再试一次",
+   "tags": [
+    "学习成就",
+    "鼓励用户重新来",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/tryAgainEncouragement.md",
+    "kit/haptics/tryAgainEncouragement.ahap"
+   ]
+  },
+  "learningProgress": {
+   "name": "学习进度",
+   "tags": [
+    "学习成就",
+    "进度往前走了一步",
+    "4 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/learningProgress.md",
+    "kit/haptics/learningProgress.ahap"
+   ]
+  },
+  "educationalFocusReminder": {
+   "name": "专心提醒",
+   "tags": [
+    "学习成就",
+    "走神了，回来学习",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/educationalFocusReminder.md",
+    "kit/haptics/educationalFocusReminder.ahap"
+   ]
+  },
+  "flashcardFlip": {
+   "name": "翻卡片",
+   "tags": [
+    "学习成就",
+    "翻一张单词卡",
+    "2 下"
+   ],
+   "files": [
+    "kit/haptics/flashcardFlip.md",
+    "kit/haptics/flashcardFlip.ahap"
+   ]
+  },
+  "quizStart": {
+   "name": "测验开始",
+   "tags": [
+    "学习成就",
+    "开始答题",
+    "3 下"
+   ],
+   "files": [
+    "kit/haptics/quizStart.md",
+    "kit/haptics/quizStart.ahap"
+   ]
+  },
+  "xpGainSmall": {
+   "name": "经验+少量",
+   "tags": [
+    "学习成就",
+    "拿到一点经验值",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/xpGainSmall.md",
+    "kit/haptics/xpGainSmall.ahap"
+   ]
+  },
+  "xpGainLarge": {
+   "name": "经验+大量",
+   "tags": [
+    "学习成就",
+    "拿到很多经验值",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/xpGainLarge.md",
+    "kit/haptics/xpGainLarge.ahap"
+   ]
+  },
+  "xpGainBonus": {
+   "name": "经验加成",
+   "tags": [
+    "学习成就",
+    "额外经验、双倍经验",
+    "4 下"
+   ],
+   "files": [
+    "kit/haptics/xpGainBonus.md",
+    "kit/haptics/xpGainBonus.ahap"
+   ]
+  },
+  "xpGainDynamic": {
+   "name": "经验+按量",
+   "tags": [
+    "学习成就",
+    "按拿到的经验多少震不同强度",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/xpGainDynamic.md",
+    "kit/haptics/xpGainDynamic.ahap"
+   ]
+  },
+  "bonusPoints": {
+   "name": "额外加分",
+   "tags": [
+    "学习成就",
+    "奖励分",
+    "6 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/bonusPoints.md",
+    "kit/haptics/bonusPoints.ahap"
+   ]
+  },
+  "powerUpCollected": {
+   "name": "拿到道具",
+   "tags": [
+    "学习成就",
+    "捡到加成道具",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/powerUpCollected.md",
+    "kit/haptics/powerUpCollected.ahap"
+   ]
+  },
+  "lifeGained": {
+   "name": "多一条命",
+   "tags": [
+    "学习成就",
+    "恢复生命、补一颗心",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/lifeGained.md",
+    "kit/haptics/lifeGained.ahap"
+   ]
+  },
+  "challengeAccepted": {
+   "name": "接受挑战",
+   "tags": [
+    "学习成就",
+    "点了「接受挑战」",
+    "4 下"
+   ],
+   "files": [
+    "kit/haptics/challengeAccepted.md",
+    "kit/haptics/challengeAccepted.ahap"
+   ]
+  },
+  "timerTick": {
+   "name": "计时滴答",
+   "tags": [
+    "学习成就",
+    "倒计时每过一秒",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/timerTick.md",
+    "kit/haptics/timerTick.ahap"
+   ]
+  },
+  "rewardUnlock": {
+   "name": "解锁奖励",
+   "tags": [
+    "学习成就",
+    "打开奖励、领奖",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/rewardUnlock.md",
+    "kit/haptics/rewardUnlock.ahap"
+   ]
+  },
+  "progressBarFill": {
+   "name": "进度条涨满",
+   "tags": [
+    "学习成就",
+    "进度条一路走满",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/progressBarFill.md",
+    "kit/haptics/progressBarFill.ahap"
+   ]
+  },
+  "progressBarFilling": {
+   "name": "进度条涨一段",
+   "tags": [
+    "学习成就",
+    "进度从一处涨到另一处",
+    "13 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/progressBarFilling.md",
+    "kit/haptics/progressBarFilling.ahap"
+   ]
+  },
+  "progress25": {
+   "name": "进度 25%",
+   "tags": [
+    "学习成就",
+    "完成四分之一",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/progress25.md",
+    "kit/haptics/progress25.ahap"
+   ]
+  },
+  "progress50": {
+   "name": "进度 50%",
+   "tags": [
+    "学习成就",
+    "完成一半",
+    "2 下"
+   ],
+   "files": [
+    "kit/haptics/progress50.md",
+    "kit/haptics/progress50.ahap"
+   ]
+  },
+  "progress75": {
+   "name": "进度 75%",
+   "tags": [
+    "学习成就",
+    "完成四分之三",
+    "3 下"
+   ],
+   "files": [
+    "kit/haptics/progress75.md",
+    "kit/haptics/progress75.ahap"
+   ]
+  },
+  "dailyGoalCheckpoint": {
+   "name": "今日目标节点",
+   "tags": [
+    "学习成就",
+    "今天的目标完成了一段",
+    "4 下"
+   ],
+   "files": [
+    "kit/haptics/dailyGoalCheckpoint.md",
+    "kit/haptics/dailyGoalCheckpoint.ahap"
+   ]
+  },
+  "leagueAdvancement": {
+   "name": "联赛前进",
+   "tags": [
+    "学习成就",
+    "排名往前走",
+    "13 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/leagueAdvancement.md",
+    "kit/haptics/leagueAdvancement.ahap"
+   ]
+  },
+  "crownGemCollection": {
+   "name": "收集宝石皇冠",
+   "tags": [
+    "学习成就",
+    "拿到宝石、皇冠",
+    "7 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/crownGemCollection.md",
+    "kit/haptics/crownGemCollection.ahap"
+   ]
+  },
+  "powerUpActivation": {
+   "name": "启用道具",
+   "tags": [
+    "学习成就",
+    "用掉一个加成道具",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/powerUpActivation.md",
+    "kit/haptics/powerUpActivation.ahap"
+   ]
+  },
+  "challengeCompletion": {
+   "name": "挑战完成",
+   "tags": [
+    "学习成就",
+    "完成一个挑战",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/challengeCompletion.md",
+    "kit/haptics/challengeCompletion.ahap"
+   ]
+  },
+  "lessonPathProgress": {
+   "name": "学习路径前进",
+   "tags": [
+    "学习成就",
+    "课程地图上往前走一格",
+    "4 下"
+   ],
+   "files": [
+    "kit/haptics/lessonPathProgress.md",
+    "kit/haptics/lessonPathProgress.ahap"
+   ]
+  },
+  "socialFeatureNotification": {
+   "name": "好友动态",
+   "tags": [
+    "学习成就",
+    "好友超过你、给你点赞",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/socialFeatureNotification.md",
+    "kit/haptics/socialFeatureNotification.ahap"
+   ]
+  },
+  "comboMultiplier": {
+   "name": "连击倍数",
+   "tags": [
+    "学习成就",
+    "连击倍数增加",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/comboMultiplier.md",
+    "kit/haptics/comboMultiplier.ahap"
+   ]
+  },
+  "streakRiskWarning": {
+   "name": "连续打卡要断",
+   "tags": [
+    "学习成就",
+    "今天还没打卡，快断了",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/streakRiskWarning.md",
+    "kit/haptics/streakRiskWarning.ahap"
+   ]
+  },
+  "streakLost": {
+   "name": "连续打卡断了",
+   "tags": [
+    "学习成就",
+    "连续天数清零",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/streakLost.md",
+    "kit/haptics/streakLost.ahap"
+   ]
+  },
+  "streakBuilding": {
+   "name": "连续打卡增加",
+   "tags": [
+    "学习成就",
+    "连续天数又多一天",
+    "7 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/streakBuilding.md",
+    "kit/haptics/streakBuilding.ahap"
+   ]
+  },
+  "streakMilestone5": {
+   "name": "连续 5 次",
+   "tags": [
+    "学习成就",
+    "连续 5 次的小节点",
+    "2 下"
+   ],
+   "files": [
+    "kit/haptics/streakMilestone5.md",
+    "kit/haptics/streakMilestone5.ahap"
+   ]
+  },
+  "streakMilestone7Days": {
+   "name": "连续 7 天",
+   "tags": [
+    "学习成就",
+    "连续一周",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/streakMilestone7Days.md",
+    "kit/haptics/streakMilestone7Days.ahap"
+   ]
+  },
+  "streakMilestone10": {
+   "name": "连续 10 次",
+   "tags": [
+    "学习成就",
+    "连续 10 次",
+    "4 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/streakMilestone10.md",
+    "kit/haptics/streakMilestone10.ahap"
+   ]
+  },
+  "streakMilestone25": {
+   "name": "连续 25 次",
+   "tags": [
+    "学习成就",
+    "连续 25 次",
+    "7 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/streakMilestone25.md",
+    "kit/haptics/streakMilestone25.ahap"
+   ]
+  },
+  "streakMilestone30Days": {
+   "name": "连续 30 天",
+   "tags": [
+    "学习成就",
+    "连续一个月",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/streakMilestone30Days.md",
+    "kit/haptics/streakMilestone30Days.ahap"
+   ]
+  },
+  "streakMilestone100Days": {
+   "name": "连续 100 天",
+   "tags": [
+    "学习成就",
+    "连续 100 天的大庆祝",
+    "12 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/streakMilestone100Days.md",
+    "kit/haptics/streakMilestone100Days.ahap"
+   ]
+  },
+  "doubleTapLike": {
+   "name": "双击点赞",
+   "tags": [
+    "界面交互",
+    "双击图片点赞",
+    "2 下"
+   ],
+   "files": [
+    "kit/haptics/doubleTapLike.md",
+    "kit/haptics/doubleTapLike.ahap"
+   ]
+  },
+  "messageSent": {
+   "name": "消息发出",
+   "tags": [
+    "界面交互",
+    "点了发送",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/messageSent.md",
+    "kit/haptics/messageSent.ahap"
+   ]
+  },
+  "notificationPop": {
+   "name": "通知弹出",
+   "tags": [
+    "界面交互",
+    "页面里弹出一条通知",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/notificationPop.md",
+    "kit/haptics/notificationPop.ahap"
+   ]
+  },
+  "typingIndicator": {
+   "name": "对方正在输入",
+   "tags": [
+    "界面交互",
+    "对方正在打字",
+    "4 下"
+   ],
+   "files": [
+    "kit/haptics/typingIndicator.md",
+    "kit/haptics/typingIndicator.ahap"
+   ]
+  },
+  "commentPosted": {
+   "name": "评论发出",
+   "tags": [
+    "界面交互",
+    "评论发布成功",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/commentPosted.md",
+    "kit/haptics/commentPosted.ahap"
+   ]
+  },
+  "pullToRefresh": {
+   "name": "下拉刷新",
+   "tags": [
+    "界面交互",
+    "下拉到可以松手刷新",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/pullToRefresh.md",
+    "kit/haptics/pullToRefresh.ahap"
+   ]
+  },
+  "swipeAction": {
+   "name": "滑动操作",
+   "tags": [
+    "界面交互",
+    "左滑删除、右滑归档",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/swipeAction.md",
+    "kit/haptics/swipeAction.ahap"
+   ]
+  },
+  "toggleSwitch": {
+   "name": "拨开关",
+   "tags": [
+    "界面交互",
+    "打开或关闭开关",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/toggleSwitch.md",
+    "kit/haptics/toggleSwitch.ahap"
+   ]
+  },
+  "pickerDetent": {
+   "name": "滚轮卡位",
+   "tags": [
+    "界面交互",
+    "滚轮停到一格上",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/pickerDetent.md",
+    "kit/haptics/pickerDetent.ahap"
+   ]
+  },
+  "longPressActivation": {
+   "name": "长按触发",
+   "tags": [
+    "界面交互",
+    "长按到时间、弹出菜单",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/longPressActivation.md",
+    "kit/haptics/longPressActivation.ahap"
+   ]
+  },
+  "tabSelection": {
+   "name": "切换标签",
+   "tags": [
+    "界面交互",
+    "点底部或顶部标签",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/tabSelection.md",
+    "kit/haptics/tabSelection.ahap"
+   ]
+  },
+  "navigationPush": {
+   "name": "进入下一页",
+   "tags": [
+    "界面交互",
+    "点进详情页",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/navigationPush.md",
+    "kit/haptics/navigationPush.ahap"
+   ]
+  },
+  "navigationPop": {
+   "name": "返回上一页",
+   "tags": [
+    "界面交互",
+    "点返回、侧滑返回",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/navigationPop.md",
+    "kit/haptics/navigationPop.ahap"
+   ]
+  },
+  "modalPresent": {
+   "name": "弹窗出现",
+   "tags": [
+    "界面交互",
+    "底部弹窗、对话框弹出",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/modalPresent.md",
+    "kit/haptics/modalPresent.ahap"
+   ]
+  },
+  "modalDismiss": {
+   "name": "弹窗收起",
+   "tags": [
+    "界面交互",
+    "关闭弹窗",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/modalDismiss.md",
+    "kit/haptics/modalDismiss.ahap"
+   ]
+  },
+  "keyboardTap": {
+   "name": "键盘敲击",
+   "tags": [
+    "界面交互",
+    "自定义键盘每按一个键",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/keyboardTap.md",
+    "kit/haptics/keyboardTap.ahap"
+   ]
+  },
+  "sliderStep": {
+   "name": "滑块一档",
+   "tags": [
+    "界面交互",
+    "滑块每走一档",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/sliderStep.md",
+    "kit/haptics/sliderStep.ahap"
+   ]
+  },
+  "sliderTick": {
+   "name": "滑块刻度",
+   "tags": [
+    "界面交互",
+    "滑块经过刻度",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/sliderTick.md",
+    "kit/haptics/sliderTick.ahap"
+   ]
+  },
+  "buttonPress": {
+   "name": "按钮按下",
+   "tags": [
+    "界面交互",
+    "普通按钮",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/buttonPress.md",
+    "kit/haptics/buttonPress.ahap"
+   ]
+  },
+  "selectionTick": {
+   "name": "选中一格",
+   "tags": [
+    "界面交互",
+    "在列表、选项里换选中",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/selectionTick.md",
+    "kit/haptics/selectionTick.ahap"
+   ]
+  },
+  "segmentChange": {
+   "name": "分段切换",
+   "tags": [
+    "界面交互",
+    "切换分段控件",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/segmentChange.md",
+    "kit/haptics/segmentChange.ahap"
+   ]
+  },
+  "zoomBoundary": {
+   "name": "缩放到头",
+   "tags": [
+    "界面交互",
+    "放大缩小到极限",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/zoomBoundary.md",
+    "kit/haptics/zoomBoundary.ahap"
+   ]
+  },
+  "dragAndDrop": {
+   "name": "拖放",
+   "tags": [
+    "界面交互",
+    "拿起、放下一个东西",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/dragAndDrop.md",
+    "kit/haptics/dragAndDrop.ahap"
+   ]
+  },
+  "formSubmit": {
+   "name": "提交表单",
+   "tags": [
+    "界面交互",
+    "点提交",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/formSubmit.md",
+    "kit/haptics/formSubmit.ahap"
+   ]
+  },
+  "inputError": {
+   "name": "输入有误",
+   "tags": [
+    "界面交互",
+    "格式不对、必填没填",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/inputError.md",
+    "kit/haptics/inputError.ahap"
+   ]
+  },
+  "loadingComplete": {
+   "name": "加载完成",
+   "tags": [
+    "界面交互",
+    "内容加载好了",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/loadingComplete.md",
+    "kit/haptics/loadingComplete.ahap"
+   ]
+  },
+  "appIconTap": {
+   "name": "点图标",
+   "tags": [
+    "界面交互",
+    "点一个应用图标、宫格",
+    "2 下"
+   ],
+   "files": [
+    "kit/haptics/appIconTap.md",
+    "kit/haptics/appIconTap.ahap"
+   ]
+  },
+  "scrollBounce": {
+   "name": "滚到头回弹",
+   "tags": [
+    "界面交互",
+    "列表滚到顶或底",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/scrollBounce.md",
+    "kit/haptics/scrollBounce.ahap"
+   ]
+  },
+  "pageFlip": {
+   "name": "翻页",
+   "tags": [
+    "界面交互",
+    "翻到下一页",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/pageFlip.md",
+    "kit/haptics/pageFlip.ahap"
+   ]
+  },
+  "photoCapture": {
+   "name": "拍照快门",
+   "tags": [
+    "界面交互",
+    "按快门",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/photoCapture.md",
+    "kit/haptics/photoCapture.ahap"
+   ]
+  },
+  "shareAction": {
+   "name": "分享",
+   "tags": [
+    "界面交互",
+    "点分享",
+    "2 下"
+   ],
+   "files": [
+    "kit/haptics/shareAction.md",
+    "kit/haptics/shareAction.ahap"
+   ]
+  },
+  "downloadComplete": {
+   "name": "下载完成",
+   "tags": [
+    "界面交互",
+    "文件下载好了",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/downloadComplete.md",
+    "kit/haptics/downloadComplete.ahap"
+   ]
+  },
+  "refreshData": {
+   "name": "数据刷新",
+   "tags": [
+    "界面交互",
+    "刷新完成",
+    "4 下"
+   ],
+   "files": [
+    "kit/haptics/refreshData.md",
+    "kit/haptics/refreshData.ahap"
+   ]
+  },
+  "gestureRecognized": {
+   "name": "手势识别",
+   "tags": [
+    "界面交互",
+    "识别到一个手势",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/gestureRecognized.md",
+    "kit/haptics/gestureRecognized.ahap"
+   ]
+  },
+  "pageTurn": {
+   "name": "翻书页",
+   "tags": [
+    "界面交互",
+    "阅读器翻页",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/pageTurn.md",
+    "kit/haptics/pageTurn.ahap"
+   ]
+  },
+  "bookPageTurn": {
+   "name": "纸书翻页",
+   "tags": [
+    "界面交互",
+    "更像纸张的翻页",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/bookPageTurn.md",
+    "kit/haptics/bookPageTurn.ahap"
+   ]
+  },
+  "softTick": {
+   "name": "柔和滴答",
+   "tags": [
+    "界面交互",
+    "轻柔的刻度感",
+    "5 下"
+   ],
+   "files": [
+    "kit/haptics/softTick.md",
+    "kit/haptics/softTick.ahap"
+   ]
+  },
+  "customPop": {
+   "name": "啵一下",
+   "tags": [
+    "界面交互",
+    "小东西冒出来",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/customPop.md",
+    "kit/haptics/customPop.ahap"
+   ]
+  },
+  "contextualMenu": {
+   "name": "弹出菜单",
+   "tags": [
+    "界面交互",
+    "长按出现快捷菜单",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/contextualMenu.md",
+    "kit/haptics/contextualMenu.ahap"
+   ]
+  },
+  "sliderValueChange": {
+   "name": "滑块数值变化",
+   "tags": [
+    "界面交互",
+    "拖滑块时数值变化",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/sliderValueChange.md",
+    "kit/haptics/sliderValueChange.ahap"
+   ]
+  },
+  "pop": {
+   "name": "弹一下",
+   "tags": [
+    "界面交互",
+    "气泡、元素弹出",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/pop.md",
+    "kit/haptics/pop.ahap"
+   ]
+  },
+  "magicSparkle": {
+   "name": "魔法闪光",
+   "tags": [
+    "特效大招",
+    "亮晶晶、施魔法",
+    "8 下"
+   ],
+   "files": [
+    "kit/haptics/magicSparkle.md",
+    "kit/haptics/magicSparkle.ahap"
+   ]
+  },
+  "waterDrop": {
+   "name": "水滴",
+   "tags": [
+    "特效大招",
+    "一滴水落下、喝水打卡",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/waterDrop.md",
+    "kit/haptics/waterDrop.ahap"
+   ]
+  },
+  "specialEarthquake": {
+   "name": "地震",
+   "tags": [
+    "特效大招",
+    "画面摇晃",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/specialEarthquake.md",
+    "kit/haptics/specialEarthquake.ahap"
+   ]
+  },
+  "laserBeam": {
+   "name": "激光",
+   "tags": [
+    "特效大招",
+    "发射一道激光",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/laserBeam.md",
+    "kit/haptics/laserBeam.ahap"
+   ]
+  },
+  "typewriter": {
+   "name": "打字机",
+   "tags": [
+    "特效大招",
+    "文字一个个打出来",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/typewriter.md",
+    "kit/haptics/typewriter.ahap"
+   ]
+  },
+  "heartbeat": {
+   "name": "心跳",
+   "tags": [
+    "特效大招",
+    "扑通扑通",
+    "2 下"
+   ],
+   "files": [
+    "kit/haptics/heartbeat.md",
+    "kit/haptics/heartbeat.ahap"
+   ]
+  },
+  "electricSpark": {
+   "name": "电火花",
+   "tags": [
+    "特效大招",
+    "触电、短路",
+    "4 下"
+   ],
+   "files": [
+    "kit/haptics/electricSpark.md",
+    "kit/haptics/electricSpark.ahap"
+   ]
+  },
+  "rubberBand": {
+   "name": "橡皮筋",
+   "tags": [
+    "特效大招",
+    "拉过头弹回来",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/rubberBand.md",
+    "kit/haptics/rubberBand.ahap"
+   ]
+  },
+  "buildUp": {
+   "name": "越来越强",
+   "tags": [
+    "特效大招",
+    "蓄力、气氛逐渐升高",
+    "一段持续震动"
+   ],
+   "files": [
+    "kit/haptics/buildUp.md",
+    "kit/haptics/buildUp.ahap"
+   ]
+  },
+  "boing": {
+   "name": "弹簧一跳",
+   "tags": [
+    "特效大招",
+    "弹簧、果冻弹一下",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/boing.md",
+    "kit/haptics/boing.ahap"
+   ]
+  },
+  "inflate": {
+   "name": "充气",
+   "tags": [
+    "特效大招",
+    "气球慢慢鼓起来",
+    "一段持续震动"
+   ],
+   "files": [
+    "kit/haptics/inflate.md",
+    "kit/haptics/inflate.ahap"
+   ]
+  },
+  "oscillate": {
+   "name": "来回摆动",
+   "tags": [
+    "特效大招",
+    "钟摆、波浪",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/oscillate.md",
+    "kit/haptics/oscillate.ahap"
+   ]
+  },
+  "breathingGuide": {
+   "name": "呼吸引导",
+   "tags": [
+    "生活",
+    "跟着震动吸气、呼气",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/breathingGuide.md",
+    "kit/haptics/breathingGuide.ahap"
+   ]
+  },
+  "calmPulse": {
+   "name": "平静脉冲",
+   "tags": [
+    "生活",
+    "放松时的慢节奏",
+    "4 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/calmPulse.md",
+    "kit/haptics/calmPulse.ahap"
+   ]
+  },
+  "meditationBell": {
+   "name": "冥想钟声",
+   "tags": [
+    "生活",
+    "冥想开始或结束",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/meditationBell.md",
+    "kit/haptics/meditationBell.ahap"
+   ]
+  },
+  "relaxationWave": {
+   "name": "放松波浪",
+   "tags": [
+    "生活",
+    "一波一波慢慢来",
+    "一段持续震动"
+   ],
+   "files": [
+    "kit/haptics/relaxationWave.md",
+    "kit/haptics/relaxationWave.ahap"
+   ]
+  },
+  "zenNotification": {
+   "name": "安静提醒",
+   "tags": [
+    "生活",
+    "不打扰的提醒",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/zenNotification.md",
+    "kit/haptics/zenNotification.ahap"
+   ]
+  },
+  "timeWarning30s": {
+   "name": "还剩 30 秒",
+   "tags": [
+    "生活",
+    "倒计时剩 30 秒",
+    "一段持续震动"
+   ],
+   "files": [
+    "kit/haptics/timeWarning30s.md",
+    "kit/haptics/timeWarning30s.ahap"
+   ]
+  },
+  "timeWarning10s": {
+   "name": "还剩 10 秒",
+   "tags": [
+    "生活",
+    "倒计时剩 10 秒",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/timeWarning10s.md",
+    "kit/haptics/timeWarning10s.ahap"
+   ]
+  },
+  "heartBeats": {
+   "name": "几下心跳",
+   "tags": [
+    "生活",
+    "模拟心跳几下",
+    "12 下"
+   ],
+   "files": [
+    "kit/haptics/heartBeats.md",
+    "kit/haptics/heartBeats.ahap"
+   ]
+  },
+  "timerComplete": {
+   "name": "计时结束",
+   "tags": [
+    "生活",
+    "番茄钟、倒计时到点",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/timerComplete.md",
+    "kit/haptics/timerComplete.ahap"
+   ]
+  },
+  "taskCheck": {
+   "name": "勾掉任务",
+   "tags": [
+    "生活",
+    "待办打勾",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/taskCheck.md",
+    "kit/haptics/taskCheck.ahap"
+   ]
+  },
+  "focusStart": {
+   "name": "开始专注",
+   "tags": [
+    "生活",
+    "开始一段专注",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/focusStart.md",
+    "kit/haptics/focusStart.ahap"
+   ]
+  },
+  "breakReminder": {
+   "name": "休息提醒",
+   "tags": [
+    "生活",
+    "该休息一下了",
+    "3 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/breakReminder.md",
+    "kit/haptics/breakReminder.ahap"
+   ]
+  },
+  "productivityFocusReminder": {
+   "name": "回来专注",
+   "tags": [
+    "生活",
+    "提醒用户别走神",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/productivityFocusReminder.md",
+    "kit/haptics/productivityFocusReminder.ahap"
+   ]
+  },
+  "paymentSuccess": {
+   "name": "支付成功",
+   "tags": [
+    "生活",
+    "付款完成",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/paymentSuccess.md",
+    "kit/haptics/paymentSuccess.ahap"
+   ]
+  },
+  "paymentProcessing": {
+   "name": "支付处理中",
+   "tags": [
+    "生活",
+    "正在付款，请稍候",
+    "一段持续震动"
+   ],
+   "files": [
+    "kit/haptics/paymentProcessing.md",
+    "kit/haptics/paymentProcessing.ahap"
+   ]
+  },
+  "transactionAlert": {
+   "name": "交易提醒",
+   "tags": [
+    "生活",
+    "有一笔收支",
+    "2 下"
+   ],
+   "files": [
+    "kit/haptics/transactionAlert.md",
+    "kit/haptics/transactionAlert.ahap"
+   ]
+  },
+  "receiptSaved": {
+   "name": "票据已保存",
+   "tags": [
+    "生活",
+    "保存账单、收据",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/receiptSaved.md",
+    "kit/haptics/receiptSaved.ahap"
+   ]
+  },
+  "excitementBuild": {
+   "name": "越来越兴奋",
+   "tags": [
+    "生活",
+    "开奖前、揭晓前",
+    "8 下"
+   ],
+   "files": [
+    "kit/haptics/excitementBuild.md",
+    "kit/haptics/excitementBuild.ahap"
+   ]
+  },
+  "disappointment": {
+   "name": "失望",
+   "tags": [
+    "生活",
+    "没抽中、遗憾",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/disappointment.md",
+    "kit/haptics/disappointment.ahap"
+   ]
+  },
+  "surprise": {
+   "name": "惊喜",
+   "tags": [
+    "生活",
+    "意外收获",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/surprise.md",
+    "kit/haptics/surprise.ahap"
+   ]
+  },
+  "joy": {
+   "name": "开心",
+   "tags": [
+    "生活",
+    "高兴的时刻",
+    "7 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/joy.md",
+    "kit/haptics/joy.ahap"
+   ]
+  },
+  "anticipation": {
+   "name": "期待",
+   "tags": [
+    "生活",
+    "等待揭晓",
+    "一段持续震动"
+   ],
+   "files": [
+    "kit/haptics/anticipation.md",
+    "kit/haptics/anticipation.ahap"
+   ]
+  },
+  "fireBurst": {
+   "name": "火焰爆发",
+   "tags": [
+    "特效大招",
+    "火系技能",
+    "6 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/fireBurst.md",
+    "kit/haptics/fireBurst.ahap"
+   ]
+  },
+  "iceShard": {
+   "name": "冰刺",
+   "tags": [
+    "特效大招",
+    "冰系技能",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/iceShard.md",
+    "kit/haptics/iceShard.ahap"
+   ]
+  },
+  "earthquakeRumble": {
+   "name": "大地轰鸣",
+   "tags": [
+    "特效大招",
+    "土系技能、地面震动",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/earthquakeRumble.md",
+    "kit/haptics/earthquakeRumble.ahap"
+   ]
+  },
+  "windTornado": {
+   "name": "龙卷风",
+   "tags": [
+    "特效大招",
+    "风系技能",
+    "9 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/windTornado.md",
+    "kit/haptics/windTornado.ahap"
+   ]
+  },
+  "thunderStorm": {
+   "name": "雷暴",
+   "tags": [
+    "特效大招",
+    "雷雨、连环雷",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/thunderStorm.md",
+    "kit/haptics/thunderStorm.ahap"
+   ]
+  },
+  "meteorImpact": {
+   "name": "陨石坠落",
+   "tags": [
+    "特效大招",
+    "陨石砸下来",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/meteorImpact.md",
+    "kit/haptics/meteorImpact.ahap"
+   ]
+  },
+  "intenseEarthquake": {
+   "name": "强烈地震",
+   "tags": [
+    "特效大招",
+    "剧烈晃动",
+    "11 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/intenseEarthquake.md",
+    "kit/haptics/intenseEarthquake.ahap"
+   ]
+  },
+  "intenseTornado": {
+   "name": "强烈龙卷",
+   "tags": [
+    "特效大招",
+    "剧烈旋转",
+    "13 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/intenseTornado.md",
+    "kit/haptics/intenseTornado.ahap"
+   ]
+  },
+  "plasmaCharge": {
+   "name": "等离子蓄能",
+   "tags": [
+    "特效大招",
+    "科幻武器充能",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/plasmaCharge.md",
+    "kit/haptics/plasmaCharge.ahap"
+   ]
+  },
+  "gravityWell": {
+   "name": "引力井",
+   "tags": [
+    "特效大招",
+    "被吸进去",
+    "9 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/gravityWell.md",
+    "kit/haptics/gravityWell.ahap"
+   ]
+  },
+  "photonBlast": {
+   "name": "光子炮",
+   "tags": [
+    "特效大招",
+    "光束轰击",
+    "11 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/photonBlast.md",
+    "kit/haptics/photonBlast.ahap"
+   ]
+  },
+  "quantumShift": {
+   "name": "量子跃迁",
+   "tags": [
+    "特效大招",
+    "瞬间移动",
+    "9 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/quantumShift.md",
+    "kit/haptics/quantumShift.ahap"
+   ]
+  },
+  "rocketLaunch": {
+   "name": "火箭发射",
+   "tags": [
+    "特效大招",
+    "倒数后升空",
+    "6 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/rocketLaunch.md",
+    "kit/haptics/rocketLaunch.ahap"
+   ]
+  },
+  "warpDrive": {
+   "name": "曲速引擎",
+   "tags": [
+    "特效大招",
+    "加速穿越",
+    "7 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/warpDrive.md",
+    "kit/haptics/warpDrive.ahap"
+   ]
+  },
+  "laserCannon": {
+   "name": "激光炮",
+   "tags": [
+    "特效大招",
+    "大口径激光",
+    "5 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/laserCannon.md",
+    "kit/haptics/laserCannon.ahap"
+   ]
+  },
+  "alienTeleport": {
+   "name": "外星传送",
+   "tags": [
+    "特效大招",
+    "被传送走",
+    "12 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/alienTeleport.md",
+    "kit/haptics/alienTeleport.ahap"
+   ]
+  },
+  "spaceExplosion": {
+   "name": "太空爆炸",
+   "tags": [
+    "特效大招",
+    "飞船爆炸",
+    "14 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/spaceExplosion.md",
+    "kit/haptics/spaceExplosion.ahap"
+   ]
+  },
+  "ultimatePower": {
+   "name": "终极大招",
+   "tags": [
+    "特效大招",
+    "最强技能",
+    "12 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/ultimatePower.md",
+    "kit/haptics/ultimatePower.ahap"
+   ]
+  },
+  "dragonRoar": {
+   "name": "龙吼",
+   "tags": [
+    "特效大招",
+    "巨龙咆哮",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/dragonRoar.md",
+    "kit/haptics/dragonRoar.ahap"
+   ]
+  },
+  "titanSmash": {
+   "name": "泰坦重击",
+   "tags": [
+    "特效大招",
+    "巨人砸地",
+    "10 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/titanSmash.md",
+    "kit/haptics/titanSmash.ahap"
+   ]
+  },
+  "dimensionalRift": {
+   "name": "次元裂缝",
+   "tags": [
+    "特效大招",
+    "空间撕开",
+    "10 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/dimensionalRift.md",
+    "kit/haptics/dimensionalRift.ahap"
+   ]
+  },
+  "volcanicEruption": {
+   "name": "火山喷发",
+   "tags": [
+    "特效大招",
+    "火山爆发",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/volcanicEruption.md",
+    "kit/haptics/volcanicEruption.ahap"
+   ]
+  },
+  "titanStomp": {
+   "name": "泰坦踩踏",
+   "tags": [
+    "特效大招",
+    "巨人跺脚",
+    "7 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/titanStomp.md",
+    "kit/haptics/titanStomp.ahap"
+   ]
+  },
+  "phoenixRebirth": {
+   "name": "凤凰重生",
+   "tags": [
+    "特效大招",
+    "复活",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/phoenixRebirth.md",
+    "kit/haptics/phoenixRebirth.ahap"
+   ]
+  },
+  "divineIntervention": {
+   "name": "神降",
+   "tags": [
+    "特效大招",
+    "神圣力量降临",
+    "9 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/divineIntervention.md",
+    "kit/haptics/divineIntervention.ahap"
+   ]
+  },
+  "megaBoost": {
+   "name": "超级加速",
+   "tags": [
+    "特效大招",
+    "大幅加成",
+    "9 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/megaBoost.md",
+    "kit/haptics/megaBoost.ahap"
+   ]
+  },
+  "starPower": {
+   "name": "无敌星",
+   "tags": [
+    "特效大招",
+    "吃到无敌星",
+    "11 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/starPower.md",
+    "kit/haptics/starPower.ahap"
+   ]
+  },
+  "berserkerRage": {
+   "name": "狂暴",
+   "tags": [
+    "特效大招",
+    "进入狂暴状态",
+    "12 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/berserkerRage.md",
+    "kit/haptics/berserkerRage.ahap"
+   ]
+  },
+  "divineShield": {
+   "name": "神圣护盾",
+   "tags": [
+    "特效大招",
+    "开启护盾",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/divineShield.md",
+    "kit/haptics/divineShield.ahap"
+   ]
+  },
+  "invincibilityActivation": {
+   "name": "无敌开启",
+   "tags": [
+    "特效大招",
+    "进入无敌",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/invincibilityActivation.md",
+    "kit/haptics/invincibilityActivation.ahap"
+   ]
+  },
+  "timeFreeze": {
+   "name": "时间暂停",
+   "tags": [
+    "特效大招",
+    "时间停止",
+    "8 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/timeFreeze.md",
+    "kit/haptics/timeFreeze.ahap"
+   ]
+  },
+  "ultraCombo": {
+   "name": "超级连击",
+   "tags": [
+    "特效大招",
+    "超长连击",
+    "16 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/ultraCombo.md",
+    "kit/haptics/ultraCombo.ahap"
+   ]
+  },
+  "nuclearCharge": {
+   "name": "核能蓄力",
+   "tags": [
+    "特效大招",
+    "最大蓄力",
+    "13 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/nuclearCharge.md",
+    "kit/haptics/nuclearCharge.ahap"
+   ]
+  },
+  "starRating1": {
+   "name": "打 1 星",
+   "tags": [
+    "界面交互",
+    "用户给 1 星",
+    "一下"
+   ],
+   "files": [
+    "kit/haptics/starRating1.md",
+    "kit/haptics/starRating1.ahap"
+   ]
+  },
+  "starRating3": {
+   "name": "打 3 星",
+   "tags": [
+    "界面交互",
+    "用户给 3 星",
+    "3 下"
+   ],
+   "files": [
+    "kit/haptics/starRating3.md",
+    "kit/haptics/starRating3.ahap"
+   ]
+  },
+  "starRating5": {
+   "name": "打 5 星",
+   "tags": [
+    "界面交互",
+    "用户给 5 星",
+    "6 下"
+   ],
+   "files": [
+    "kit/haptics/starRating5.md",
+    "kit/haptics/starRating5.ahap"
+   ]
+  },
+  "socialNotification": {
+   "name": "社交通知",
+   "tags": [
+    "界面交互",
+    "有人点赞、关注、评论",
+    "2 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/socialNotification.md",
+    "kit/haptics/socialNotification.ahap"
+   ]
+  },
+  "pencilWrite": {
+   "name": "铅笔书写",
+   "tags": [
+    "界面交互",
+    "手写、画画时的笔触",
+    "9 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/pencilWrite.md",
+    "kit/haptics/pencilWrite.ahap"
+   ]
+  },
+  "eraserUse": {
+   "name": "橡皮擦",
+   "tags": [
+    "界面交互",
+    "擦掉笔迹",
+    "7 段，带持续震动"
+   ],
+   "files": [
+    "kit/haptics/eraserUse.md",
+    "kit/haptics/eraserUse.ahap"
+   ]
+  }
+ },
+ "designs": {
+  "linen-queue": {
+   "name": "店长助理",
+   "tags": [
+    "Linen Queue",
+    "亚麻白底 + 纯黑衬线标题，一次一张卡",
+    "专注效率"
+   ],
+   "files": [
+    "kit/designs/linen-queue.md"
+   ]
+  },
+  "crumb": {
+   "name": "烘焙日记",
+   "tags": [
+    "Pen & Plate",
+    "奶油纸手账风，粗衬线配钢笔线稿",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/crumb.md"
+   ]
+  },
+  "tide-lamp": {
+   "name": "睡前时光",
+   "tags": [
+    "Sea Glass",
+    "水青渐变底，奶油描边卡配黄油黄按钮",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/tide-lamp.md"
+   ]
+  },
+  "basalt-period": {
+   "name": "陶艺手记",
+   "tags": [
+    "Basalt Period",
+    "灰白底 + 小写粗黑标题带句号，黑色主角卡",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/basalt-period.md"
+   ]
+  },
+  "bisque-drip": {
+   "name": "品鉴手帐",
+   "tags": [
+    "Bisque Drip",
+    "陶坯米褐底 + 流釉色块，印章评分",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/bisque-drip.md"
+   ]
+  },
+  "lime-deal": {
+   "name": "派对猜词",
+   "tags": [
+    "Lime Deal",
+    "窄体粗黑大写字 + 荧光柠檬绿大按钮",
+    "游戏化"
+   ],
+   "files": [
+    "kit/designs/lime-deal.md"
+   ]
+  },
+  "petal-fill": {
+   "name": "习惯打卡",
+   "tags": [
+    "Petal Fill",
+    "花瓣粉渐变底，每条记录是一根涂满的进度条",
+    "专注效率"
+   ],
+   "files": [
+    "kit/designs/petal-fill.md"
+   ]
+  },
+  "brass-fretlight": {
+   "name": "吉他课",
+   "tags": [
+    "Brass Fretlight",
+    "暖近黑底 + 黄铜琥珀，窄体标题配暖光照片",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/brass-fretlight.md"
+   ]
+  },
+  "brushed-reel": {
+   "name": "会议录音",
+   "tags": [
+    "Brushed Reel",
+    "拉丝铝面 + 黑色显示面板，金属旋钮导航",
+    "专注效率"
+   ],
+   "files": [
+    "kit/designs/brushed-reel.md"
+   ]
+  },
+  "butter-sprocket": {
+   "name": "复古相机",
+   "tags": [
+    "Butter Sprocket",
+    "暗房近黑底，胶片齿孔卡 + 奶油黄快门",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/butter-sprocket.md"
+   ]
+  },
+  "butter-whisker": {
+   "name": "宠物翻译",
+   "tags": [
+    "Butter Whisker",
+    "奶黄柔光 + 白色大底板，向日葵黄麦克风",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/butter-whisker.md"
+   ]
+  },
+  "candy-wheel": {
+   "name": "白噪音掌机",
+   "tags": [
+    "Candy Wheel",
+    "糖果色塑料掌机，像素屏 + 大圆转盘",
+    "专注效率"
+   ],
+   "files": [
+    "kit/designs/candy-wheel.md"
+   ]
+  },
+  "dusk-seam": {
+   "name": "轮播拼图",
+   "tags": [
+    "Dusk Seam",
+    "纯黑底白胶囊，暮色插画切成并排几格",
+    "社交"
+   ],
+   "files": [
+    "kit/designs/dusk-seam.md"
+   ]
+  },
+  "caramel-drawer": {
+   "name": "桌面主题",
+   "tags": [
+    "Caramel Drawer",
+    "奶油底白卡，焦糖 + 可可两种棕",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/caramel-drawer.md"
+   ]
+  },
+  "carbon-cornermark": {
+   "name": "运动会员",
+   "tags": [
+    "Carbon Cornermark",
+    "碳纤维深色卡 + 红色取景角框，全大写加宽字",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/carbon-cornermark.md"
+   ]
+  },
+  "champagne-trace": {
+   "name": "家庭能源",
+   "tags": [
+    "Champagne Trace",
+    "近黑仪表盘，细体大数字 + 一条香槟金光线",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/champagne-trace.md"
+   ]
+  },
+  "silver-haze": {
+   "name": "AI 短片",
+   "tags": [
+    "Silver Haze",
+    "纯黑底银边卡，紫雾 + 银色渐变柱",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/silver-haze.md"
+   ]
+  },
+  "cinder-wall": {
+   "name": "城市漫步",
+   "tags": [
+    "Cinder Wall",
+    "夜里海报墙，超粗窄体字 + 余烬橙",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/cinder-wall.md"
+   ]
+  },
+  "cinnabar-reel": {
+   "name": "鸟鸣录音",
+   "tags": [
+    "Cinnabar Reel",
+    "炭灰录音机 + 朱砂红波形，衬线标题",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/cinnabar-reel.md"
+   ]
+  },
+  "volt-plate": {
+   "name": "力量训练",
+   "tags": [
+    "Volt Plate",
+    "近黑底 + 电光柠檬，全大写粗标题配同心圆环",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/volt-plate.md"
+   ]
+  },
+  "citron-kite": {
+   "name": "棋局练习",
+   "tags": [
+    "Citron Kite",
+    "天蓝到柠檬绿的渐变区 + 撞色海报卡",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/citron-kite.md"
+   ]
+  },
+  "periwinkle-chat": {
+   "name": "口语陪练",
+   "tags": [
+    "Periwinkle Chat",
+    "长春花蓝色块 + 钴蓝实体按键 + 渐变场景卡",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/periwinkle-chat.md"
+   ]
+  },
+  "acid-starburst": {
+   "name": "短视频模板",
+   "tags": [
+    "Acid Starburst",
+    "纯黑 + 酸性荧光绿，粗斜体标题配扁平贴纸",
+    "社交"
+   ],
+   "files": [
+    "kit/designs/acid-starburst.md"
+   ]
+  },
+  "afterglow-ridges": {
+   "name": "日落散步",
+   "tags": [
+    "Afterglow Ridges",
+    "山脊日落插画铺满屏，磨砂玻璃卡 + 奶油白按钮",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/afterglow-ridges.md"
+   ]
+  },
+  "airmail-perf": {
+   "name": "住宿集邮",
+   "tags": [
+    "Airmail Perf",
+    "淡天蓝底 + 齿孔邮票卡，钴蓝邮戳配航空斜纹",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/airmail-perf.md"
+   ]
+  },
+  "amber-datemark": {
+   "name": "时间戳相机",
+   "tags": [
+    "Amber Datemark",
+    "纯黑底照片铺满，白色时间戳 + 一点琥珀",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/amber-datemark.md"
+   ]
+  },
+  "amber-pendant": {
+   "name": "智能灯光",
+   "tags": [
+    "Amber Pendant",
+    "吊灯照亮的暖棕房间 + 深咖底板，琥珀到奶白的灯光渐变",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/amber-pendant.md"
+   ]
+  },
+  "amber-roundel": {
+   "name": "拳击训练",
+   "tags": [
+    "Amber Roundel",
+    "纯黑底 + 信号琥珀，每节训练一张撞色几何海报",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/amber-roundel.md"
+   ]
+  },
+  "apricot-orb": {
+   "name": "睡前倾诉",
+   "tags": [
+    "Apricot Orb",
+    "奶油白 + 杏橘沙丘，一颗粉橘发光圆球当伙伴",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/apricot-orb.md"
+   ]
+  },
+  "apricot-stencil": {
+   "name": "描线绘画",
+   "tags": [
+    "Apricot Stencil",
+    "暖白纸 + 粗黑线稿，杏橘渐变大胶囊",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/apricot-stencil.md"
+   ]
+  },
+  "aqua-parley": {
+   "name": "通话翻译",
+   "tags": [
+    "Aqua Parley",
+    "深海军蓝 + 磨砂玻璃卡，水青薄荷配珊瑚红挂断",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/aqua-parley.md"
+   ]
+  },
+  "arbor-capsule": {
+   "name": "植物识别",
+   "tags": [
+    "Arbor Capsule",
+    "雪白底 + 柔色拱形胶囊，扁平植物插画配叶绿",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/arbor-capsule.md"
+   ]
+  },
+  "atlas-visa": {
+   "name": "海岸徒步",
+   "tags": [
+    "Atlas Visa",
+    "手绘地形图 + 白色底板，窄体数字配护照色卡",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/atlas-visa.md"
+   ]
+  },
+  "aubergine-pebble": {
+   "name": "每日知识",
+   "tags": [
+    "Aubergine Pebble",
+    "薰衣草白 + 深茄紫，柠檬黄播放钮配描边线稿",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/aubergine-pebble.md"
+   ]
+  },
+  "azure-fanfold": {
+   "name": "录音笔记",
+   "tags": [
+    "Azure Fanfold",
+    "纯白底 + 单一系统蓝，细竖条波形配倾斜叠卡",
+    "专注效率"
+   ],
+   "files": [
+    "kit/designs/azure-fanfold.md"
+   ]
+  },
+  "azure-scanline": {
+   "name": "文档扫描",
+   "tags": [
+    "Azure Scanline",
+    "近黑蓝底 + 天蓝扫描线，彩色立体文件格式图标",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/azure-scanline.md"
+   ]
+  },
+  "baize-folio": {
+   "name": "种子交换",
+   "tags": [
+    "Baize Folio",
+    "台球桌绿底 + 复古种子袋，衬线标题配白色底板",
+    "社交"
+   ],
+   "files": [
+    "kit/designs/baize-folio.md"
+   ]
+  },
+  "jade-perforate": {
+   "name": "邮票估价",
+   "tags": [
+    "Jade Perforate",
+    "深墨绿邮票纹样 + 玉绿渐变卡，价格珊瑚红",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/jade-perforate.md"
+   ]
+  },
+  "cobalt-footlight": {
+   "name": "文件扫描",
+   "tags": [
+    "Cobalt Footlight",
+    "纯黑底 + 钴蓝追光卡，琥珀只点亮最重要的一个",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/cobalt-footlight.md"
+   ]
+  },
+  "cobalt-hush": {
+   "name": "语音笔记",
+   "tags": [
+    "Cobalt Hush",
+    "薄荷灰白 + 单一钴蓝，大麦克风圆钮配淡彩图标块",
+    "专注效率"
+   ],
+   "files": [
+    "kit/designs/cobalt-hush.md"
+   ]
+  },
+  "cobalt-pipe": {
+   "name": "口语陪练",
+   "tags": [
+    "Cobalt Pipe",
+    "雾蓝渐变底 + 「原文 | 译文」细竖线，单一钴蓝",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/cobalt-pipe.md"
+   ]
+  },
+  "cobalt-slab": {
+   "name": "骑行俱乐部",
+   "tags": [
+    "Cobalt Slab",
+    "纸灰底 + 近黑钴蓝两色墨，窄体标题配衬线正文",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/cobalt-slab.md"
+   ]
+  },
+  "cobalt-prism": {
+   "name": "拍题解题",
+   "tags": [
+    "Cobalt Prism",
+    "薰衣草蓝渐变 + 彩色糖果卡，磨砂玻璃大图标",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/cobalt-prism.md"
+   ]
+  },
+  "cocoa-orbit": {
+   "name": "餐桌话题",
+   "tags": [
+    "Cocoa Orbit",
+    "可可粉底 + 细线星图，大号衬线问题居中",
+    "社交"
+   ],
+   "files": [
+    "kit/designs/cocoa-orbit.md"
+   ]
+  },
+  "coral-cadence": {
+   "name": "训练负荷",
+   "tags": [
+    "Coral Cadence",
+    "暖米灰 + 珊瑚橙，薄荷最佳区间色带配四段强度条",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/coral-cadence.md"
+   ]
+  },
+  "coral-clippings": {
+   "name": "品茶墙",
+   "tags": [
+    "Coral Clippings",
+    "珊瑚橙整屏 + 灰墙剪贴瀑布流，大号衬线标题",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/coral-clippings.md"
+   ]
+  },
+  "coral-zephyr": {
+   "name": "热气球口语",
+   "tags": [
+    "Coral Zephyr",
+    "浅天蓝 + 大白云，天空蓝配珊瑚渐变，3D 光泽图标",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/coral-zephyr.md"
+   ]
+  },
+  "coral-halation": {
+   "name": "胶片滤镜",
+   "tags": [
+    "Coral Halation",
+    "近黑暗房 + 珊瑚光晕渐变，扁平插画日落海景",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/coral-halation.md"
+   ]
+  },
+  "coral-sleeve": {
+   "name": "编织计数",
+   "tags": [
+    "Coral Sleeve",
+    "深石板灰播放器 + 写实针织封面，珊瑚是唯一的光",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/coral-sleeve.md"
+   ]
+  },
+  "corner-nook": {
+   "name": "好友打卡",
+   "tags": [
+    "Corner Nook",
+    "浅灰白 + 人物色字母头像，插画碎屑配卡角凹口",
+    "社交"
+   ],
+   "files": [
+    "kit/designs/corner-nook.md"
+   ]
+  },
+  "cornflower-orbit": {
+   "name": "灵活度测评",
+   "tags": [
+    "Cornflower Orbit",
+    "深海军蓝 + 白色 3D 人体轨道，薄荷天蓝渐变数据",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/cornflower-orbit.md"
+   ]
+  },
+  "cranberry-seal": {
+   "name": "菜园种子",
+   "tags": [
+    "Cranberry Seal",
+    "蔓越莓红 + 复古种子袋，青绿按钮配圆形印章",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/cranberry-seal.md"
+   ]
+  },
+  "cream-float": {
+   "name": "展馆导览",
+   "tags": [
+    "Cream Float",
+    "奶油方格纸 + 克莱因蓝几何建筑插画，白卡浮起",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/cream-float.md"
+   ]
+  },
+  "haze-gauge": {
+   "name": "气压头痛",
+   "tags": [
+    "Haze Gauge",
+    "天空渐变 + 白云卡，半圆气压表配风险三色",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/haze-gauge.md"
+   ]
+  },
+  "cumulus-tile": {
+   "name": "晨读灵修",
+   "tags": [
+    "Cumulus Tile",
+    "绘本蓝天奶油云 + 衬线经文，深咖啡配蜂蜜黄",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/cumulus-tile.md"
+   ]
+  },
+  "cut-out-flood": {
+   "name": "二十四节气",
+   "tags": [
+    "Cut-Out Flood",
+    "满版纯色 + 大白圆水墨剪影，红印章配黑圆钮",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/cut-out-flood.md"
+   ]
+  },
+  "cyan-vessel": {
+   "name": "喝水记录",
+   "tags": [
+    "Cyan Vessel",
+    "近白冷灰 + 青色容器剪影，彩色小杯区分饮品",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/cyan-vessel.md"
+   ]
+  },
+  "dawn-chapter": {
+   "name": "晨光读书",
+   "tags": [
+    "Dawn Chapter",
+    "柔焦晨光渐变 + 衬线书名，近黑胶囊配日出橘",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/dawn-chapter.md"
+   ]
+  },
+  "daybreak-collage": {
+   "name": "晚餐计划",
+   "tags": [
+    "Daybreak Collage",
+    "白底晨光 + 复古菜谱贴纸拼贴，近黑胶囊配渐变字",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/daybreak-collage.md"
+   ]
+  },
+  "disc-vignette": {
+   "name": "泡茶计时",
+   "tags": [
+    "Disc Vignette",
+    "白底灰波点 + 彩色圆盘小插画，粗细混排大写标题",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/disc-vignette.md"
+   ]
+  },
+  "doodle-refrain": {
+   "name": "AI 写歌",
+   "tags": [
+    "Doodle Refrain",
+    "近黑底暗涂鸦纹 + 白色操作，樱花粉黑胶唱片",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/doodle-refrain.md"
+   ]
+  },
+  "dotgrid-lumen": {
+   "name": "音乐发行",
+   "tags": [
+    "Dotgrid Lumen",
+    "纯黑底点阵地图，城市发光白点，只用黑白灰",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/dotgrid-lumen.md"
+   ]
+  },
+  "dotted-wander": {
+   "name": "旅行路线",
+   "tags": [
+    "Dotted Wander",
+    "米白点阵底 + 红点虚线路线，钢蓝标题配马克笔",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/dotted-wander.md"
+   ]
+  },
+  "sand-whisper": {
+   "name": "语音笔记",
+   "tags": [
+    "Sand Whisper",
+    "近黑底叠层沙丘，白色波形与录音圆钮",
+    "专注效率"
+   ],
+   "files": [
+    "kit/designs/sand-whisper.md"
+   ]
+  },
+  "duotone-slant": {
+   "name": "骑行环线",
+   "tags": [
+    "Duotone Slant",
+    "白底 + 橙红热粉双色网点海报，超粗斜体数字",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/duotone-slant.md"
+   ]
+  },
+  "dusk-dome": {
+   "name": "夜航渡轮",
+   "tags": [
+    "Dusk Dome",
+    "深夜海军蓝 + 暮色渐变半圆穹顶，月亮波浪小窗",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/dusk-dome.md"
+   ]
+  },
+  "rose-planet": {
+   "name": "旅人约局",
+   "tags": [
+    "Rose Planet",
+    "午夜蓝星空 + 暗玫瑰行星轨道，西瓜红按钮",
+    "社交"
+   ],
+   "files": [
+    "kit/designs/rose-planet.md"
+   ]
+  },
+  "amber-cadence": {
+   "name": "节拍跑步",
+   "tags": [
+    "Amber Cadence",
+    "黄昏跑道风景 + 余晖橙标题，节拍渐变数据",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/amber-cadence.md"
+   ]
+  },
+  "tangerine-dash": {
+   "name": "跑团海报",
+   "tags": [
+    "Tangerine Dash",
+    "近黑 + 荧光橘海报叠热粉剪影，全部斜切 12°",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/tangerine-dash.md"
+   ]
+  },
+  "pine-dusk": {
+   "name": "松林夜色",
+   "tags": [
+    "Pine Dusk",
+    "纯黑底 + 扁平分层风景插画，芥末黄是唯一强调色",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/pine-dusk.md"
+   ]
+  },
+  "ember-orbit": {
+   "name": "余烬晚餐",
+   "tags": [
+    "Ember Orbit",
+    "桃奶油渐变底 + 余烬橘渐变按钮，3D 食材图标",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/ember-orbit.md"
+   ]
+  },
+  "ember-ribbon": {
+   "name": "余烬丝带",
+   "tags": [
+    "Ember Ribbon",
+    "暖褐近黑底 + 琥珀洋红紫丝带波浪，进度条也是丝带",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/ember-ribbon.md"
+   ]
+  },
+  "emerald-planter": {
+   "name": "翡翠盆栽",
+   "tags": [
+    "Emerald Planter",
+    "雾灰蓝底 + 白卡 + 翡翠绿，扁平盆栽插画配小胶囊标签",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/emerald-planter.md"
+   ]
+  },
+  "violet-encore": {
+   "name": "紫光返场",
+   "tags": [
+    "Violet Encore",
+    "近黑底 + 顶部紫色光柱，紫粉渐变按钮和同心弧线封面",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/violet-encore.md"
+   ]
+  },
+  "espresso-pressing": {
+   "name": "浓缩唱片",
+   "tags": [
+    "Espresso Pressing",
+    "咖啡色底 + 衬线标题 + 砖橙强调，几何封面露出半张黑胶",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/espresso-pressing.md"
+   ]
+  },
+  "even-keel": {
+   "name": "平衡天平",
+   "tags": [
+    "Even Keel",
+    "米白底 + 深蓝天平主卡 + 靛蓝，进绿出红、每人一色",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/even-keel.md"
+   ]
+  },
+  "fathom-veil": {
+   "name": "深海薄纱",
+   "tags": [
+    "Fathom Veil",
+    "海蓝渐变底 + 半透明玻璃卡，扁平黄昏海湾插画",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/fathom-veil.md"
+   ]
+  },
+  "fern-inset": {
+   "name": "蕨叶地块",
+   "tags": [
+    "Fern Inset",
+    "白底大图列表 + 扁平菜园插画，嫩芽绿按钮配深绿字",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/fern-inset.md"
+   ]
+  },
+  "fir-lantern": {
+   "name": "松林提灯",
+   "tags": [
+    "Fir Lantern",
+    "松绿渐黑底 + 薄荷保存 + 金色荧光笔金句",
+    "专注效率"
+   ],
+   "files": [
+    "kit/designs/fir-lantern.md"
+   ]
+  },
+  "soda-jubilee": {
+   "name": "汽水嘉年华",
+   "tags": [
+    "Soda Jubilee",
+    "葡萄紫放射光底 + 粗胖衬线 + 阳光黄按钮，彩色集章",
+    "游戏化"
+   ],
+   "files": [
+    "kit/designs/soda-jubilee.md"
+   ]
+  },
+  "flight-deck": {
+   "name": "夜空仪表盘",
+   "tags": [
+    "Flight Deck",
+    "近黑星图罗盘 + 白色面板列表，点线箭头时间和四色状态胶囊",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/flight-deck.md"
+   ]
+  },
+  "ripple-catch": {
+   "name": "涟漪识曲",
+   "tags": [
+    "Ripple Catch",
+    "深海军蓝 + 天青发光大圆，竖纹玻璃封面",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/ripple-catch.md"
+   ]
+  },
+  "fog-stack": {
+   "name": "雾中叠卡",
+   "tags": [
+    "Fog Stack",
+    "雾灰底 + 往后堆叠的近白卡，小写等宽标签",
+    "社交"
+   ],
+   "files": [
+    "kit/designs/fog-stack.md"
+   ]
+  },
+  "harbour-bulletin": {
+   "name": "港口晨报",
+   "tags": [
+    "Harbour Bulletin",
+    "书报衬线 + 浅灰绿纸底，扁平港口插画",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/harbour-bulletin.md"
+   ]
+  },
+  "mint-binder": {
+   "name": "薄荷卡册",
+   "tags": [
+    "Mint Binder",
+    "纯黑底 + 超大等宽金额 + 薄荷绿走势，金黄按钮",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/mint-binder.md"
+   ]
+  },
+  "frond-bracket": {
+   "name": "蕨叶取景框",
+   "tags": [
+    "Frond Bracket",
+    "薄荷白底 + 叶绿强调，扁平植物插画和四角取景框",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/frond-bracket.md"
+   ]
+  },
+  "frost-contour": {
+   "name": "霜色等高线",
+   "tags": [
+    "Frost Contour",
+    "冰蓝灰等高线地图 + 砖红路线，五色坡度分段",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/frost-contour.md"
+   ]
+  },
+  "coral-pulse": {
+   "name": "珊瑚脉搏",
+   "tags": [
+    "Coral Pulse",
+    "浅蓝白底 + 珊瑚红强调，天蓝渐变指数卡",
+    "健康运动"
+   ],
+   "files": [
+    "kit/designs/coral-pulse.md"
+   ]
+  },
+  "trace-bloom": {
+   "name": "描花手账",
+   "tags": [
+    "Trace Bloom",
+    "暖米白底 + 珊瑚品红渐变横幅，粗黑线稿插画",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/trace-bloom.md"
+   ]
+  },
+  "garnet-easel": {
+   "name": "石榴画廊",
+   "tags": [
+    "Garnet Easel",
+    "近黑 / 石榴红墙 + 金框静物插画，衬线菜谱",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/garnet-easel.md"
+   ]
+  },
+  "crimson-gazette": {
+   "name": "红色月刊",
+   "tags": [
+    "Crimson Gazette",
+    "大红顶栏 + 白色报纸版面，黄色贴条和复古丝网夜景",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/crimson-gazette.md"
+   ]
+  },
+  "neon-patch": {
+   "name": "霓虹音色",
+   "tags": [
+    "Neon Patch",
+    "浅蓝白底 + 六种情绪渐变色块，衬线数字和白色旋钮",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/neon-patch.md"
+   ]
+  },
+  "dotted-sky": {
+   "name": "虚线星历",
+   "tags": [
+    "Dotted Sky",
+    "纸白底 + 近黑虚线框，打字机等宽字和闪亮 3D 贴纸",
+    "专注效率"
+   ],
+   "files": [
+    "kit/designs/dotted-sky.md"
+   ]
+  },
+  "quiet-folio": {
+   "name": "静读书页",
+   "tags": [
+    "Quiet Folio",
+    "纯白书页 + 书籍衬线正文，卡其金线描徽章和湖蓝链接",
+    "学习"
+   ],
+   "files": [
+    "kit/designs/quiet-folio.md"
+   ]
+  },
+  "mesh-rinse": {
+   "name": "冰蓝声疗",
+   "tags": [
+    "Mesh Rinse",
+    "冰蓝灰底 + 亮蓝渐变大卡，四色半圆仪表和井号胶囊",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/mesh-rinse.md"
+   ]
+  },
+  "glade-sleeves": {
+   "name": "林间唱片",
+   "tags": [
+    "Glade Sleeves",
+    "墨绿底 + 荧光绿强调，光泽 3D 圆角封面",
+    "工具"
+   ],
+   "files": [
+    "kit/designs/glade-sleeves.md"
+   ]
+  },
+  "moss-terrarium": {
+   "name": "苔绿玻璃球",
+   "tags": [
+    "Moss Terrarium",
+    "薄荷绿渐变底，正中一颗发光玻璃球 + 超大倒计时 + 唯一白按钮",
+    "专注效率"
+   ],
+   "files": [
+    "kit/designs/moss-terrarium.md"
+   ]
+  }
+ }
+}
