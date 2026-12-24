@@ -1,6 +1,6 @@
 # 姥姥的 skill 库
 
-52 个别人做的 skill，2026-12-18 整理。先看总表，再看对应的小节。「演示」都来自作者自己的 GitHub 说明页，姥姥都能学没有逐个实测。
+51 个别人做的 skill，2026-12-18 整理。先看总表，再看对应的小节。「演示」都来自作者自己的 GitHub 说明页，姥姥都能学没有逐个实测。
 
 | id | 名字 | 分类 | 能做什么 | 要花钱吗 |
 |---|---|---|---|---|
@@ -50,7 +50,6 @@
 | fancy-components | Fancy Components | 网页设计 | 一个好玩的 React 动效组件库：图片跟着鼠标拖尾、文字乱码翻转、弹性文字、视差排版……一个组件一条命令装进你的项目。 | 免费 |
 | hue | hue | 网页设计 | 给一个网址、品牌名或截图，它把这个品牌的配色、字体、间距、组件、深浅色模式整理成一套设计规范，存成一个新的 skill；以后 AI 做的每个界面都照着它来。 | 免费 |
 | icon-design | Icon Design | 网页设计 | 帮 App 和网站画图标、修图标：先看你项目里已经在用哪套图标，缺的照着同样的线条粗细补画；也能从零画一整套，画完放在浅色、深色背景和文字旁边逐个检查。 | 免费 |
-| garden-skills | Garden Skills | 视频动画 | 一位中文作者做的 8 个 skill 合集：用代码做动画短片、把资料排成好看的网页长文、画架构图和论文配图、做提示音和音效、把口播稿做成能录屏的网页演示，可以只挑其中一个装。 | 部分要付费 |
 | vibe-knowledge-film | Vibe Knowledge Film | 视频动画 | 做抖音上那种没有旁白、看底部字幕、屏幕上把这句话「演」出来的知识科普短片：给一个题目或一段文案，先写字幕和分镜，出 30 秒样片给你确认，再用代码一帧帧画完整片、自动配音效。 | 免费 |
 | rea-video | rea-video | 视频动画 | 给它一条视频，它逐个镜头告诉你是实拍、AI 生成、3D 还是代码做的动画，字幕、音效、配乐和剪辑节奏是怎么安排的，最后出一页看得懂的报告和「想做类似的片子该怎么做」的方案。 | 部分要付费 |
 | caveman | Caveman | 写代码 | 让 AI 说话变短：开场白、客套话、复述全去掉，先给答案再给理由，代码、命令和报错原样保留，能少用不少字数（token）。说一句「stop caveman」就恢复正常。 | 免费 |
@@ -715,22 +714,6 @@ git clone https://github.com/dominikmartn/hue ~/.agents/skills/hue   # Codex
 
 ```bash
 npx skills add Jaksenc/icon-design -g
-```
-
-## Garden Skills（garden-skills）
-
-- 仓库：https://github.com/ConardLi/garden-skills · ★ 17093 · 许可证 MIT
-- 分类：视频动画 · 部分要付费
-- 能做什么：一位中文作者做的 8 个 skill 合集：用代码做动画短片、把资料排成好看的网页长文、画架构图和论文配图、做提示音和音效、把口播稿做成能录屏的网页演示，可以只挑其中一个装。
-- 适合：想给 App 做宣传短片、片头动画，又不会用剪辑软件；要把一篇长文排成好看的网页，或者画一张还能在 PPT 里接着改的图
-- 别用在：剪辑实拍视频、真人出镜的片子：它做的是代码画出来的动画；不想在电脑上装 Node.js、ffmpeg 这些工具：大部分功能要在本机跑
-- 需要准备：MIT 开源免费；做视频要 Node.js 和 ffmpeg（都免费）；AI 生图（gpt-image-2）要你自己的 OpenAI 或兼容接口的密钥，按张付费；配音可以接 MiniMax、Gemini、OpenAI 的语音接口，也按量付费，不配就做无配音的版本；找音效是从 Pixabay、Freesound 等免费素材站下载，会记下每个文件的授权
-- 演示说明：卡片动画是作者 README 里用 motion-showreel 做的三段作品（每段 4 秒），我们按原样接在一起；截图里还有两张是 figure-studio 画的架构图。
-- 怎么装：用户可以直接对 AI 说「帮我看看这个 skill 合集，按我要做的东西挑一个装上：https://github.com/ConardLi/garden-skills」
-
-```bash
-npx skills add ConardLi/garden-skills
-npx skills add ConardLi/garden-skills -s motion-showreel   # 只装其中一个
 ```
 
 ## Vibe Knowledge Film（vibe-knowledge-film）
